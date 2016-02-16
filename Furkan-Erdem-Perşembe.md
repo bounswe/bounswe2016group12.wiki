@@ -5,9 +5,21 @@ I am a CMPE student since 2010. I started working at Innovation Box where I lear
 
 ## Languages/Skills
 
- * Java            * Python        * Javascript    * Android       * Smalltalk
- * C/C++           * Prolog        * LateX         * Java/Swing    * Scheme/LISP
- * Objective-C     * Perl          * Swift         * Verilog       * Processing
+ * Java            
+ * Python        
+ * Javascript    
+ * Android       
+ * Smalltalk
+ * C/C++          
+ * Prolog       
+ * LateX         
+ * Java/Swing   
+ * Scheme/LISP
+ * Objective-C    
+ * Perl          
+ * Swift         
+ * Verilog       
+ * Processing
 
 ## Contact
  * [Twitter](https://twitter.com/fepersembe)
