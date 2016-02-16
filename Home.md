@@ -8,6 +8,6 @@ This is a 352/451 course project of group12 of year 2016 at CMPE@BOUN.
  * [Ahmet Ercan Tekden](https://github.com/bounswe/bounswe2016group12/wiki/Ahmet-Ercan-Tekden)
 
 ## Documentations:
-[Git Documentation](https://github.com/bounswe/bounswe2016group12/wiki/Git)
+ *[Git Documentation](https://github.com/bounswe/bounswe2016group12/wiki/Git)
 
-//Issue Documentation
+ *[Issue Documentation](https://github.com/bounswe/bounswe2016group12/wiki/Issue-Doc)
