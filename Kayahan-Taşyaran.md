@@ -10,6 +10,9 @@
 * Java
 * C\C++
 
+**Contact Info**
+
+[E-Mail](kayahan.tasyaran@gmail.com)
 
 
 
