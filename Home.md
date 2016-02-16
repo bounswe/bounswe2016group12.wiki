@@ -1,8 +1,11 @@
 This is a 352/451 course project of group12 of year 2016 at CMPE@BOUN.
+# Project:
 
-# Group Meeting
+## Group Meeting
  * [Meeting 1](https://github.com/bounswe/bounswe2016group12/wiki/Meeting1)
 
-#Group Members
+##Group Members
  * [Ahmet Ercan Tekden](https://github.com/bounswe/bounswe2016group12/wiki/Ahmet-Ercan-Tekden)
 
+### About Git:
+[Git ](https://github.com/bounswe/bounswe2016group12/wiki/Git)
