@@ -31,6 +31,6 @@
 **Assignments:**
 * Utkan Gezer & Furkan Erdem Perşembe: Using the issues system
 * Kayahan Taşyaran & Enes Yılmaz: Researching on versioning system
-* Ahmet Ercan Tekden: Creating Google Drive folder & Slack team 
+* Ahmet Ercan Tekden: Creating Google Drive folder & Slack team, customizing Home page 
 * Ezgi Tekdemir: Writing the minutes of meeting
-* İrem Zöğ: Introducing the project and the members on Home page
+* İrem Zöğ: Writing the introduction for the project and the members
