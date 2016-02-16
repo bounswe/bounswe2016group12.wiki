@@ -2,7 +2,7 @@
 
 * I'm Kayahan and I'm a junior student in Computer Engineering Department in Bogazici University.
 * I'm also the Vice President of Student Council for the last two years. I also worked at a student club and a few events.
-* Currently I'm a volunteer student assistant for the course CMPE150 in term Spring'16.
+* Currently I'm a volunteer student assistant for the course CMPE150 in Spring'16.
 
 **Languages**
 
