@@ -12,8 +12,8 @@
 
 **Contact Info**
 
-[E-Mail](kayahan.tasyaran@gmail.com)
-[Linkedin](https://www.linkedin.com/in/kayahan-ta%C5%9Fyaran-5019b870)
+* [E-Mail](kayahan.tasyaran@gmail.com)
+* [Linkedin](https://www.linkedin.com/in/kayahan-ta%C5%9Fyaran-5019b870)
 
 
 
