@@ -1,3 +1,5 @@
 [Group Members](https://github.com/bounswe/bounswe2016group12/wiki#group-members)
+
 [Group Meetings](https://github.com/bounswe/bounswe2016group12/wiki#group-meetings)
+
 [About Git](https://github.com/bounswe/bounswe2016group12/wiki#about-git)
