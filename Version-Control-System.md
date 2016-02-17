@@ -9,6 +9,8 @@ Version control is a system that stores changes of a file or a folder so that we
 [Version Control System] (https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control)
 
 [Distributed Version Control] (https://en.wikipedia.org/wiki/Distributed_version_control)
+
+[Git] (https://en.wikipedia.org/wiki/Git_(software))
 ## See Also
 
 [This video is about what Github is] (http://git-scm.com/video/what-is-git)
