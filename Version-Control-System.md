@@ -12,6 +12,6 @@ Version control is a system that stores changes of a file or a folder so that we
 
 [This video is about what Github is] (http://git-scm.com/video/what-is-git)
 
-[This video is about version control] (http://git-scm.com/video/what-is-version-control)
+[This video is about version control system] (http://git-scm.com/video/what-is-version-control)
 
 https://www.youtube.com/watch?v=OqmSzXDrJBk
