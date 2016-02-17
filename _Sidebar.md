@@ -2,4 +2,4 @@
 
 [Group Meetings](https://github.com/bounswe/bounswe2016group12/wiki#group-meetings)
 
-[About Git](https://github.com/bounswe/bounswe2016group12/wiki#about-git)
+[About Git](https://github.com/bounswe/bounswe2016group12/wiki#about-github)
