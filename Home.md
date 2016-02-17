@@ -24,3 +24,5 @@ This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://
  * [Ezgi Tekdemir](https://github.com/bounswe/bounswe2016group12/wiki/Ezgi-Tekdemir)
  * [İsmail Enes Yılmaz](https://github.com/bounswe/bounswe2016group12/wiki/%C4%B0smail-Enes-Y%C4%B1lmaz)
  * [İrem Zöğ](https://github.com/bounswe/bounswe2016group12/wiki/%C4%B0rem-Z%C3%B6%C4%9F)
+
+## About Git
