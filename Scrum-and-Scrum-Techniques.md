@@ -1,7 +1,8 @@
 ## Why Scrum
 
 ## Backlog
-
+### Product Backlog
+Backlog is basically collection of all user stories collected from customers, executives, even other members for a specific product.
 ## Meeting
 
 ## Burndown Chart
