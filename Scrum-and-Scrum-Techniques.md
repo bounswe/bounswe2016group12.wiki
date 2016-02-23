@@ -7,6 +7,12 @@
 ## Burndown Chart
 
 ## Sprint 
+* Sprint is the essential part of scrum, which is a set period of time during which specific work has to be completed. The duration of a sprint is determined by scrum master, and should be same for all sprints. It is traditionally 30 days.
+* Sprints consist of the Sprint Planning, Daily Scrums, the development work, the Sprint Review, and the Sprint Retrospective.
+* "Sprint Planning" is a meeting where Release Backlogs are prioritized and scheduled. The output of this meeting is called "Sprint Backlog", the total works that will be done in the Sprint.
+* "Daily Scrum" is a daily 15 minutes meeting for development team to synchronize activities and create a plan for the next 24 hours. Daily Scrums help detecting and solving a problem before it becomes a major issue. 
+* When the sprint is completed, a "Sprint Retrospective Meeting" should be arranged in order to see the progress and discuss the improvements.
+
 
 ## Team Members
 * **Team Lead:** This role, called “Scrum Master” in Scrum or team coach or project lead in other methods, is responsible for facilitating the team, obtaining resources for it, and protecting it from problems. This role encompasses the soft skills of project management but not the technical ones such as planning and scheduling, activities which are better left to the team as a whole (more on this later).
@@ -20,4 +26,6 @@
 ![Organization structure of a small agile team.](http://www.ambysoft.com/artwork/agileTeamSmall.jpg)
 
 ## References
+* http://searchsoftwarequality.techtarget.com/definition/Scrum-sprint (Sprint)
+* http://www.scrumguides.org/scrum-guide.html (Sprint)
 * http://www.ambysoft.com/essays/agileRoles.html (Team Members)
