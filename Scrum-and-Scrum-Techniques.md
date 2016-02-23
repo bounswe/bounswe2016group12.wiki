@@ -5,7 +5,7 @@
 Product Backlog is basically collection of all user stories, cases, any other requirements collected from customers, executives, even other members for a specific product. Until release planning starts, no filtering and prioritizing processes are implemented.
 
 ### Release Backlog
-After release planning starts,
+After release planning starts, features would make the product great are selected and the selected ones are prioritized. Then amount of working hours are put for each selected one based on estimation.
 ## Meeting
 
 ## Burndown Chart
