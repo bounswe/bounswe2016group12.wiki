@@ -19,6 +19,10 @@ In a team, members should not forget that they are human beings and should not f
 etc, but without faking it. They should trust each other enough to say "yes" sometimes - they should not always insist on what they think is always correct so that the other members can express their opinions instead of thinking "why bother?". If even one person in the team is not "vulnerable" then it hurts the dynamics of the team.
 
 ## Fear of Conflict
+Teams require productive conflict in order to grow. Teams that trust one another are not afraid to engage in passionate dialogue around issues and decisions that are key to the organization's success. Teams that demonstrate this sort of teamwork typically discuss and resolve issues more quickly and completely than others, and they emerge from heated debates with no residual feelings or collateral damage, but with an eagerness and readiness to take on the next important issue.
+The ability to recognize conflict, understand the nature of conflict, and to be able to bring swift and just resolution to conflict will make team more succesfull and productive.
+
+
 
 ## Lack of Commitment
 This dysfunction describes the situation that team members do not explain their opinions clearly during meetings, and therefore the decisions are become hard to commit. This can be solved with healthy debates which all team members contributes.
