@@ -1,6 +1,22 @@
+![The holy pyramid of a dysfunctional team](http://labs.blogs.com/.a/6a00d8341caed853ef017eea23055b970d-pi)
+
 ## Absence Of Trust
 
-Among the five dysfunctions of a team, Patrick Lencioni cares about the "Absence of Trust" the most. In his opinion, it is very important for the members of team to trust each other. Before I watched the video, this statement seemed trivial. I would, of course, be more comfortable around the people I know to be good team member. However, Lencioni says he is not talking about the _predictive_ trust (not the kind of trust you have when you know each other for a long time - "he would surely perform that duty" kind), that he is talking about the _vulnerability based_ trust. In a team, members should not forget that they are human beings and should not fear to express their feelings. They should be able to say "I am sorry", "I apologize", "I need your help", "You are very good at this" etc, but without faking it. They should trust each other enough to say "yes" sometimes - they should not always insist on what they think is always correct so that the other members can express their opinions instead of thinking "why bother?". If even one person in the team is not "vulnerable" then it hurts the dynamics of the team.
+Among the five dysfunctions of a team, Patrick Lencioni cares about the "Absence of Trust" the most. In his opinion, it is very important for the members of team to trust each other. Before I watched the video, this statement seemed trivial. I would, of course, be more comfortable around the people I know to be good team member. However, Lencioni says he is not talking about the _predictive_ trust (not the kind of trust you have when you know each other for a long time - "he would surely perform that duty" kind), that he is talking about the _vulnerability based_ trust. 
+
+
+In a team, members should not forget that they are human beings and should not fear to express their feelings. They should be able to say
+
+> "I am sorry"
+
+> "I apologize" 
+
+> "I need your help"
+
+> "You are very good at this, I admire you!" 
+
+
+etc, but without faking it. They should trust each other enough to say "yes" sometimes - they should not always insist on what they think is always correct so that the other members can express their opinions instead of thinking "why bother?". If even one person in the team is not "vulnerable" then it hurts the dynamics of the team.
 
 ## Fear of Conflict
 
