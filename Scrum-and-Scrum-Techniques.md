@@ -5,6 +5,23 @@
 ## Meeting
 
 ## Burndown Chart
+Burndown chart graphically shows how much works left to do for given time.
+![burndown chart](http://www.scrumhub.com/wp-content/uploads/2014/09/burndown-chart-trend.jpg)
+
+ _General speaking the Burndown chart should consist of:_
+
+* X axis to display working days
+* Y axis to display remaining work-time
+* Ideal work-time as a guideline
+* Real progress of work.
+
+Comparing Ideal work-time with real progress we can measure performance. This will help group to adjust itself to get everything back on-track. Looking at burndown chart group can decide to do followings:
+
+1. If real progress is behind ideal work, it means project is behind schedule and group should increase their work.
+
+2. if real progress is ahead of ideal work, it means project is going good and group can relax a little bit.
+
+* ( More inclusive chart explanation: http://www.methodsandtools.com/archive/scrumburndown.php)
 
 ## Sprint 
 * Sprint is the essential part of scrum, which is a set period of time during which specific work has to be completed. The duration of a sprint is determined by scrum master, and should be same for all sprints. It is traditionally 30 days.
@@ -29,3 +46,5 @@
 * http://searchsoftwarequality.techtarget.com/definition/Scrum-sprint (Sprint)
 * http://www.scrumguides.org/scrum-guide.html (Sprint)
 * http://www.ambysoft.com/essays/agileRoles.html (Team Members)
+* http://www.methodsandtools.com/archive/scrumburndown.php (Burn-down Chart)
+* http://www.scrumhub.com/scrum-guide/burndowns/ (Burn-down Chart)
