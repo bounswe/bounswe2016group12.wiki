@@ -1,8 +1,8 @@
 [Group Members](https://github.com/bounswe/bounswe2016group12/wiki#group-members)
 
 [Group Meetings](https://github.com/bounswe/bounswe2016group12/wiki#group-meetings)
-* [Meeting 1] (https://github.com/bounswe/bounswe2016group12/wiki/Meeting-%231)
-* [Meeting 2] (https://github.com/bounswe/bounswe2016group12/wiki/Meeting-%232---23.02.2016)
+* [Meeting 1 16.02.16] (https://github.com/bounswe/bounswe2016group12/wiki/Meeting-%231)
+* [Meeting 2 23.02.16] (https://github.com/bounswe/bounswe2016group12/wiki/Meeting-%232---23.02.2016)
 
 [About Github](https://github.com/bounswe/bounswe2016group12/wiki#about-github)
 * [Issue System] (https://github.com/bounswe/bounswe2016group12/wiki/Issue-System)
