@@ -2,7 +2,10 @@
 
 ## Backlog
 ### Product Backlog
-Backlog is basically collection of all user stories collected from customers, executives, even other members for a specific product.
+Product Backlog is basically collection of all user stories collected from customers, executives, even other members for a specific product. Until release planning starts, no filtering and prioritizing processes are implemented.
+
+### Release Backlog
+After release planning starts,
 ## Meeting
 
 ## Burndown Chart
