@@ -1,7 +1,8 @@
 [Group Members](https://github.com/bounswe/bounswe2016group12/wiki#group-members)
 
 [Group Meetings](https://github.com/bounswe/bounswe2016group12/wiki#group-meetings)
-
+* [Meeting 1] (https://github.com/bounswe/bounswe2016group12/wiki/Meeting-%231)
+* [Meeting 2] 
 [About Github](https://github.com/bounswe/bounswe2016group12/wiki#about-github)
 * [Issue System] (https://github.com/bounswe/bounswe2016group12/wiki/Issue-System)
 * [Version Control System] (https://github.com/bounswe/bounswe2016group12/wiki/Version-Control-System)
