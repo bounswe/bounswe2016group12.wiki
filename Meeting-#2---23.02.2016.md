@@ -38,9 +38,9 @@
 * The Five Dysfunctions of a Team which are 'Absence of Trust','Fear of Conflict', 'Lack of Commitment' , 'Avoidance of Accountability' and 'Inattention to Results' must be described in small paragraphs.
 
 **Assignments:**
-* Ezgi Tekdemir: Absence of Trust
-* Ahmet Ercan Tekden: Burndown Chart, Fear of Conflict
-* Kayahan Taşyaran: Backlog , Avoidance of CAcountability
-* Furkan Erdem Perşembe: Minutes of Meeting , Team Members
-* İrem Zöğ: Sprint , Lack of Commitment
-* Utkan Gezer & Enes Yılmaz : Why Scrum?, Meeting, Inattention to Results
+* **Ezgi Tekdemir:** Absence of Trust
+* **Ahmet Ercan Tekden:** Burndown Chart, Fear of Conflict
+* **Kayahan Taşyaran:** Backlog , Avoidance of CAcountability
+* **Furkan Erdem Perşembe:** Minutes of Meeting , Team Members
+* **İrem Zöğ:** Sprint , Lack of Commitment
+* **Utkan Gezer & Enes Yılmaz:** Why Scrum?, Meeting, Inattention to Results
