@@ -40,7 +40,7 @@
 **Assignments:**
 * **Ezgi Tekdemir:** Absence of Trust
 * **Ahmet Ercan Tekden:** Burndown Chart, Fear of Conflict
-* **Kayahan Taşyaran:** Backlog , Avoidance of CAcountability
+* **Kayahan Taşyaran:** Backlog , Avoidance of Accountability
 * **Furkan Erdem Perşembe:** Minutes of Meeting , Team Members
 * **İrem Zöğ:** Sprint , Lack of Commitment
 * **Utkan Gezer & Enes Yılmaz:** Why Scrum?, Meeting, Inattention to Results
