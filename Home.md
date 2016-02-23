@@ -22,6 +22,5 @@ This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://
  * [Version Control System] (https://github.com/bounswe/bounswe2016group12/wiki/Version-Control-System)
 
 ## Additional Materials and Informations
- [Example of good teamwork :)] (https://www.youtube.com/watch?v=GbbQjwLpRXw)
-
- [Good and bad teamwork practices] (https://www.youtube.com/watch?v=fUXdrl9ch_Q)
+ * [Example of good teamwork :)] (https://www.youtube.com/watch?v=GbbQjwLpRXw)
+ * [Good and bad teamwork practices] (https://www.youtube.com/watch?v=fUXdrl9ch_Q)
