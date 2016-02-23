@@ -2,7 +2,7 @@
 
 ## Absence Of Trust
 
-Among the five dysfunctions of a team, Patrick Lencioni cares about the "Absence of Trust" the most. In his opinion, it is very important for the members of team to trust each other. Before I watched the video, this statement seemed trivial. I would, of course, be more comfortable around the people I know to be good team member. However, Lencioni says he is not talking about the _predictive_ trust (not the kind of trust you have when you know each other for a long time - "he would surely perform that duty" kind), that he is talking about the _vulnerability based_ trust. 
+Among the five dysfunctions of a team, Patrick Lencioni cares about the "Absence of Trust" the most. In his opinion, it is very important for the members of team to trust each other. Before I watched the [video](https://www.youtube.com/watch?v=6sqvWEI1CVg&spfreload=10), this statement seemed trivial. I would, of course, be more comfortable around the people I know to be good team member. However, Lencioni says he is not talking about the _predictive_ trust (not the kind of trust you have when you know each other for a long time - "he would surely perform that duty" kind), that he is talking about the _vulnerability based_ trust. 
 
 
 In a team, members should not forget that they are human beings and should not fear to express their feelings. They should be able to say
