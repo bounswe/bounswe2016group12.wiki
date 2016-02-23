@@ -4,4 +4,4 @@
 
 [About Github](https://github.com/bounswe/bounswe2016group12/wiki#about-github)
 
-[Team working,communication, lifecycles]
+[Team working,communication, lifecycles] (https://github.com/bounswe/bounswe2016group12/wiki#team-working-communication-lifecycles)
