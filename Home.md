@@ -25,3 +25,4 @@ This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://
  * [Example of good teamwork :)] (https://www.youtube.com/watch?v=GbbQjwLpRXw)
  * [Good and bad teamwork practices] (https://www.youtube.com/watch?v=fUXdrl9ch_Q)
  * [The power of teamwork] (https://www.youtube.com/watch?v=Pxf6EtskpRs&index=1&list=PLJtw61qZ4J7vWkGjhJOER4Iyr00tddrmU)
+ * ![Five dysfunctions of a team] (http://www.tablegroup.com/books/dysfunctions)
