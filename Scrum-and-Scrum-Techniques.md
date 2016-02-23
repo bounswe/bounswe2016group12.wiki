@@ -2,7 +2,7 @@
 
 ## Backlog
 ### Product Backlog
-Product Backlog is basically collection of all user stories collected from customers, executives, even other members for a specific product. Until release planning starts, no filtering and prioritizing processes are implemented.
+Product Backlog is basically collection of all user stories, cases, any other requirements collected from customers, executives, even other members for a specific product. Until release planning starts, no filtering and prioritizing processes are implemented.
 
 ### Release Backlog
 After release planning starts,
@@ -52,3 +52,4 @@ Comparing Ideal work-time with real progress we can measure performance. This wi
 * http://www.ambysoft.com/essays/agileRoles.html (Team Members)
 * http://www.methodsandtools.com/archive/scrumburndown.php (Burn-down Chart)
 * http://www.scrumhub.com/scrum-guide/burndowns/ (Burn-down Chart)
+* https://en.wikipedia.org/wiki/Scrum_(software_development)#Product_backlog (Backlog)
