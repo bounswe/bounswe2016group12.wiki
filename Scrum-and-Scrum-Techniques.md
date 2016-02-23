@@ -5,7 +5,8 @@
 Product Backlog is basically collection of all user stories, cases, any other requirements collected from customers, executives, even other members for a specific product. Until release planning starts, no filtering and prioritizing processes are implemented. Also Product Backlog ensures the development team has work that maximizes business benefit to the product owner.
 
 ### Release Backlog
-After release planning starts, features would make the product great are selected and the selected ones are prioritized. Then amount of working hours are put for each selected one based on estimation. Sometimes larger tasks are in Release Backlog can be divided into smaller manageable tasks. There are many techniques for estimation. For example, Story Points. 
+After release planning starts, features would make the product great are selected and the selected ones are prioritized. Then amount of working hours are put for each selected one based on estimation. Sometimes larger tasks are in Release Backlog can be divided into smaller manageable tasks. There are many techniques for estimation. For example, Story Points where estimates are made relative to build a small component with a known level of difficulty. However, one question is unanswered with that approach. When the product will be shipped? The approach that answers the question is estimating work in hours. There are some methodologies while using that approach. 
+
 ## Meeting
 
 ## Burndown Chart
