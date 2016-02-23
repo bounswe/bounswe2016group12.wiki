@@ -4,6 +4,7 @@
 
 [About Github](https://github.com/bounswe/bounswe2016group12/wiki#about-github)
 * [Issue System] (https://github.com/bounswe/bounswe2016group12/wiki/Issue-System)
+* [Version Control System] (https://github.com/bounswe/bounswe2016group12/wiki/Version-Control-System)
 
 [Team working,communication, lifecycles] (https://github.com/bounswe/bounswe2016group12/wiki#team-working-communication-lifecycles)
 * [Five Dysfunctions of a team] (https://github.com/bounswe/bounswe2016group12/wiki/Five-Dysfunctions-of-a-team)
