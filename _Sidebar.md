@@ -10,5 +10,4 @@
 
 [Team working,communication, lifecycles] (https://github.com/bounswe/bounswe2016group12/wiki#team-working-communication-lifecycles)
 * [Five Dysfunctions of a team] (https://github.com/bounswe/bounswe2016group12/wiki/Five-Dysfunctions-of-a-team)
-
 * [Scrum and Scrum Techniques] (https://github.com/bounswe/bounswe2016group12/wiki/Scrum-and-Scrum-Techniques)
