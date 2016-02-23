@@ -1,5 +1,4 @@
-# Why Scrum
-----
+## Why Scrum
 
 ## Backlog
 
