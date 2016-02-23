@@ -5,3 +5,4 @@
 [About Github](https://github.com/bounswe/bounswe2016group12/wiki#about-github)
 
 [Team working,communication, lifecycles] (https://github.com/bounswe/bounswe2016group12/wiki#team-working-communication-lifecycles)
+* [Five dysfunctions of a team] (https://github.com/bounswe/bounswe2016group12/wiki/Five-Dysfunctions-of-a-team)
