@@ -23,3 +23,4 @@ This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://
 
 ## Additional Materials and Informations
  [Example of good teamwork :)] (https://www.youtube.com/watch?v=GbbQjwLpRXw)
+ [Good and bad teamwork practices] (https://www.youtube.com/watch?v=fUXdrl9ch_Q)
