@@ -54,3 +54,4 @@ Comparing Ideal work-time with real progress we can measure performance. This wi
 * http://www.methodsandtools.com/archive/scrumburndown.php (Burn-down Chart)
 * http://www.scrumhub.com/scrum-guide/burndowns/ (Burn-down Chart)
 * https://en.wikipedia.org/wiki/Scrum_(software_development)#Product_backlog (Backlog)
+* https://www.mountaingoatsoftware.com/agile/scrum/product-backlog (Backlog)
