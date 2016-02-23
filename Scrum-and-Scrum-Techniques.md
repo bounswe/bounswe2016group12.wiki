@@ -19,3 +19,4 @@
 ![Organization structure of a small agile team.](http://www.ambysoft.com/artwork/agileTeamSmall.jpg)
 
 ## References
+* http://www.ambysoft.com/essays/agileRoles.html (Team Members)
