@@ -21,6 +21,7 @@ etc, but without faking it. They should trust each other enough to say "yes" som
 ## Fear of Conflict
 
 ## Lack of Commitment
+This dysfunction describes the situation that team members do not explain their opinions clearly during meetings, and therefore the decisions are become hard to commit. This can be solved with healthy debates which all team members contributes.
 
 ## Avoidance of Accountability
 
