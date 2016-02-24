@@ -28,12 +28,15 @@ The ability to recognize conflict, understand the nature of conflict, and to be 
 This dysfunction describes the situation that team members do not explain their opinions clearly during meetings, and therefore the decisions are become hard to commit. This can be solved with healthy debates which all team members contributes.
 
 ## Avoidance of Accountability
+Avoidance of accountability emerges when lack of commitment exists. When teams do not commit, you cannot have accountability if they have not clearly bought into the plan.
+ 
 
 ## Inattention to Results
 
 ## References
  * https://en.wikipedia.org/wiki/The_Five_Dysfunctions_of_a_Team
  * http://flpbs.fmhi.usf.edu/pdfs/Five%20Dysfunctions%20of%20a%20Team.pdf
+ * https://www.talentsquare.com/blog/book-summary-the-five-dysfunctions-of-a-team/
 
 ## See Also
  * [Absence of Trust] (https://www.youtube.com/watch?v=q4J9BHTtCxQ)
