@@ -28,7 +28,7 @@ The ability to recognize conflict, understand the nature of conflict, and to be 
 This dysfunction describes the situation that team members do not explain their opinions clearly during meetings, and therefore the decisions are become hard to commit. This can be solved with healthy debates which all team members contributes.
 
 ## Avoidance of Accountability
-Avoidance of accountability emerges when lack of commitment exists. When teams do not commit, you cannot have accountability if they have not clearly bought into the plan.
+Avoidance of accountability emerges when lack of commitment exists. When teams do not commit, you cannot have accountability if they have not clearly bought into the plan. Peer to peer accountability is a key for a high performing team. Since team members avoid of accounting each other, it leads to missing deadlines and key deliverables. Accountability of team members clarifies team's standards, objectives and which objectives are done by whom. Also accountability provides a performance improvement via peer 2 peer pressure. Identifying and solving potential problems via asking without hestitation is also an advantage of accountability in a team.
  
 
 ## Inattention to Results
