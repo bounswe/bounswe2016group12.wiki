@@ -40,8 +40,8 @@ Avoidance of accountability emerges when lack of commitment exists. When teams d
  * http://blog.lawyerswithpurpose.com/2013/09/the-five-dysfunctions-of-a-team-4-avoidance-of-accountability.html
 
 ## See Also
- * [Absence of Trust] (https://www.youtube.com/watch?v=q4J9BHTtCxQ)
- * [Fear of Conflict] (https://www.youtube.com/watch?v=u4Pi7dbdTiQ)
- * [Lack of Commitment] (https://www.youtube.com/watch?v=MXUcIxx-WT8)
- * [Avoidance of Accountability] (https://www.youtube.com/watch?v=aXyAFfVXf3U)
  * [Inattention to Results] (https://www.youtube.com/watch?v=Gjr3IZ1mFf8)
+ * [Avoidance of Accountability] (https://www.youtube.com/watch?v=aXyAFfVXf3U)
+ * [Lack of Commitment] (https://www.youtube.com/watch?v=MXUcIxx-WT8)
+ * [Fear of Conflict] (https://www.youtube.com/watch?v=u4Pi7dbdTiQ)
+ * [Absence of Trust] (https://www.youtube.com/watch?v=q4J9BHTtCxQ)
