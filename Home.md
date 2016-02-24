@@ -14,8 +14,8 @@ This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://
  * [İrem Zöğ](https://github.com/bounswe/bounswe2016group12/wiki/%C4%B0rem-Z%C3%B6%C4%9F)
 
 ## Group Meetings
- * [Meeting 1 - (16.02.2016)](https://github.com/bounswe/bounswe2016group12/wiki/Meeting-%231)
- * [Meeting 2 - (23.02.2016)](https://github.com/bounswe/bounswe2016group12/wiki/Meeting-%232---23.02.2016)
+ * [Meeting 1  (16.02.2016)](https://github.com/bounswe/bounswe2016group12/wiki/Meeting-%231)
+ * [Meeting 2  (23.02.2016)](https://github.com/bounswe/bounswe2016group12/wiki/Meeting-%232---23.02.2016)
 
 ## About Github
  * [Issue System] (https://github.com/bounswe/bounswe2016group12/wiki/Issue-System)
