@@ -1,4 +1,4 @@
-[Group Members](https://github.com/bounswe/bounswe2016group12/wiki#group-members)
+Group Members
 * [Ahmet Ercan Tekden](https://github.com/bounswe/bounswe2016group12/wiki/Ahmet-Ercan-Tekden)
 * [Furkan Erdem Perşembe](https://github.com/bounswe/bounswe2016group12/wiki/Furkan-Erdem-Per%C5%9Fembe)
 * [İsmail Levent Baş](https://github.com/bounswe/bounswe2016group12/wiki/%C4%B0smail-Levent-Ba%C5%9F)
@@ -8,14 +8,14 @@
 * [İsmail Enes Yılmaz](https://github.com/bounswe/bounswe2016group12/wiki/%C4%B0smail-Enes-Y%C4%B1lmaz)
 * [İrem Zöğ](https://github.com/bounswe/bounswe2016group12/wiki/%C4%B0rem-Z%C3%B6%C4%9F)
 
-[Group Meetings](https://github.com/bounswe/bounswe2016group12/wiki#group-meetings)
+Group Meetings
 * [Meeting 1 16.02.2016] (https://github.com/bounswe/bounswe2016group12/wiki/Meeting-%231)
 * [Meeting 2 23.02.2016] (https://github.com/bounswe/bounswe2016group12/wiki/Meeting-%232---23.02.2016)
 
-[About Github](https://github.com/bounswe/bounswe2016group12/wiki#about-github)
+About Github
 * [Issue System] (https://github.com/bounswe/bounswe2016group12/wiki/Issue-System)
 * [Version Control System] (https://github.com/bounswe/bounswe2016group12/wiki/Version-Control-System)
 
-[Team working,communication, lifecycles] (https://github.com/bounswe/bounswe2016group12/wiki#team-working-communication-lifecycles)
+Team working,communication, lifecycles 
 * [Five Dysfunctions of a team] (https://github.com/bounswe/bounswe2016group12/wiki/Five-Dysfunctions-of-a-team)
 * [Scrum and Scrum Techniques] (https://github.com/bounswe/bounswe2016group12/wiki/Scrum-and-Scrum-Techniques)
