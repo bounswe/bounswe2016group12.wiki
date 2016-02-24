@@ -31,6 +31,8 @@ This dysfunction describes the situation that team members do not explain their 
 
 ## Inattention to Results
 
+## References
+
 ## See Also
  * [Absence of Trust] (https://www.youtube.com/watch?v=q4J9BHTtCxQ)
  * [Fear of Conflict] (https://www.youtube.com/watch?v=u4Pi7dbdTiQ)
