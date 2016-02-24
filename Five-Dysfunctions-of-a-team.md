@@ -33,6 +33,7 @@ This dysfunction describes the situation that team members do not explain their 
 
 ## References
  * https://en.wikipedia.org/wiki/The_Five_Dysfunctions_of_a_Team
+ * http://flpbs.fmhi.usf.edu/pdfs/Five%20Dysfunctions%20of%20a%20Team.pdf
 
 ## See Also
  * [Absence of Trust] (https://www.youtube.com/watch?v=q4J9BHTtCxQ)
