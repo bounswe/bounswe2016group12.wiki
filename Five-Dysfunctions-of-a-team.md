@@ -37,6 +37,7 @@ Avoidance of accountability emerges when lack of commitment exists. When teams d
  * https://en.wikipedia.org/wiki/The_Five_Dysfunctions_of_a_Team
  * http://flpbs.fmhi.usf.edu/pdfs/Five%20Dysfunctions%20of%20a%20Team.pdf
  * https://www.talentsquare.com/blog/book-summary-the-five-dysfunctions-of-a-team/
+ * http://blog.lawyerswithpurpose.com/2013/09/the-five-dysfunctions-of-a-team-4-avoidance-of-accountability.html
 
 ## See Also
  * [Absence of Trust] (https://www.youtube.com/watch?v=q4J9BHTtCxQ)
