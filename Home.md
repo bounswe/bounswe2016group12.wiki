@@ -27,3 +27,12 @@ This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://
  * [The power of teamwork] (https://www.youtube.com/watch?v=Pxf6EtskpRs&index=1&list=PLJtw61qZ4J7vWkGjhJOER4Iyr00tddrmU)
  * [Five Dysfunctions of a team] (https://github.com/bounswe/bounswe2016group12/wiki/Five-Dysfunctions-of-a-team)
  * [Scrum and Scrum Techniques](https://github.com/bounswe/bounswe2016group12/wiki/Scrum-and-Scrum-Techniques)
+
+## About User Stories
+ * (https://www.mountaingoatsoftware.com/agile/user-stories)
+ * (http://www.agilemodeling.com/artifacts/userStory.htm)
+ * (https://en.wikipedia.org/wiki/User_story)
+ * (https://help.rallydev.com/writing-great-user-story)
+ * (http://guide.agilealliance.org/guide/user-stories.html)
+ * (https://www.youtube.com/watch?v=LGeDZmrWwsw)
+ * (https://www.youtube.com/watch?v=yux26dR2s_c)
