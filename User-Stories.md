@@ -18,6 +18,8 @@
 
 * As a user I can see related posts on my feed so that I can follow my interests.
 
+* As a product owner, I want users' location should be given automatically so that they do not have to tackle with giving location.
+
 * As a guest I can easily sign up so that I can use the network in a more efficient way.
 
 * As a user I can report an inappropriate post so that I won't see it and the network is clean.
