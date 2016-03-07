@@ -4,7 +4,7 @@
 
 [Ekşi Sözlük ] (https://www.eksisozluk.com/)
 
-It was found by Sedat Kapanoğlu in 1999. Ekşi Sözlük uses Rookie System to filter new members before they become permanent members. The condition to pass the system is posting comments in accordance with the sözlük format. In Ekşi Sözlük, when a user posts a comment, including illegal contents, his account can be deleted by administrators. In Sözlük, users' location does not appear when they post a comment or topic. Up/down and sharing comments in other social media platform (Facebook, Twitter etc.) is possible without being a member. It also has a FAQ part so that 
+It was found by Sedat Kapanoğlu in 1999. Ekşi Sözlük uses Rookie System to filter new members before they become permanent members. The condition to pass the system is posting comments in accordance with the sözlük format. In Ekşi Sözlük, when a user posts a comment, including illegal contents, his account can be deleted by administrators. In sözlük, users' location does not appear when they post a comment or topic. Up/down and sharing comments in other social media platform (Facebook, Twitter etc.) is possible without being a member. It also has a FAQ part to answer most of the questions about sözlük. It checks for possible duplicates for topics and recommends you to the real topic you interest. Users can also tag subjects and their entries while commenting. While searching, it is also possible that sorting based on lexicographical order or time.
 
 #Global
 
