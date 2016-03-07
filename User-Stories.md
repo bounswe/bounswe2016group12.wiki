@@ -55,3 +55,5 @@
 * As a user I want to be able to search according to subject names so that I could easily find the topics in which I interested.
 
 * As a registered user, I want to be able to communicate other users privately so that I could get more detailed information when necessary.
+
+* As a product owner, I want to give users' location automatically so that they do not tackle with giving location.
