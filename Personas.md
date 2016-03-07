@@ -2,7 +2,7 @@
 
 ##1
 
-![](http://hizliresim.com/E88QoZ)
+![](http://i.hizliresim.com/E88QoZ.jpg)
 
 ##2
 
