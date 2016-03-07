@@ -20,3 +20,24 @@
 ###Yahoo! Answers
 
 [Yahoo! Answers](https://answers.yahoo.com/)  is a community-driven question-and-answer site launched by Yahoo! on June 28, 2005 that allows users to both submit questions to be answered and answer questions asked by other users. Yahoo! Answers don't have any Android or iOS application.
+
+###4chan
+
+_[4chan](http://www.4chan.org/) is an English-language imageboard website. Users generally post anonymously, with the most recent posts appearing above the rest. 4chan is split into various boards with their own specific content and guidelines. Registration is not required, nor is it possible (except for staff). - [4chan on Wikipedia](https://en.wikipedia.org/wiki/4chan)_
+
+- An imageboard which consists of pre-defined boards for various topics.
+- Threads are the main blocks of content found within each board.
+- Reply to threads are the secondary blocks of content.
+- Anyone can start a thread and anyone can reply to them.
+- Replies do not require an image, but starting a new thread does.
+- It is not possible to register, therefore claim the property of the posts made.
+- There is a limit to the amount of threads kept within a board.
+- With the creation of each thread, the thread with the least recent activity gets pruned.
+- There is a limit to the amount of images that can be posted per thread.
+- Sorting order of threads is customizable. Replies are sorted according to the times they were posted, which cannot be changed.
+
+Although 4chan is a place for collaborative concept mapping and discovery, it is mostly known for its bad reputation which won't ever come off, therefore definitely needs a replacement. Our project offers functionalities similar to 4chan's and comes along with some remarkable improvements including:
+
+- User profiles
+- Personalized user experience
+- Better categorization of content
