@@ -41,3 +41,9 @@ Although 4chan is a place for collaborative concept mapping and discovery, it is
 - User profiles
 - Personalized user experience
 - Better categorization of content
+
+###HowStuffWorks
+[HowStuffWorks](http://www.howstuffworks.com/app.htm) is a place for learning about what you wonder about the world, basically. The authors of the website give the users reliable, easy to understand answers. The site consists of main categories like science, culture, health etc. and it also has videos, podcasts and quizzes. HowStuffWorks has a website  and Android and iOS applications.  
+
+Although it is a very good application to learn, it does not allow users to colloborate so it really is not an interactive app. If users want to learn something about the world, they would have to write to the authors and wait for an article about their question. In our app, however, users may get answers instantly since the amount of visitors surely be more than the amount of authors in a given time. Users will have profiles in our app unlike this one.  
+
