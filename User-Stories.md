@@ -43,3 +43,13 @@
 * As a developer I can see a detailed analytics of application and website so that I can decide which features will enter and exit.
 
 * As a user I can add images to my questions and answers so that I can ask stronger questions, and I can answer in a better way.
+
+* As a system administrator I want an auto-block system for inappropriate posts so that I don't have to deal with them.
+
+* As a registered user I want to be able to post images so that I could make a vivid impression about the topic.
+
+* As a user I want to see the highest rated post on the top of the page so the most reliable post will be easily reached.
+
+* As a user I want to be able to search according to subject names so that I could easily find the topics in which I interested.
+
+* As a registered user, I want to be able to communicate other users privately so that I could get more detailed information when necessary.
