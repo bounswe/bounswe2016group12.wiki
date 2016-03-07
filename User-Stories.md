@@ -61,12 +61,25 @@
   1. Verify that there is a button to change sorting order of page.
   2. Verify that user can select a custom sorting behaviour for posts.
   3. Verify that edited answers are included in sort according to their most recent edit.
+
 * As a user I want to see old revisions of an answer given to a question and to see how many vote a revision takes when it was current answer of user so that I can see if people still agree with answerers current answer to the question.
 
   1. Verify that there is an Edits button for answers.
   2. Verify that it show old edits of answer.
   3. Verify that it shows how many upvote each edit have.
 
+* As a user I sometimes want to see answers coming from only certain locations so that I can point of view of people from different locations.
+  
+  1. Verify that there is a button for location filter.
+  2. Verify that user can select countries from filter.
+  3. Verify that when multiple location selected from filter, answerers have location tag next to them.
+
+* As a Turkish talking user I want to use application turkish so that I can have easier time using it.
+
+  1. Verify that there is a language dropdown menu to select language.
+  2. Verify that a suggested language is selected according to users location.
+  3. Verify that user have custom language from his old login sessions.
+ 
 * As a famous person, I want your website to require identity verification for famous titles to prevent impostors from expressing their own ideas as if they were of someone famous, like myself.
 
 * As a casual user, I want the content to be tagged so that they can be grouped into topics that I can follow.
