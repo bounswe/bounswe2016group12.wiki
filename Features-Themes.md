@@ -1,4 +1,4 @@
-  ## Features
+  ## Features ##
 
    1. Feed
    2. Trending topic (created automatically based on user's interests and/or location)
