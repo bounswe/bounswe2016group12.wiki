@@ -12,3 +12,7 @@
 ###Ask.fm
 
 [Ask.fm](https://ask.fm/) is a global social networking site where users create profiles and can send each other questions. The site was founded in Latvia and launched on June 16, 2010. Ask.fm has official [Android](https://play.google.com/store/apps/details?id=com.askfm&hl=en) and [iOS](https://itunes.apple.com/us/app/askfm/id635896473?mt=8) applications.
+
+###Yahoo! Answers
+
+[Yahoo! Answers](https://answers.yahoo.com/)  is a community-driven question-and-answer site launched by Yahoo! on June 28, 2005 that allows users to both submit questions to be answered and answer questions asked by other users. Yahoo! Answers don't have any Android or iOS application.
