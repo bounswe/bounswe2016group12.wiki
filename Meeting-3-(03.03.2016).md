@@ -1,12 +1,12 @@
 ##Meeting #3
 
-Date: 03.03.2016
+**Date:** 03.03.2016
 
-Time: 6.04 - 6.55 pm
+**Time:** 6.04 - 6.55 pm
 
-Location: North Study Hall, Boğaziçi University
+**Location:** North Study Hall, Boğaziçi University
 
-In attendance:
+**In attendance:**
 
 * Utkan Gezer
 
@@ -22,9 +22,9 @@ In attendance:
 
 * İrem Zöğ
 
-Absent: Levent Baş
+**Absent:** Levent Baş
 
-Meeting objectives:
+**Meeting objectives:**
 
 * Talking about the project
 
@@ -34,7 +34,7 @@ Meeting objectives:
 
 * Deciding on where and when to meet next time
 
-Outcomes:
+**Outcomes:**
 
 * We thought our project is very similar to some websites like  Reddit, Quora and we talked about the features of those sites and how they could be improved.
 
@@ -67,6 +67,6 @@ Outcomes:
 
 * Next meeting will be held on Tuesday 5.30 pm. Place will be decided later.
 
-Assignments:
+**Assignments:**
 
 * Everyone (per person): (at least) one persona, five user stories, one rival site (DUE: Monday March 7th, 11.59 pm) 
