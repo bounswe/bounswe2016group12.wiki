@@ -57,3 +57,10 @@
 * As a registered user, I want to be able to communicate other users privately so that I could get more detailed information when necessary.
 
 * As a user I want to sort my newsfeed to see the most recent posts on the top of the page so that I can get up to date information.
+  1. Verify that there is a button to change sorting order of page.
+  2. Verify that user can select a custom sorting behaviour for posts.
+  3. Verify that edited answers are included in sort according to their most recent edit.
+* As a user I want to see old revisions of an answer given to a question and to see how many vote a revision takes when it was current answer of user so that I can see if people still agree with answerers current answer to the question.
+  1. Verify that there is a Edits button for answers.
+  2. Verify that it show old answers of answerer.
+  3. Verify that it shows how many upvote answerers old answer have.
