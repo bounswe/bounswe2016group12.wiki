@@ -89,3 +89,15 @@
 * As a casual user, I want to be able to create custom lists of questions and answers that I like and choose, like a music playlist, so that I can revisit the questions and answers that I liked under a title.
 
 * As a casual user, I want the questions with some specific tags to have specific color coding so that I can quickly categorize the questions wherever I see them.
+
+* As a casual user, I want to see top ten topics in each country (like a top pop songs chart) so that I can have an idea about what people from different cultures are talking about. 
+
+* As a professor, I want to be able to answer with podcasts or videos so that I can make myself clear while answering questions. 
+
+* As a registered user, I want to see related questions to my question whenever I post one so that I can learn from these ones. 
+
+* As a registered user, I want to get notifications whenever someone answers my question/adds a comment so that I will not have to refresh the page until I see the answer.
+
+* As a registered user, I want to be able to open a survey so that I will know what majority thinks about my question. 
+
+* As a student, I want to be able to type a textbook's name and see questions related to that textbook so that I will do my homework easier. 
