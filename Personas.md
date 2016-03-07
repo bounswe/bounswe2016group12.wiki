@@ -2,6 +2,8 @@
 
 ##1
 
+![](https://www.dropbox.com/s/zoiaagwcufsj1ah/persona-furkan.jpg)
+
 ##2
 
 ##3
