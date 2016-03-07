@@ -35,7 +35,7 @@ This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://
  * [Five Dysfunctions of a team] (https://github.com/bounswe/bounswe2016group12/wiki/Five-Dysfunctions-of-a-team)
  * [Scrum and Scrum Techniques](https://github.com/bounswe/bounswe2016group12/wiki/Scrum-and-Scrum-Techniques)
 
-## User Stories
+## User Storiey Guides
  * https://www.mountaingoatsoftware.com/agile/user-stories
  * http://www.agilemodeling.com/artifacts/userStory.htm
  * https://en.wikipedia.org/wiki/User_story
