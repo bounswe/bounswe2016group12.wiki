@@ -15,3 +15,31 @@
 * As a guest user I want to know what this platform is about and what advantages I would have if I became a registered user by so that I would want to sign up.
 
 * As a registered user I want to comment on a subject that interests me so that I can be a part of the discussion.
+
+* As a user I can see related posts on my feed so that I can follow my interests.
+
+* As a guest I can easily sign up so that I can use the network in a more efficient way.
+
+* As a user I can report an inappropriate post so that I won't see it and the network is clean.
+
+* As a user/guest I can search with keywords so that I can easily find what I'm looking for.
+
+* As a popular user I must see my most popular questions and answers so that I can improve myself.
+
+* As a user I can look FAQ page so that I can understand how the network works.
+
+* As a popular user I must see analytics of my questions and answers so that I have a very good knowledge of myself and the network.
+
+* As a popular user I can request new features so that I can really contribute to the network.
+
+* As a non-popular user I can delete my account so that I can entirely leave the network.
+
+* As a user I can upvote/downvote a question or an answer so that the better question/answer goes up.
+
+* As a user I can edit my profile page so that other users have knowledge about me.
+
+* As a user I can change my privacy settings so that anyone can't have knowledge about me.
+
+* As a developer I can see a detailed analytics of application and website so that I can decide which features will enter and exit.
+
+* As a user I can add images to my questions and answers so that I can ask stronger questions, and I can answer in a better way.
