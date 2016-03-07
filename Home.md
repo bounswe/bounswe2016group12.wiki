@@ -5,6 +5,7 @@ This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://
  * [Project Description] (https://github.com/bounswe/bounswe2016group12/wiki/Project-Description)
  * [User Stories] (https://github.com/bounswe/bounswe2016group12/wiki/User-Stories)
  * [Personas] (https://github.com/bounswe/bounswe2016group12/wiki/Personas)
+ * [Domain Analysis] (https://github.com/bounswe/bounswe2016group12/wiki/Domain-Analysis)
 
 
 ## Group Members
