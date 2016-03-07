@@ -1,8 +1,8 @@
 This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://piazza.com/boun.edu.tr/spring2016/cmpe352/home).
 # About
  
-## Project Description
-
+## Project
+ * [Project Description]
 
 
 ## Group Members
