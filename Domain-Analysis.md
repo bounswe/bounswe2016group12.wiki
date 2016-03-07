@@ -8,3 +8,7 @@
 ###Quora
 
 [Quora ](https://www.quora.com/)is a question-and-answer website where questions are asked, answered, edited and organized by its community of users. The firm was founded in June 2009, and the website was made available to the public on June 21, 2010.Quora aggregates questions and answers to topics. Users can collaborate by editing questions and suggesting edits to other users' answers. Quora have both official [Android](https://play.google.com/store/apps/details?id=com.quora.android&hl=en) and [iOS](https://itunes.apple.com/en/app/quora/id456034437?mt=8) applications.
+
+###Ask.fm
+
+[Ask.fm](https://ask.fm/) is a global social networking site where users create profiles and can send each other questions. The site was founded in Latvia and launched on June 16, 2010. Ask.fm has official [Android](https://play.google.com/store/apps/details?id=com.askfm&hl=en) and [iOS](https://itunes.apple.com/us/app/askfm/id635896473?mt=8) applications.
