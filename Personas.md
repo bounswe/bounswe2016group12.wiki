@@ -2,7 +2,7 @@
 
 ##1
 
-![](https://www.dropbox.com/s/zoiaagwcufsj1ah/persona-furkan.jpg)
+![](http://hizliresim.com/E88QoZ)
 
 ##2
 
