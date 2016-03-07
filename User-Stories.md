@@ -66,3 +66,13 @@
   1. Verify that there is an Edits button for answers.
   2. Verify that it show old edits of answer.
   3. Verify that it shows how many upvote each edit have.
+
+* As a famous person, I want your website to require identity verification for famous titles to prevent impostors from expressing their own ideas as if they were of someone famous, like myself.
+
+* As a casual user, I want the content to be tagged so that they can be grouped into topics that I can follow.
+
+* As a professor, I want to be able to entitle myself with my degree so that I will seem as reliable as I am.
+
+* As a casual user, I want to be able to create custom lists of questions and answers that I like and choose, like a music playlist, so that I can revisit the questions and answers that I liked under a title.
+
+* As a casual user, I want the questions with some specific tags to have specific color coding so that I can quickly categorize the questions wherever I see them.
