@@ -1,5 +1,5 @@
 This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://piazza.com/boun.edu.tr/spring2016/cmpe352/home).
-# Project:
+# About
  
 ## Project Description
 
@@ -20,7 +20,7 @@ This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://
  * [Meeting 2  (23.02.2016)](https://github.com/bounswe/bounswe2016group12/wiki/Meeting-%232---23.02.2016)
  * [Meeting 3  (03.03.2016)](https://github.com/bounswe/bounswe2016group12/wiki/Meeting-3-(03.03.2016))
 
-## About Github
+## Github
  * [Issue System] (https://github.com/bounswe/bounswe2016group12/wiki/Issue-System)
  * [Version Control System] (https://github.com/bounswe/bounswe2016group12/wiki/Version-Control-System)
 
@@ -31,7 +31,7 @@ This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://
  * [Five Dysfunctions of a team] (https://github.com/bounswe/bounswe2016group12/wiki/Five-Dysfunctions-of-a-team)
  * [Scrum and Scrum Techniques](https://github.com/bounswe/bounswe2016group12/wiki/Scrum-and-Scrum-Techniques)
 
-## About User Stories
+## User Stories
  * https://www.mountaingoatsoftware.com/agile/user-stories
  * http://www.agilemodeling.com/artifacts/userStory.htm
  * https://en.wikipedia.org/wiki/User_story
