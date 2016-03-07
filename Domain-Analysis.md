@@ -1,5 +1,9 @@
 #Local
 
+### Ekşi Sözlük
+
+[Ekşi Sözlük ] (https://www.eksisozluk.com/)
+
 #Global
 
 ###Reddit
