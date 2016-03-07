@@ -79,7 +79,10 @@
   1. Verify that there is a language dropdown menu to select language.
   2. Verify that a suggested language is selected according to users location.
   3. Verify that user have custom language from his old login sessions.
- 
+
+* As a Turkish talking user I want to see only turkish answers so that I can understand them.
+  1. Verify that there are checkboxes for each language in users profile.
+
 * As a famous person, I want your website to require identity verification for famous titles to prevent impostors from expressing their own ideas as if they were of someone famous, like myself.
 
 * As a casual user, I want the content to be tagged so that they can be grouped into topics that I can follow.
