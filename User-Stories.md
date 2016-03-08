@@ -104,3 +104,17 @@
 * As a registered user, I want to be able to open a survey so that I will know what majority thinks about my question. 
 
 * As a student, I want to be able to type a textbook's name and see questions related to that textbook so that I will do my homework easier. 
+
+* As a registered user, I want to see topics/questions related my interests on my feed so that I can spend time amusingly and reach good contents in terms of quality.
+
+* As a user, I want to add my interests on my profile while signing up the site or editing my profile so that the suggestion mechanism of the site can suggest the contents related my interests to me during touring the site.
+
+* As an advanced user, I want that the contents/topics/question which I have already encountered should be specified as the duplicate, so that I wouldn't have to see the excess of the contents.
+
+* As a common user, I want to log off my account before leaving from the site so that I can be sure about I'm in safe.
+
+* As a user, I want to filter the comments/answers/contents that are below main contents/questions/answers with respect to several aspect, i.e. rating, update date, or view count etc. so that I can see the relative results with these filters.
+
+* As a newbie user, I must see the most popular contents/questions/answers and the accounts whom belong to those, so that I can reach the other contents of popular users having these accounts.
+
+* As a popular user, I want to share any content I like with my other social networks i.e facebook, twitter etc. 
