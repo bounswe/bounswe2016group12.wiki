@@ -141,8 +141,14 @@
    * As a professor, I want to be able to answer with podcasts or videos so that I can make myself clear while answering questions. 
 
 ###20. Link topics with subtopics and display them in a schema
-###21. Ask questions anonymousely
+   * As a user I want to see subtopics and their q&a in a schema so that I can see answers easily.
+
+###21. Ask questions anonymously
+   * As a user I can ask anonymous questions so that I can ask questions that I embrass to ask.
+
 ###22. Add links to Q&A
+   * As a user I can add links to my Q&A, so that I can reference some meaningful things.
+
 ###23. Edit Q&A
    * As a user I want to see old revisions of an answer given to a question and to see how many vote a revision takes when it was current answer of user so that I can see if people still agree with answerers current answer to the question.
 
