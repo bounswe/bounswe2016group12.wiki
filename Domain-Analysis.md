@@ -19,7 +19,7 @@
 
 ###Yahoo! Answers
 
-[Yahoo! Answers](https://answers.yahoo.com/)  is a community-driven question-and-answer site launched by Yahoo! on June 28, 2005 that allows users to both submit questions to be answered and answer questions asked by other users. Yahoo! Answers don't have any Android or iOS application.
+[Yahoo! Answers](https://answers.yahoo.com/)  is a community-driven question-and-answer site launched by Yahoo! on June 28, 2005 that allows users to both submit questions to be answered and answer questions asked by other users. At Yahoo! Answers, there is a bar including frequently used titles, which eases finding questions and answers according to  users' interests. In addition, searching a topic or a question is available. Yahoo! Answers keeps mst rated answer at the top. Also, it displays both trending topics and trending users.Yahoo! Answers don't have any Android or iOS application.
 
 ###4chan
 
