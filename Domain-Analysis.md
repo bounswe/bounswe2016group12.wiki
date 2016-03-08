@@ -47,3 +47,19 @@ Although 4chan is a place for collaborative concept mapping and discovery, it is
 
 Although it is a very good application to learn, it does not allow users to colloborate so it really is not an interactive app. If users want to learn something about the world, they would have to write to the authors and wait for an article about their question. In our app, however, users may get answers instantly since the amount of visitors surely be more than the amount of authors in a given time. Users will have profiles in our app unlike this one.  
 
+###StackExchange
+
+[Stack Exchange](http://stackexchange.com/) is a network of question and answer Web sites on topics in varied fields, each site covering a specific topic, where questions, answers, and users are subject to a reputation award process. The sites are modeled after Stack Overflow, a Q&A site for computer programming questions that was the original site in this network. The reputation system allows the sites to be self-moderating.
+
+The primary purpose of each Stack Exchange site is to enable users to post questions and answer them. Users can vote on both answers and questions, and through this process users earn reputation points, a form of gamification. Users receive privileges by collecting reputation points, ranging from the ability to vote and comment on questions and answers to the ability to moderate many aspects of the site. Due to the prominence of Stack Exchange profiles in web search results and the Stack Overflow Careers job board, users may have reason to game the system. Along with posting questions and answers, users can add comments to them and edit text written by others.
+
+Stack Exchange is similar to our sites in some ways:
+1. It is also about Question answers.
+2. It allows tagging.
+3. It has a voting system.
+4. It has searching.
+Differences:
+1. Our site allows more media in questions and answers.(Pictures, Videos, Surveys, etc)
+2. Our site also has turkish localization.
+3. Our site is more about trending topics. Stack exchange has subsites which are spesific topics.
+
