@@ -1,34 +1,60 @@
 * As a user, I want that system checks automatically for possible duplicates about the topics so that I can use my time efficiently while searching.
+  
+  1. Verify that topic has duplicate and closed tag. 
 
 * As a product owner, I want to have a block/report mechanism so that I can keep track of users who generate this and handle with undesirable conditions easily.
+  
+  1. Verify that reported posts have report tag.
+
+  2. Verify that users with high contribution to report tag can be viewable from a page.
 
 * As a user, I want that nobody can vote the topics/questions other than users so that results can be more reliable and data manipulation can be stopped.
 
 * As a user, I should be able to adjust digestive time so that I can get news easily from topics which I interest and get no news from the website when I do not use it.
 
+  1. Verify that there is a selection field in user profile to select digest.
+
 * As a registered user I want to follow a topic so that I can gather some information for the paper that I'm writing.
+
+  1. Verify that topics have follow button.
 
 * As a guest user I want to read comments made by other people about some topic so that I can have an idea about the concept.
 
+  1. Verify that topic pages have comment section.
+
 * As a registered user I want to write a tweet on Twitter about the discussion that I started and give a link to that discussion so that more people can write their thoughts about the subject by clicking the link on Twitter.
+
+  1. Verify that posts have share on twitter button.
 
 * As a guest user I want to know what this platform is about and what advantages I would have if I became a registered user by so that I would want to sign up.
 
+  1. Verify that main page have faq button linking to faq page.
+
 * As a registered user I want to comment on a subject that interests me so that I can be a part of the discussion.
+
+  1. Verify that discussions have input field and submit button.
 
 * As a user I can see related posts on my feed so that I can follow my interests.
 
 * As a product owner, I want users' location should be given automatically so that they do not have to tackle with giving location.
 
+  1. Verify that client can find location of user using an API or from their ISPs.
+
 * As a guest I can easily sign up so that I can use the network in a more efficient way.
 
 * As a user I can report an inappropriate post so that I won't see it and the network is clean.
 
+  1. Verify that posts have report button.
+
 * As a user/guest I can search with keywords so that I can easily find what I'm looking for.
+
+  1. Verify that site have search field on top of page.
 
 * As a popular user I must see my most popular questions and answers so that I can improve myself.
 
 * As a user I can look FAQ page so that I can understand how the network works.
+
+  1. Verify that there is a FAQ page.
 
 * As a popular user I must see analytics of my questions and answers so that I have a very good knowledge of myself and the network.
 
