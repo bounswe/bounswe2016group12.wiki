@@ -110,3 +110,9 @@ Differences:
 2. Our site also has turkish localization.
 
 3. Our site is more about trending topics. Stack exchange has subsites which are spesific topics.
+
+###Everything2
+
+[Everything2](http://everything2.com/) or E2 for short, is a collaborative Web-based community consisting of a database of interlinked user-submitted written material. E2 is moderated for quality, but has no formal policy on subject matter. Writing on E2 covers a wide range of topics and genres, including encyclopedic articles, diary entries (known as "day logs"), poetry, humor, and fiction. 
+
+ Like other online communities, E2 has a social hierarchy and code of behavior, to which it is sometimes difficult for a newcomer to adjust. Moreover, some people complain that new users are held to a different standard from established contributors, and that their write ups are singled out for deletion regardless of content. Another complaint is that all too often, site administrators remove articles that they do not agree with or which they do not see explicit value in, thus biasing the content of the database. Others dismiss such complaints as unjustified; they observe that few communities treat newcomers exactly like long-time members, and they claim that those who learn and obey the rules are usually—though not always—treated fairly.
