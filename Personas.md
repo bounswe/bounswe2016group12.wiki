@@ -22,6 +22,6 @@
 ![](http://i.hizliresim.com/JAAV6Q.png)
 
 ##7
-![](http://i.hizliresim.com/211PGA.png)
+![](http://i.hizliresim.com/577nr5.png)
 
 ##8
