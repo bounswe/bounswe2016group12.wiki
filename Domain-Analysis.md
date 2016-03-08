@@ -24,7 +24,7 @@
 
 * Ekşi Sözlük uses Rookie System to filter new members before they become permanent members. The condition to pass the system is posting comments in accordance with the sözlük format.  
 
-* It also has an unofficial Android application. [Ekşin](https://play.google.com/store/apps/details?id=org.eksin)
+* It has an unofficial Android application independent of website. [Ekşin](https://play.google.com/store/apps/details?id=org.eksin)
 
 * Users' location does not appear when they post a comment or topic. 
 
