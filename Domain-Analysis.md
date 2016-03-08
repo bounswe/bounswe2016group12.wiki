@@ -2,7 +2,7 @@
 
 ### Ekşi Sözlük
 
-[Ekşi Sözlük ] (https://www.eksisozluk.com/)is a social networking and news website which is used by most people in Turkey. Most of people in young generation use to follow the news here instead of watching news sometimes. Because some entries may be more reliable. It is beneficial especially censor about some topics arrives. It was found by Sedat Kapanoğlu(ssg) in 1999. 
+[Ekşi Sözlük ] (https://www.eksisozluk.com/)is a social networking and news website which is used by most people in Turkey. This website is also known as where most of people can argue with each other with toleration. Most of people in young generation use to follow the news here instead of watching news sometimes. Because some entries may be more reliable. It is beneficial especially censor about some topics arrives. It was found by Sedat Kapanoğlu(ssg) in 1999. 
 
 #### Similarities
 
