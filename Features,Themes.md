@@ -1,6 +1,21 @@
   
-##Features
+##Themes & Features
+1. Q&A (23,24,25)
+2. Search (8,13)
+3. Notifications(1,10)
+4. Localization(11) (language,location)
+5. Tag (2,9,12)
+6. Register & Login(4)
+7. User profile (14, 18, 21)
+8. Help (15,16) (FAQ)
+9. Interface (3, 13?)
+10. Maintenance (5,6,7)
+11. Analytics (17)
+12. Android application
+13. Web
+14. Others(26)
 
+//furkan will edit this
    1. Feed
    2. Trending topic (created automatically based on user's interests and/or location)
    3. Upvote/Downvote for Q&A
@@ -19,5 +34,3 @@
    16. FAQ page
    17. Analytics tools (which country viewed my question the most etc)
    18. Being able to delete accounts
-
-##Themes
