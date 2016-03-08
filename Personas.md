@@ -19,6 +19,7 @@
 ![](http://i.hizliresim.com/JAAnyq.jpg)
 
 ##6
+![](http://i.hizliresim.com/JAAV6Q.png)
 
 ##7
 
