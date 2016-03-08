@@ -14,13 +14,23 @@
 
 *  Users can tag topics and entries while commenting.
 
+*  Sharing comments or topics in other social media platform (Facebook, Twitter etc.) is possible without being a member.
+
+* While searching, it is possible that sorting based on lexicographical order or time. Searching can be done either a member name or keywords.
+
+*  Users can also see the most recent comments about the topics in gündem tab.
+
 #### Differences 
 
 * Ekşi Sözlük uses Rookie System to filter new members before they become permanent members. The condition to pass the system is posting comments in accordance with the sözlük format.  
 
 * It also has an unofficial Android application. [Ekşin](https://play.google.com/store/apps/details?id=org.eksin)
 
-* Users' location does not appear when they post a comment or topic. Up/down and sharing comments in other social media platform (Facebook, Twitter etc.) is possible without being a member.   While searching, it is also possible that sorting based on lexicographical order or time. Searching can be done either a member name or keywords or both can be used at the same time. Users can also see the most recent comments about the topics in gündem tab but sözlük does not recommend you topics that you interest. 
+* Users' location does not appear when they post a comment or topic. 
+
+* Sözlük does not recommend you topics that you interest. 
+
+* Being a member is necessary to up/down votes.
 
 #Global
 
