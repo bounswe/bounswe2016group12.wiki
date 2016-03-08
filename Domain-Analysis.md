@@ -54,12 +54,20 @@ Although it is a very good application to learn, it does not allow users to coll
 The primary purpose of each Stack Exchange site is to enable users to post questions and answer them. Users can vote on both answers and questions, and through this process users earn reputation points, a form of gamification. Users receive privileges by collecting reputation points, ranging from the ability to vote and comment on questions and answers to the ability to moderate many aspects of the site. Due to the prominence of Stack Exchange profiles in web search results and the Stack Overflow Careers job board, users may have reason to game the system. Along with posting questions and answers, users can add comments to them and edit text written by others.
 
 Stack Exchange is similar to our sites in some ways:
+
 1. It is also about Question answers.
+
 2. It allows tagging.
+
 3. It has a voting system.
+
 4. It has searching.
+
 Differences:
+
 1. Our site allows more media in questions and answers.(Pictures, Videos, Surveys, etc)
+
 2. Our site also has turkish localization.
+
 3. Our site is more about trending topics. Stack exchange has subsites which are spesific topics.
 
