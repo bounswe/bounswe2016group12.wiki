@@ -58,17 +58,31 @@
 
 * As a popular user I must see analytics of my questions and answers so that I have a very good knowledge of myself and the network.
 
+  1. Verify that user profile have analytics button linking to analytics page.
+
 * As a popular user I can request new features so that I can really contribute to the network.
+
+  1. Verify that site have suggestions button linking to suggestions page.
+
+  2. Verify that suggestions page have suggestion box and sent button.
 
 * As a non-popular user I can delete my account so that I can entirely leave the network.
 
+  1. Verify that user stays.
+
 * As a user I can upvote/downvote a question or an answer so that the better question/answer goes up.
 
+  1. Verify that posts have upvote and downvote buttons.
+
 * As a user I can edit my profile page so that other users have knowledge about me.
+
+  1. Verify that user profiles have information that can be edited. 
 
 * As a user I can change my privacy settings so that anyone can't have knowledge about me.
 
 * As a developer I can see a detailed analytics of application and website so that I can decide which features will enter and exit.
+
+  1. Verify that developer page have analytics link.
 
 * As a user I can add images to my questions and answers so that I can ask stronger questions, and I can answer in a better way.
 
@@ -79,6 +93,8 @@
 * As a user I want to see the highest rated post on the top of the page so the most reliable post will be easily reached.
 
 * As a user I want to be able to search according to subject names so that I could easily find the topics in which I interested.
+
+  1. Verify that search field have autocomplete for topic names,where user can select which to search.
 
 * As a registered user, I want to be able to communicate other users privately so that I could get more detailed information when necessary.
 
