@@ -140,6 +140,9 @@
 
 ###19. Embed Media into Q&A
    * As a user I can add images to my questions and answers so that I can ask stronger questions, and I can answer in a better way.
+
+   i. Check that user can upload images with most commonly used image file extensions with given memory limit.
+
    * As a registered user I want to be able to post images so that I could make a vivid impression about the topic.
    * As a professor, I want to be able to answer with podcasts or videos so that I can make myself clear while answering questions. 
 
