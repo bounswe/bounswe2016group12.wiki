@@ -173,3 +173,6 @@
 
       1. Verify that posts have share on twitter button.
    * As a popular user, I want to share any content I like with my other social networks i.e facebook, twitter etc.
+
+      1. Verify that user can login the social network account successfully.
+      2. Verify that user can share successfylly.
