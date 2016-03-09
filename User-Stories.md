@@ -149,6 +149,8 @@
 ###21. Ask questions anonymously
    * As a user I can ask anonymous questions so that I can ask questions that I embrass to ask.
 
+    1. Check that putting an anonymous/unanonymous option before asking a question so that her username cannot be seen.
+
 ###22. Add links to Q&A
    * As a user I can add links to my Q&A, so that I can reference some meaningful things.
 
