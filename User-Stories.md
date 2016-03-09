@@ -157,7 +157,7 @@
 ###22. Add links to Q&A
    * As a user I can add links to my Q&A, so that I can reference some meaningful things.
    
-   1. Verify that when the user add links, link URL's appear as expected.
+     1. Verify that when the user add links, link URL's appear as expected.
 
 ###23. Edit Q&A
    * As a user I want to see old revisions of an answer given to a question and to see how many vote a revision takes when it was current answer of user so that I can see if people still agree with answerers current answer to the question.
