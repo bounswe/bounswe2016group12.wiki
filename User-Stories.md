@@ -111,6 +111,7 @@
    * As a professor, I want to be able to entitle myself with my degree so that I will seem as reliable as I am.
     
     1. Verify that when his profile is visited, his title appears below his name first.
+
    * As a user, I want to add my interests on my profile while signing up the site or editing my profile so that the suggestion mechanism of the site can suggest the contents related my interests to me during touring the site.
 
 ###15. A page for the users to freely request new features
