@@ -1,7 +1,7 @@
 #Requirements
 
 ## Summary
-
+The system is a web and android crowdsourcing application to collect information about inter-related subjects across global users in . Users will be able to introduce topics, typed relationships between topics, and supporting resources and conversations surrounding these subjects. Users will effectively be able to weave meaningful (processable) relationships between tweets, news, blogs, and additional user posts in this application. Subjects will be driven by the interests of users.
 ## Glossary
 
 ## Requirements
