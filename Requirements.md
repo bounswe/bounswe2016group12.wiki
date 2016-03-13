@@ -6,7 +6,7 @@ The system is a web and android crowdsourcing application to collect information
 
 ## Requirements
 
- 1. Functional Requirements
+###1. Functional Requirements
     1. 1. Sign-Up/Login Requirements 
     1. 2. User Requirements
          1. 2. 1. Guest User Requirements
@@ -19,7 +19,7 @@ The system is a web and android crowdsourcing application to collect information
     1. 5. Rating System Requirements 
     1. 6. Help & Support Requirements
     1. 7. Location Requirements
- 2. Non-Functional Requirements
+###2. Non-Functional Requirements
     2. 1. Language
     2. 2. Analytics
     2. 3. Supportability and Maintainability
