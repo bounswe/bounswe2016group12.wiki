@@ -41,6 +41,9 @@ The system is a web and android crowdsourcing application to collect information
     * A member shall see trending topics based on country.
     * A user shall see trending topics based on country.
     * A member shall define a username and change it only with consent of administration.
+    * A member shall be able to report inappropriate posts.
+    * A member shall be able to delete his/her account.
+    * A member shall see related questions to his/her questions. 
 
 ####1. 2. 3. Popular User Requirements
 
@@ -56,6 +59,8 @@ The system is a web and android crowdsourcing application to collect information
     * A user shall not be upvote/downvote a post.
     * A member shall be upvote/downvote a post.
 ###1. 6. Help & Support Requirements
+    * A member shall be able to request new features.
+    * A user shall be able to access FAQ page.
 
 ###1. 7. Location Requirements
 
@@ -66,6 +71,7 @@ The system is a web and android crowdsourcing application to collect information
 
 ###1. 9. Notification Requirements
     * A member shall get notifications on phone when needed.
+    * A member shall receive periodical digest on mail about the topic of interest.
 
 ##2. Non-Functional Requirements
 
