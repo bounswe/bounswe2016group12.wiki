@@ -45,14 +45,19 @@ The system is a web and android crowdsourcing application to collect information
     * A user shall see trending topics based on country.
     * A member shall define a username and change it only with consent of administration.
     * A member shall be able to report inappropriate posts.
+    * A member shall be able to add the information about him/herself into the his/her user account.
+    * A member shall be able to edit the information which has added into him/her user profile page before.
     * A member shall be able to delete his/her account.
     * A member shall see related questions to his/her questions. 
     * A member shall be able to add links to his/her questions in a way that link URL's appear as expected.
     * A member shall be able to open a survey so that s/he knows what other people think about his/her question.
     * A member shall be able to login his/her social media account successfully.
     * The system shall provide a customizable list page for topics.
+    * The system shall be able to provide the suggestions which are related with a user interests for the user.
+    * The system shall enable the persons who have professional title to entitle themselves with their degrees so that when their profiles are visited, their titles appear below their names first. 
 
 ####1. 2. 3. Popular User Requirements
+    * The system shall be able to approve official accounts of famous people. 
 
 ###1. 3. Search Requirements
 
