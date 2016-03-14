@@ -1,6 +1,6 @@
 |Communication Plan |                       |
 | ----------------- | --------------------- |
-| Audience | Ahmet Ercan Tekden,Kayahan Taşyaran,Furkan Erdem Perşembe,İsmail Levent Baş, Mehmet Utkan Gezer<br>Ezgi Tekdemir,İsmail Enes Yılmaz,İrem Zöğ|
+| Audience | Ahmet Ercan Tekden,Kayahan Taşyaran<br>Furkan Erdem Perşembe,İsmail Levent Baş<br> Mehmet Utkan Gezer, Ezgi Tekdemir<br>İsmail Enes Yılmaz,İrem Zöğ|
 |Purpose/Message |Task division, assignment and weekly review|
 |Delivery Method |face to face|
 | Where |student lounge|
