@@ -35,7 +35,7 @@
 
    * As a system administrator I want an auto-block system for inappropriate posts so that I don't have to deal with them.
 
-###7. Report abuse
+###7. Report abuse - İrem
    * As a user I can report an inappropriate post so that I won't see it and the network is clean.
 
       1. Verify that posts have report button.
@@ -63,7 +63,7 @@
 
    * As a casual user, I want the questions with some specific tags to have specific color coding so that I can quickly categorize the questions wherever I see them.
 
-###10. Periodical digest on mail (based on topics that may interest the user)
+###10. Periodical digest on mail (based on topics that may interest the user) - İrem
    * As a user, I should be able to adjust digestive time so that I can get news easily from topics which I interest and get no news from the website when I do not use it.
 
       1. Verify that there is a selection field in user profile to select digest.
@@ -88,7 +88,7 @@
    * As a Turkish talking user I want to see only turkish answers so that I can understand them.
       1. Verify that there are checkboxes for each language in users profile.
 
-###12. Suggestions based on user's viewed questions/topics
+###12. Suggestions based on user's viewed questions/topics - İrem
    * As a registered user, I want to see related questions to my question whenever I post one so that I can learn from these ones.
 
 ###13. Sorting feature (flexible - can either sort by top rated answer or time)
@@ -114,13 +114,13 @@
 
    * As a user, I want to add my interests on my profile while signing up the site or editing my profile so that the suggestion mechanism of the site can suggest the contents related my interests to me during touring the site.
 
-###15. A page for the users to freely request new features
+###15. A page for the users to freely request new features - İrem
    * As a popular user I can request new features so that I can really contribute to the network.
 
       1. Verify that site have suggestions button linking to suggestions page.
       2. Verify that suggestions page have suggestion box and sent button.
 
-###16. FAQ page
+###16. FAQ page - İrem
    * As a user I can look FAQ page so that I can understand how the network works.
 
       1. Verify that there is a FAQ page.
@@ -133,7 +133,7 @@
 
       1. Verify that developer page have analytics link.
 
-###18. Being able to delete accounts
+###18. Being able to delete accounts - İrem
    * As a non-popular user I can delete my account so that I can entirely leave the network.
 
       1. Verify that user stays.
