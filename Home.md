@@ -10,7 +10,7 @@ This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://
  * [Domain Analysis] (https://github.com/bounswe/bounswe2016group12/wiki/Domain-Analysis)
  * [Requirements](https://github.com/bounswe/bounswe2016group12/wiki/Requirements)
  * [RAM](https://github.com/bounswe/bounswe2016group12/wiki/RAM)
- 
+ * [Communication Plan] (https://github.com/bounswe/bounswe2016group12/wiki/Communication-Plan)
 
 ## Group Members
  * [Ahmet Ercan Tekden](https://github.com/bounswe/bounswe2016group12/wiki/Ahmet-Ercan-Tekden)
