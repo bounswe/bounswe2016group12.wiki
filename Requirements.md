@@ -17,7 +17,7 @@ The system is a web and android crowdsourcing application to collect information
 * **Upvote/Downvote:** Expressing a positive/negative feedback about a post or a comment/answer.
 * **Graphical User Interface:** An interface provided to users which enables interaction with the system.
 * **Unauthorized access:** Trying to log in via using false credentials.
-* **Post Schema:* Collection of one or more comments,answers and related posts in a special GUI about a specific post.
+* **Post Schema:** Collection of one or more comments,answers and related posts in a special GUI about a specific post.
 * **Internet browsers:** A software application for retrieving, presenting and traversing information resources on the World Wide Web.
 * **Web Server:** An information technology that distributes information on the World Wide Web.
 * **Android OS:** [Android  (Operating System)](https://en.wikipedia.org/wiki/Android_(operating_system))
