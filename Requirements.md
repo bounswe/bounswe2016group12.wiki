@@ -125,3 +125,4 @@ The system is a web and android crowdsourcing application to collect information
 ###2. 7. Scalability
     
 ###2. 8. Security
+    * The system shall be able to defend itself common attacks/injections, violating security.
