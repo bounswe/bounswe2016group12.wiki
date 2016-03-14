@@ -44,6 +44,7 @@ The system is a web and android crowdsourcing application to collect information
     * A member shall be able to report inappropriate posts.
     * A member shall be able to delete his/her account.
     * A member shall see related questions to his/her questions. 
+    * A member shall be able to add links to his/her questions in a way that link URL's appear as expected.
 
 ####1. 2. 3. Popular User Requirements
 
