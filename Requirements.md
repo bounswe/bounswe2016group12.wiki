@@ -24,7 +24,7 @@ The system is a web and android crowdsourcing application to collect information
 * **Android Device:** Device that runs Android OS.
 * **Requirements:** Things that has to done in order to make sure that this system works.
 
-# Requirements
+# Requirement
 
 ##1. Functional Requirements
 
@@ -36,6 +36,9 @@ The system is a web and android crowdsourcing application to collect information
 ###1. 2. User Requirements
 
 ####1. 2. 1. Guest User Requirements
+    * A guest user shall be able to read questions and answers.
+    * A guest user shall be able to see links and multimedia.
+    * A guest user shall choose the language every time she logs in.
 
 ####1. 2. 2. Member Requirements
     * A member shall see trending topics based on country.
@@ -47,13 +50,17 @@ The system is a web and android crowdsourcing application to collect information
     * A member shall be able to add links to his/her questions in a way that link URL's appear as expected.
     * A member shall be able to open a survey so that s/he knows what other people think about his/her question.
     * A member shall be able to login his/her social media account successfully.
+    * The system shall provide a customizable list page for topics.
 
 ####1. 2. 3. Popular User Requirements
 
 ###1. 3. Search Requirements
 
 ####1. 3. 1. Search with Tag Requirements
-
+    * The system shall provide tags for content.
+    * The system shall provide categorization of content based on tags.
+    * The system shall provide tags with specific color coding.
+    * The system shall provide "duplicate" and "closed" tags.  
 ####1. 3. 2. Search with Keyword Requirements 
 
 ###1. 4. Subscription Requirements 
@@ -66,6 +73,10 @@ The system is a web and android crowdsourcing application to collect information
     * A user shall be able to access FAQ page.
 
 ###1. 7. Location Requirements
+    * Client shall be able to find location of user using API (e.g. Google) or from user's ISP automatically.
+    * The system shall provide a location filter based on countries.
+    * The system shall provide choosing multiple filters at a time.
+    * The system shall provide location tags next to answerers.
 
 ###1. 8. Feed Requirements
     * A user shall be able to see posts related to trending topics.
@@ -75,6 +86,7 @@ The system is a web and android crowdsourcing application to collect information
 ###1. 9. Notification Requirements
     * A member shall get notifications on phone when needed.
     * A member shall receive periodical digest on mail about the topic of interest.
+    * A member shall be able to follow a topic and get push notifications whenever a new answer/followup          discussion is posted. 
 
 ###1. 10. System Requirements
     * The system shall provide members an Edit button so that they will able edit their questions.
@@ -89,6 +101,9 @@ The system is a web and android crowdsourcing application to collect information
 ##2. Non-Functional Requirements
 
 ###2. 1. Language
+    * The system shall provide a language dropdown menu to select language.
+    * The system shall provide a language suggestion based on user's location.
+    * The system shall provide checkboxes for multiple languages. 
 
 ###2. 2. Analytics
 ###2. 3. Supportability and Maintainability
