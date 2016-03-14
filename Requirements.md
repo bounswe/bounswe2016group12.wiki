@@ -126,3 +126,4 @@ The system is a web and android crowdsourcing application to collect information
     
 ###2. 8. Security
     * The system shall be able to defend itself common attacks/injections, violating security.
+    * The system shall use https tag before the website url starts.
