@@ -2,6 +2,28 @@
 The system is a web and android crowdsourcing application to collect information about inter-related subjects across global users in . Users will be able to introduce topics, typed relationships between topics, and supporting resources and conversations surrounding these subjects. Users will effectively be able to weave meaningful (processable) relationships between tweets, news, blogs, and additional user posts in this application. Subjects will be driven by the interests of users.
 # Glossary
 
+* **System:** The software that we are developing.
+* **User:** A person or a piece of code(i.e. web crawlers) that 'uses' this system.
+* **Using this system:** Reading or grabbing the content provided by this system. Adding new content to the system. Commenting or voting in the system.
+* **Member:** A user that is registered to the system.
+* **Sign up:** Providing an e-mail and a password and in return being accepted by the system as a member. Members have privilage interfere with the content on the system.
+* **Log in:** Entering the e-mail and the password previously provided in order to act as a member.
+* **Content:** Text, audio or video related to a topic.
+* **Topic:** Anything on earth.
+* **Post:** The most basic form of a content.
+* **Related Post:** Posts that are related to each other.
+* **Owner:** The member that owns the post.
+* **Answer/Comment:** Expessing an opinion or information related to a post under that post.
+* **Upvote/Downvote:** Expressing a positive/negative feedback about a post or a comment/answer.
+* **Graphical User Interface:** An interface provided to users which enables interaction with the system.
+* **Unauthorized access:** Trying to log in via using false credentials.
+* **Post Schema:* Collection of one or more comments,answers and related posts in a special GUI about a specific post.
+* **Internet browsers:** A software application for retrieving, presenting and traversing information resources on the World Wide Web.
+* **Web Server:** An information technology that distributes information on the World Wide Web.
+* **Android OS:** Wikipedia
+* **Android Device:** Device that runs Android OS.
+* **Requirements:** Things that has to done in order to make sure that this system works.
+
 # Requirements
 
 ##1. Functional Requirements
