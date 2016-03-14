@@ -1,19 +1,19 @@
-###1. Feed
+###1. Feed -Furkan
    * As a user I can see related posts on my feed so that I can follow my interests.
    * As a registered user, I want to get notifications whenever someone answers my question/adds a comment so that I will not have to refresh the page until I see the answer.
    * As a registered user, I want to see topics/questions related my interests on my feed so that I can spend time amusingly and reach good contents in terms of quality.
 
-###2. Trending topic (created automatically based on user's interests and/or location)
+###2. Trending topic (created automatically based on user's interests and/or location) - Furkan
    * As a casual user, I want to see top ten topics in each country (like a top pop songs chart) so that I can have an idea about what people from different cultures are talking about.
    * As a newbie user, I must see the most popular contents/questions/answers and the accounts whom belong to those, so that I can reach the other contents of popular users having these accounts.
 
-###3. Upvote/Downvote for Q&A
+###3. Upvote/Downvote for Q&A - Furkan
    * As a user, I want that nobody can vote the topics/questions other than users so that results can be more reliable and data manipulation can be stopped.
    * As a user I can upvote/downvote a question or an answer so that the better question/answer goes up.
 
       1. Verify that posts have upvote and downvote buttons.
 
-###4. Login/Sign Up (if user wants to ask or answer questions. The user can freely read the Q&A without logging in).
+###4. Login/Sign Up (if user wants to ask or answer questions. The user can freely read the Q&A without logging in). - Furkan
    * As a guest user I want to know what this platform is about and what advantages I would have if I became a registered user by so that I would want to sign up.
 
       1. Verify that main page have faq button linking to faq page.
