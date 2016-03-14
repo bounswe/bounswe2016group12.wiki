@@ -45,6 +45,8 @@ The system is a web and android crowdsourcing application to collect information
     * A member shall be able to delete his/her account.
     * A member shall see related questions to his/her questions. 
     * A member shall be able to add links to his/her questions in a way that link URL's appear as expected.
+    * A member shall be able to open a survey so that s/he knows what other people think about his/her question.
+    * A member shall be able to login his/her social media account successfully.
 
 ####1. 2. 3. Popular User Requirements
 
@@ -75,6 +77,14 @@ The system is a web and android crowdsourcing application to collect information
     * A member shall receive periodical digest on mail about the topic of interest.
 
 ###1. 10. System Requirements
+    * The system shall provide members an Edit button so that they will able edit their questions.
+    * The system shall provide that members can see the all of the edits of an answer.
+    * The system shall provide that members can see how many upvotes each edit has.
+    * The system shall provide that contents/topics/questions that a member has already encountered will be specified as duplicate.
+    * The system shall provide that discussions have an input field and a submit button.
+    * The system will provide that posts have a share button for Facebook, Twitter and other social media platforms.
+    * The system shall provide that a member will be able to ask a question anonymously if s/he wants to so that his/her username won't be seen.
+
 
 ##2. Non-Functional Requirements
 
