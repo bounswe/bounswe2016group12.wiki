@@ -30,7 +30,7 @@ This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://
  * [Meeting 5 (14.03.2016)](https://github.com/bounswe/bounswe2016group12/wiki/Meeting-5)
 
 
-## Github
+## About Github
  * [Issue System] (https://github.com/bounswe/bounswe2016group12/wiki/Issue-System)
  * [Version Control System] (https://github.com/bounswe/bounswe2016group12/wiki/Version-Control-System)
 
