@@ -20,7 +20,7 @@ The system is a web and android crowdsourcing application to collect information
 * **Post Schema:* Collection of one or more comments,answers and related posts in a special GUI about a specific post.
 * **Internet browsers:** A software application for retrieving, presenting and traversing information resources on the World Wide Web.
 * **Web Server:** An information technology that distributes information on the World Wide Web.
-* **Android OS:** Wikipedia
+* **Android OS:** [Android  (Operating System)](https://en.wikipedia.org/wiki/Android_(operating_system))
 * **Android Device:** Device that runs Android OS.
 * **Requirements:** Things that has to done in order to make sure that this system works.
 
