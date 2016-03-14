@@ -74,6 +74,8 @@ The system is a web and android crowdsourcing application to collect information
     * A member shall get notifications on phone when needed.
     * A member shall receive periodical digest on mail about the topic of interest.
 
+###1. 10. System Requirements
+
 ##2. Non-Functional Requirements
 
 ###2. 1. Language
