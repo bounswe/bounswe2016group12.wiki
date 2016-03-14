@@ -102,7 +102,7 @@
 
    * As a user, I want to filter the comments/answers/contents that are below main contents/questions/answers with respect to several aspect, i.e. rating, update date, or view count etc. so that I can see the relative results with these filters.
 
-###14. User profile (sharing job, interests and professions WILL BE required)
+###14. User profile (sharing job, interests and professions WILL BE required) -Enes
    * As a user I can edit my profile page so that other users have knowledge about me.
 
       1. Verify that user profiles have information that can be edited. 
