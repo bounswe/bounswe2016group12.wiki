@@ -1,8 +1,8 @@
 |Communication Plan |                       |
 | ----------------- | --------------------- |
-| Audience | who are involved in the communication developers, client team|
-|Purpose/Message |what is being delivered in the communication, related to the purpose|
-|Delivery Method |how is communication done, face to face, online |
-| Where |meeting room, student lounge, customer office, whatsapp, skype, IRC, email, ...|
-| Delivery Frequency |every tuesday, as needed, biweekly, monthly, …|
-| Communicator| The team member(s) who are responsible for initiating the communication |
+| Audience | Ahmet Ercan Tekden,Kayahan Taşyaran,Furkan Erdem Perşembe,İsmail Levent Baş<br>Mehmet Utkan Gezer,Ezgi Tekdemir,İsmail Enes Yılmaz,İrem Zöğ|
+|Purpose/Message |Task division, assignment and weekly review|
+|Delivery Method |face to face|
+| Where |student lounge|
+| Delivery Frequency |at least once a week|
+| Communicator| Furkan Erdem Perşembe |
