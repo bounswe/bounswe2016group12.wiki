@@ -19,6 +19,8 @@ The system is a web and android crowdsourcing application to collect information
     1. 5. Rating System Requirements 
     1. 6. Help & Support Requirements
     1. 7. Location Requirements
+    1. 8. Feed Requirements
+    1. 9. Notification Requirements
 ###2. Non-Functional Requirements
     2. 1. Language
     2. 2. Analytics
