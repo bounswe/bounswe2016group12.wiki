@@ -149,33 +149,33 @@
 ###20. Link topics with subtopics and display them in a schema
    * As a user I want to see subtopics and their q&a in a schema so that I can see answers easily.
 
-###21. Ask questions anonymously
+###21. Ask questions anonymously -Levent
    * As a user I can ask anonymous questions so that I can ask questions that I embrass to ask.
 
     1. Check that putting an anonymous/unanonymous option before asking a question so that her username cannot be seen.
 
-###22. Add links to Q&A
+###22. Add links to Q&A -Levent
    * As a user I can add links to my Q&A, so that I can reference some meaningful things.
    
      1. Verify that when the user add links, link URL's appear as expected.
 
-###23. Edit Q&A
+###23. Edit Q&A -Levent
    * As a user I want to see old revisions of an answer given to a question and to see how many vote a revision takes when it was current answer of user so that I can see if people still agree with answerers current answer to the question.
 
       1. Verify that there is an Edits button for answers.
       2. Verify that it show old edits of answer.
       3. Verify that it shows how many upvote each edit have.
 
-###24. Ask Questions
+###24. Ask Questions -Levent
    * As a registered user, I want to be able to open a survey so that I will know what majority thinks about my question. 
    * As an advanced user, I want that the contents/topics/question which I have already encountered should be specified as the duplicate, so that I wouldn't have to see the excess of the contents.
 
-###25. Answer Questions
+###25. Answer Questions -Levent
    * As a registered user I want to comment on a subject that interests me so that I can be a part of the discussion.
 
       1. Verify that discussions have input field and submit button.
 
-###26. Share at social media
+###26. Share at social media -Levent
    * As a registered user I want to write a tweet on Twitter about the discussion that I started and give a link to that discussion so that more people can write their thoughts about the subject by clicking the link on Twitter.
 
       1. Verify that posts have share on twitter button.
