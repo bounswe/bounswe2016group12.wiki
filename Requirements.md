@@ -114,8 +114,10 @@ The system is a web and android crowdsourcing application to collect information
 ###2. 3. Supportability and Maintainability
     
 ###2. 4. Usability
-    
-###2. 5. Relaibility
+    * The system shall has a friendly user interface.
+    * The interface shall be simple so that user can search a topic or post a comment easily.
+
+###2. 5. Reliability
  
 ###2. 6. Effectiveness
   
