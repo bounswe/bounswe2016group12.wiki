@@ -54,7 +54,7 @@
       1. Verify that search field have autocomplete for topic names,where user can select which to search.
    As a student, I want to be able to type a textbook's name and see questions related to that textbook so that I will do my homework easier. 
 
-###9. Following based on tag attribute
+###9. Following based on tag attribute - Ezgi
    * As a registered user I want to follow a topic so that I can gather some information for the paper that I'm writing.
 
       1. Verify that topics have follow button.
@@ -68,7 +68,7 @@
 
       1. Verify that there is a selection field in user profile to select digest.
 
-###11. Location and Localization
+###11. Location and Localization - Ezgi
    * As a product owner, I want users' location should be given automatically so that they do not have to tackle with giving location.
 
       1. Verify that client can find location of user using an API or from their ISPs.
