@@ -23,7 +23,7 @@ The system is a web and android crowdsourcing application to collect information
 * **Android OS:** [Android  (Operating System)](https://en.wikipedia.org/wiki/Android_(operating_system))
 * **Android Device:** Device that runs Android OS.
 * **Requirements:** Things that has to done in order to make sure that this system works.
-* ** MTBF:** Mean time between failure.
+* **MTBF:** Mean time between failure.
 
 # Requirement
 
