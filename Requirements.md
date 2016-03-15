@@ -30,7 +30,7 @@ The system is a web and android crowdsourcing application to collect information
 
 ###1. 1. Sign-Up/Login Requirements
     * A user shall be able to sign up to the system with a valid email and a password they choose.
-    * Members shall log in to the system by providing their emails and their passwords.
+    * Members shall be able to log in to the system by providing their emails and their passwords.
     * In the case of forgetting their passwords, members shall be able to receive this information via their emails.
     * A member shall be able to log off to protect account.
 ###1. 2. User Requirements
@@ -39,13 +39,14 @@ The system is a web and android crowdsourcing application to collect information
     * A guest user shall be able to read questions and answers.
     * A guest user shall be able to see links and multimedia.
     * A guest user shall choose the language every time she logs in.
-
+    * A guest user shall be able to quickly get back to post he is reading if he signs in to system.
 ####1. 2. 2. Member Requirements
     * A member shall see trending topics based on country.
     * A user shall see trending topics based on country.
-    * A member shall define a username and change it only with consent of administration.
+    * A member shall get himself a unique username and change it only with consent of administration.
     * A member shall be able to report inappropriate posts.
     * A member shall be able to add the information about him/herself into the his/her user account.
+    * A member shall be able to have profile photo.
     * A member shall be able to edit the information which has added into him/her user profile page before.
     * A member shall be able to delete his/her account.
     * A member shall see related questions to his/her questions. 
@@ -67,14 +68,14 @@ The system is a web and android crowdsourcing application to collect information
     * The system shall provide tags with specific color coding.
     * The system shall provide "duplicate" and "closed" tags.  
 ####1. 3. 2. Search with Keyword Requirements 
-
+    * The system shall suggest tags resembling given keyword.
+    * The system shall suggest tags with auto complete.
+    * The system shall be able to search with given keyword and give result for all familiar results to keyword.
 ###1. 4. Subscription Requirements 
-
 ###1. 5. Rating System Requirements 
-    * A user shall not be upvote/downvote a post.
-    * A member shall be upvote/downvote a post.
+    * A system shall allow users to upvote/downvote a post.
 ###1. 6. Help & Support Requirements
-    * A member shall be able to request new features.
+    * A user shall be able to request new features.
     * A user shall be able to access FAQ page.
 
 ###1. 7. Location Requirements
@@ -87,6 +88,7 @@ The system is a web and android crowdsourcing application to collect information
     * A user shall be able to see posts related to trending topics.
     * A member shall be able to see posts related to topics of interest.  
     * A member shall see trending posts in feed.
+    * A user shall be able to quickly go to specific topic.
 
 ###1. 9. Notification Requirements
     * A member shall get notifications on phone when needed.
