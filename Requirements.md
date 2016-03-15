@@ -23,6 +23,7 @@ The system is a web and android crowdsourcing application to collect information
 * **Android OS:** [Android  (Operating System)](https://en.wikipedia.org/wiki/Android_(operating_system))
 * **Android Device:** Device that runs Android OS.
 * **Requirements:** Things that has to done in order to make sure that this system works.
+* ** MTBF:** Mean time between failure.
 
 # Requirement
 
@@ -39,7 +40,6 @@ The system is a web and android crowdsourcing application to collect information
     * A guest user shall be able to read questions and answers.
     * A guest user shall be able to see links and multimedia.
     * A guest user shall choose the language every time she logs in.
-    * A guest user shall be able to quickly get back to post he is reading if he signs in to system.
 ####1. 2. 2. Member Requirements
     * A member shall see trending topics based on country.
     * A user shall see trending topics based on country.
@@ -55,8 +55,7 @@ The system is a web and android crowdsourcing application to collect information
     * A member shall be able to login his/her social media account successfully.
     * A user shall be able to select a custom sorting for posts.
     * A member shall be able to upload images and videos with most commonly used image and video file extensions with given memory limit.
-
-   
+    * A member shall be able to quickly get back to post he is reading if he signs in to system.
 ####1. 2. 3. Popular User Requirements
     * The system shall be able to approve official accounts of famous people. 
 
@@ -73,7 +72,7 @@ The system is a web and android crowdsourcing application to collect information
     * The system shall be able to search with given keyword and give result for all familiar results to keyword.
 ###1. 4. Subscription Requirements 
 ###1. 5. Rating System Requirements 
-    * A system shall allow users to upvote/downvote a post.
+    * A system shall allow members to upvote/downvote a post.
 ###1. 6. Help & Support Requirements
     * A user shall be able to request new features.
     * A user shall be able to access FAQ page.
@@ -88,7 +87,7 @@ The system is a web and android crowdsourcing application to collect information
     * A user shall be able to see posts related to trending topics.
     * A member shall be able to see posts related to topics of interest.  
     * A member shall see trending posts in feed.
-    * A user shall be able to quickly go to specific topic.
+    * A member shall be able to quickly go to specific topic from his feed.
 
 ###1. 9. Notification Requirements
     * A member shall get notifications on phone when needed.
@@ -100,7 +99,6 @@ The system is a web and android crowdsourcing application to collect information
     * The system shall provide that members can see the all of the edits of an answer.
     * The system shall provide that members can see how many upvotes each edit has.
     * The system shall provide that contents/topics/questions that a member has already encountered will be specified as duplicate.
-    * The system shall provide that discussions have an input field and a submit button.
     * The system will provide that posts have a share button for Facebook, Twitter and other social media platforms.
     * The system shall provide that a member will be able to ask a question anonymously if s/he wants to so that his/her username won't be seen.
     * System shall verify that a topic has a duplicate and will tag the duplicate as closed.
@@ -108,15 +106,27 @@ The system is a web and android crowdsourcing application to collect information
     * System shall provide that members with high contribution to report tag can be viewable from a page.
     * System shall provide a comment section for each topic.
     * System shall provide a search field on top of the site page.
-    * System shall provide autocomplete for search field.
     * System shall provide a button to change the sorting of a page.
     * System shall provide that answers are sorted according to their most recent edit.
     * System shall provide that member profiles have analytics button linked to analytics page.
     * System shall provide that developer page have analytics link.
-    * System shall provide that subtopics and q&a will be displayed in a schema.
     * The system shall provide a customizable list page for topics.
     * The system shall be able to provide the suggestions which are related with a user interests for the user.
     * The system shall enable the persons who have professional title to entitle themselves with their degrees so that when their profiles are visited, their titles appear below their names first. 
+###1. 11. Post Requirements
+    * The system shall allow user to ask spesific question with a tag.
+    * The system shall allow user to post answer linking to a question.
+    * The system shall show posts inside a shape depending on its content.
+    * The system shall show posts bigger depending on its rating.
+    * a member shall be able to answer a post with another question.
+    * a member shall be able to answer a post with a writing.
+    * a member shall be able to answer a post with a video.
+    * a member shall be able to answer a post with a photo.
+    * a member shall be able to answer a post with a survey.
+    * a member shall be able to answer a post with a secure link.
+    * The answers shall behave as posts and they can be linked with other answers.
+    * When viewing a post, system will show only linked answers and linked super posts to it.
+    * a user shall be able to follow links from a post to answer to see them bigger and new links will be shown accordingly as selected answer will behave as current post.
 
 ##2. Non-Functional Requirements
 
@@ -134,11 +144,11 @@ The system is a web and android crowdsourcing application to collect information
     * The interface shall be simple so that user can search a topic or post a comment easily.
 
 ###2. 5. Reliability
- 
+    * The system shall be available %100 of time.
+    * The MTBF shall be more than one week.
 ###2. 6. Effectiveness
-  
 ###2. 7. Scalability
-    
+    * The system shall be able to serve 100.000 users on launch.
 ###2. 8. Security
     * The system shall be able to defend itself common attacks/injections, violating security.
     * The system shall use https tag before the website url starts.
