@@ -52,10 +52,10 @@ The system is a web and android crowdsourcing application to collect information
     * A member shall be able to add links to his/her questions in a way that link URL's appear as expected.
     * A member shall be able to open a survey so that s/he knows what other people think about his/her question.
     * A member shall be able to login his/her social media account successfully.
-    * The system shall provide a customizable list page for topics.
-    * The system shall be able to provide the suggestions which are related with a user interests for the user.
-    * The system shall enable the persons who have professional title to entitle themselves with their degrees so that when their profiles are visited, their titles appear below their names first. 
+    * A user shall be able to select a custom sorting for posts.
+    * A member shall be able to upload images and videos with most commonly used image and video file extensions with given memory limit.
 
+   
 ####1. 2. 3. Popular User Requirements
     * The system shall be able to approve official accounts of famous people. 
 
@@ -101,7 +101,20 @@ The system is a web and android crowdsourcing application to collect information
     * The system shall provide that discussions have an input field and a submit button.
     * The system will provide that posts have a share button for Facebook, Twitter and other social media platforms.
     * The system shall provide that a member will be able to ask a question anonymously if s/he wants to so that his/her username won't be seen.
-
+    * System shall verify that a topic has a duplicate and will tag the duplicate as closed.
+    * System shall provide reported posts have report tag.
+    * System shall provide that members with high contribution to report tag can be viewable from a page.
+    * System shall provide a comment section for each topic.
+    * System shall provide a search field on top of the site page.
+    * System shall provide autocomplete for search field.
+    * System shall provide a button to change the sorting of a page.
+    * System shall provide that answers are sorted according to their most recent edit.
+    * System shall provide that member profiles have analytics button linked to analytics page.
+    * System shall provide that developer page have analytics link.
+    * System shall provide that subtopics and q&a will be displayed in a schema.
+    * The system shall provide a customizable list page for topics.
+    * The system shall be able to provide the suggestions which are related with a user interests for the user.
+    * The system shall enable the persons who have professional title to entitle themselves with their degrees so that when their profiles are visited, their titles appear below their names first. 
 
 ##2. Non-Functional Requirements
 
