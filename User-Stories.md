@@ -21,12 +21,12 @@
    * As a guest I can easily sign up so that I can use the network in a more efficient way.
    * As a common user, I want to log off my account before leaving from the site so that I can be sure about I'm in safe.
 
-###5. Checking for duplicate questions/topics
+###5. Checking for duplicate questions/topics -Levent
    * As a user, I want that system checks automatically for possible duplicates about the topics so that I can use my time efficiently while searching.
   
       1. Verify that topic has duplicate and closed tag.
 
-###6. Spam/block mechanism
+###6. Spam/block mechanism -Levent
    * As a product owner, I want to have a block/report mechanism so that I can keep track of users who generate this and handle with undesirable conditions easily.
   
       1. Verify that reported posts have report tag.
@@ -40,7 +40,7 @@
 
       1. Verify that posts have report button.
 
-###8. Search 
+###8. Search -Levent
    * As a guest user I want to read comments made by other people about some topic so that I can have an idea about the concept.
 
       1. Verify that topic pages have comment section.
@@ -91,7 +91,7 @@
 ###12. Suggestions based on user's viewed questions/topics - İrem
    * As a registered user, I want to see related questions to my question whenever I post one so that I can learn from these ones.
 
-###13. Sorting feature (flexible - can either sort by top rated answer or time)
+###13. Sorting feature (flexible - can either sort by top rated answer or time) -Levent
    * As a popular user I must see my most popular questions and answers so that I can improve myself.
    * As a user I want to see the highest rated post on the top of the page so the most reliable post will be easily reached.
    * As a user I want to sort my newsfeed to see the most recent posts on the top of the page so that I can get up to date information.
@@ -125,7 +125,7 @@
 
       1. Verify that there is a FAQ page.
 
-###17. Analytics tools (which country viewed my question the most etc)
+###17. Analytics tools (which country viewed my question the most etc) -Levent
    * As a popular user I must see analytics of my questions and answers so that I have a very good knowledge of myself and the network.
 
       1. Verify that user profile have analytics button linking to analytics page.
@@ -138,7 +138,7 @@
 
       1. Verify that user stays.
 
-###19. Embed Media into Q&A
+###19. Embed Media into Q&A -Levent
    * As a user I can add images to my questions and answers so that I can ask stronger questions, and I can answer in a better way.
 
    i. Check that user can upload images with most commonly used image file extensions with given memory limit.
@@ -146,7 +146,7 @@
    * As a registered user I want to be able to post images so that I could make a vivid impression about the topic.
    * As a professor, I want to be able to answer with podcasts or videos so that I can make myself clear while answering questions. 
 
-###20. Link topics with subtopics and display them in a schema
+###20. Link topics with subtopics and display them in a schema -Levent
    * As a user I want to see subtopics and their q&a in a schema so that I can see answers easily.
 
 ###21. Ask questions anonymously -Levent
