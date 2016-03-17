@@ -5,6 +5,8 @@ Project
 * [Personas] (https://github.com/bounswe/bounswe2016group12/wiki/Personas)
 * [Domain Analysis] (https://github.com/bounswe/bounswe2016group12/wiki/Domain-Analysis)
 * [Requirements](https://github.com/bounswe/bounswe2016group12/wiki/Requirements)
+* [RAM](https://github.com/bounswe/bounswe2016group12/wiki/RAM)
+* [Communication Plan] (https://github.com/bounswe/bounswe2016group12/wiki/Communication-Plan)
 
 Group Members
 * [Ahmet Ercan Tekden](https://github.com/bounswe/bounswe2016group12/wiki/Ahmet-Ercan-Tekden)
