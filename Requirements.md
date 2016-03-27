@@ -30,124 +30,121 @@ The system is a web and android crowdsourcing application to collect information
 ##1. Functional Requirements
 
 ###1. 1. Sign-Up/Login Requirements
-    * A user shall be able to sign up to the system with a valid email and a password they choose.
-    * Members shall be able to log in to the system by providing their emails and their passwords.
-    * In the case of forgetting their passwords, members shall be able to receive this information via their emails.
-    * A member shall be able to log off to protect account.
+    1. 1. 1. A user shall be able to sign up to the system with a valid email and a password they choose.
+    1. 1. 2. Members shall be able to log in to the system by providing their emails and their passwords.
+    1. 1. 3. In the case of forgetting their passwords, members shall be able to receive this information via their emails.
+    1. 1. 4. A member shall be able to log off to protect account.
 ###1. 2. User Requirements
 
 ####1. 2. 1. Guest User Requirements
-    * A guest user shall be able to read questions and answers.
-    * A guest user shall be able to see links and multimedia.
-    * A guest user shall choose the language every time she logs in.
+    1. 2. 1. 1. A guest user shall be able to read questions and answers.
+    1. 2. 1. 2. A guest user shall be able to see links and multimedia.
+    1. 2. 1. 3. A guest user shall choose the language every time she logs in.
 ####1. 2. 2. Member Requirements
-    * A member shall see trending topics based on country.
-    * A user shall see trending topics based on country.
-    * A member shall get himself a unique username and change it only with consent of administration.
-    * A member shall be able to report inappropriate posts.
-    * A member shall be able to add the information about him/herself into the his/her user account.
-    * A member shall be able to have profile photo.
-    * A member shall be able to edit the information which has added into him/her user profile page before.
-    * A member shall be able to delete his/her account.
-    * A member shall see related questions to his/her questions. 
-    * A member shall be able to add links to his/her questions in a way that link URL's appear as expected.
-    * A member shall be able to open a survey so that s/he knows what other people think about his/her question.
-    * A member shall be able to login his/her social media account successfully.
-    * A user shall be able to select a custom sorting for posts.
-    * A member shall be able to upload images and videos with most commonly used image and video file extensions with given memory limit.
-    * A member shall be able to quickly get back to post he is reading if he signs in to system.
+    1. 2. 2. 1. A member shall see trending topics based on country.
+    1. 2. 2. 2. A user shall see trending topics based on country.
+    1. 2. 2. 3. A member shall get himself a unique username and change it only with consent of administration.
+    1. 2. 2. 4. A member shall be able to report inappropriate posts.
+    1. 2. 2. 5. A member shall be able to add the information about him/herself into the his/her user account.
+    1. 2. 2. 6. A member shall be able to have profile photo.
+    1. 2. 2. 7. A member shall be able to edit the information which has added into him/her user profile page before.
+    1. 2. 2. 8. A member shall be able to delete his/her account.
+    1. 2. 2. 9. A member shall see related questions to his/her questions. 
+    1. 2. 2. 10. A member shall be able to add links to his/her questions in a way that link URL's appear as expected.
+    1. 2. 2. 11. A member shall be able to open a survey so that s/he knows what other people think about his/her question.
+    1. 2. 2. 12. A member shall be able to login his/her social media account successfully.
+    1. 2. 2. 13. A user shall be able to select a custom sorting for posts.
+    1. 2. 2. 14. A member shall be able to upload images and videos with most commonly used image and video file extensions with given memory limit.
+    1. 2. 2. 15. A member shall be able to quickly get back to post he is reading if he signs in to system.
 ####1. 2. 3. Popular User Requirements
-    * The system shall be able to approve official accounts of famous people. 
+    1. 2. 2. 1. The system shall be able to approve official accounts of famous people. 
 
 ###1. 3. Search Requirements
 
 ####1. 3. 1. Search with Tag Requirements
-    * The system shall provide tags for content.
-    * The system shall provide categorization of content based on tags.
-    * The system shall provide tags with specific color coding.
-    * The system shall provide "duplicate" and "closed" tags.  
+    1. 3. 1. 1. The system shall provide tags for content.
+    1. 3. 1. 2. The system shall provide categorization of content based on tags.
+    1. 3. 1. 3. The system shall provide tags with specific color coding.
+    1. 3. 1. 4. The system shall provide "duplicate" and "closed" tags.  
 ####1. 3. 2. Search with Keyword Requirements 
-    * The system shall suggest tags resembling given keyword.
-    * The system shall suggest tags with auto complete.
-    * The system shall be able to search with given keyword and give result for all familiar results to keyword.
-###1. 4. Subscription Requirements 
-###1. 5. Rating System Requirements 
-    * A system shall allow members to upvote/downvote a post.
-###1. 6. Help & Support Requirements
-    * A user shall be able to request new features.
-    * A user shall be able to access FAQ page.
+    1. 3. 2. 1. The system shall suggest tags resembling given keyword.
+    1. 3. 2. 2. The system shall suggest tags with auto complete.
+    1. 3. 2. 3. The system shall be able to search with given keyword and give result for all familiar results to keyword.
+###1. 4. Rating System Requirements 
+    1. 4. 1. A system shall allow members to upvote/downvote a post.
+###1. 5. Help & Support Requirements
+    1. 5. 1. A user shall be able to request new features.
+    1. 5. 2. A user shall be able to access FAQ page.
 
-###1. 7. Location Requirements
-    * Client shall be able to find location of user using API (e.g. Google) or from user's ISP automatically.
-    * The system shall provide a location filter based on countries.
-    * The system shall provide choosing multiple filters at a time.
-    * The system shall provide location tags next to answerers.
+###1. 6. Location Requirements
+    1. 6. 1. Client shall be able to find location of user using API (e.g. Google) or from user's ISP automatically.
+    1. 6. 2. The system shall provide a location filter based on countries.
+    1. 6. 3. The system shall provide choosing multiple filters at a time.
+    1. 6. 4. The system shall provide location tags next to answerers.
 
-###1. 8. Feed Requirements
-    * A user shall be able to see posts related to trending topics.
-    * A member shall be able to see posts related to topics of interest.  
-    * A member shall see trending posts in feed.
-    * A member shall be able to quickly go to specific topic from his feed.
+###1. 7. Feed Requirements
+    1. 7. 1. A user shall be able to see posts related to trending topics.
+    1. 7. 2. A member shall be able to see posts related to topics of interest.  
+    1. 7. 3. A member shall see trending posts in feed.
+    1. 7. 4. A member shall be able to quickly go to specific topic from his feed.
 
-###1. 9. Notification Requirements
-    * A member shall get notifications on phone when needed.
-    * A member shall receive periodical digest on mail about the topic of interest.
-    * A member shall be able to follow a topic and get push notifications whenever a new answer/followup          discussion is posted. 
+###1. 8. Notification Requirements
+    1. 8. 1. A member shall get notifications on phone when needed.
+    1. 8. 2. A member shall receive periodical digest on mail about the topic of interest.
+    1. 8. 3. A member shall be able to follow a topic and get push notifications whenever a new answer/followup          discussion is posted. 
 
-###1. 10. System Requirements
-    * The system shall provide members an Edit button so that they will able edit their questions.
-    * The system shall provide that members can see the all of the edits of an answer.
-    * The system shall provide that members can see how many upvotes each edit has.
-    * The system shall provide that contents/topics/questions that a member has already encountered will be specified as duplicate.
-    * The system will provide that posts have a share button for Facebook, Twitter and other social media platforms.
-    * The system shall provide that a member will be able to ask a question anonymously if s/he wants to so that his/her username won't be seen.
-    * System shall verify that a topic has a duplicate and will tag the duplicate as closed.
-    * System shall provide reported posts have report tag.
-    * System shall provide that members with high contribution to report tag can be viewable from a page.
-    * System shall provide a comment section for each topic.
-    * System shall provide a search field on top of the site page.
-    * System shall provide a button to change the sorting of a page.
-    * System shall provide that answers are sorted according to their most recent edit.
-    * System shall provide that member profiles have analytics button linked to analytics page.
-    * System shall provide that developer page have analytics link.
-    * The system shall provide a customizable list page for topics.
-    * The system shall be able to provide the suggestions which are related with a user interests for the user.
-    * The system shall enable the persons who have professional title to entitle themselves with their degrees so that when their profiles are visited, their titles appear below their names first. 
-###1. 11. Post Requirements
-    * The system shall allow user to ask spesific question with a tag.
-    * The system shall allow user to post answer linking to a question.
-    * The system shall show posts inside a shape depending on its content.
-    * The system shall show posts bigger depending on its rating.
-    * a member shall be able to answer a post with another question.
-    * a member shall be able to answer a post with a writing.
-    * a member shall be able to answer a post with a video.
-    * a member shall be able to answer a post with a photo.
-    * a member shall be able to answer a post with a survey.
-    * a member shall be able to answer a post with a secure link.
-    * The answers shall behave as posts and they can be linked with other answers.
-    * When viewing a post, system will show only linked answers and linked super posts to it.
-    * a user shall be able to follow links from a post to answer to see them bigger and new links will be shown accordingly as selected answer will behave as current post.
+###1. 9. System Requirements
+    1. 9. 1. The system shall provide members an Edit button so that they will able edit their questions.
+    1. 9. 2. The system shall provide that members can see the all of the edits of an answer.
+    1. 9. 3. The system shall provide that members can see how many upvotes each edit has.
+    1. 9. 4. The system shall provide that contents/topics/questions that a member has already encountered will be specified as duplicate.
+    1. 9. 5. The system will provide that posts have a share button for Facebook, Twitter and other social media platforms.
+    1. 9. 6. The system shall provide that a member will be able to ask a question anonymously if s/he wants to so that his/her username won't be seen.
+    1. 9. 7. System shall verify that a topic has a duplicate and will tag the duplicate as closed.
+    1. 9. 8. System shall provide reported posts have report tag.
+    1. 9. 9. System shall provide that members with high contribution to report tag can be viewable from a page.
+    1. 9. 10. System shall provide a comment section for each topic.
+    1. 9. 11. System shall provide a search field on top of the site page.
+    1. 9. 12. System shall provide a button to change the sorting of a page.
+    1. 9. 13. System shall provide that answers are sorted according to their most recent edit.
+    1. 9. 13. System shall provide that member profiles have analytics button linked to analytics page.
+    1. 9. 14. System shall provide that developer page have analytics link.
+    1. 9. 15. The system shall provide a customizable list page for topics.
+    1. 9. 16. The system shall be able to provide the suggestions which are related with a user interests for the user.
+    1. 9. 17. The system shall enable the persons who have professional title to entitle themselves with their degrees so that when their profiles are visited, their titles appear below their names first. 
+###1. 10. Post Requirements
+    1. 10. 1. The system shall allow user to ask spesific question with a tag.
+    1. 10. 2. The system shall allow user to post answer linking to a question.
+    1. 10. 3. The system shall show posts inside a shape depending on its content.
+    1. 10. 4. The system shall show posts bigger depending on its rating.
+    1. 10. 5. a member shall be able to answer a post with another question.
+    1. 10. 6. a member shall be able to answer a post with a writing.
+    1. 10. 7. a member shall be able to answer a post with a video.
+    1. 10. 8. a member shall be able to answer a post with a photo.
+    1. 10. 9. a member shall be able to answer a post with a survey.
+    1. 10. 10. a member shall be able to answer a post with a secure link.
+    1. 10. 11. The answers shall behave as posts and they can be linked with other answers.
+    1. 10. 12. When viewing a post, system will show only linked answers and linked super posts to it.
+    1. 10. 13. a user shall be able to follow links from a post to answer to see them bigger and new links will be shown accordingly as selected answer will behave as current post.
 
 ##2. Non-Functional Requirements
 
 ###2. 1. Language
-    * The system shall provide a language dropdown menu to select language.
-    * The system shall provide a language suggestion based on user's location.
-    * The system shall provide checkboxes for multiple languages. 
+    2. 1. 1. The system shall provide a language dropdown menu to select language.
+    2. 1. 2. The system shall provide a language suggestion based on user's location.
+    2. 1. 3. The system shall provide checkboxes for multiple languages. 
 
-###2. 2. Analytics
-###2. 3. Supportability and Maintainability
-    * Developers shall fix quickly whenever a bug/issue emerges.
-    * The system shall be available for web and android.
-###2. 4. Usability
-    * The system shall has a friendly user interface.
-    * The interface shall be simple so that user can search a topic or post a comment easily.
-###2. 5. Reliability
-    * The system shall be available %100 of time.
-    * The MTBF shall be more than one week.
-###2. 6. Effectiveness
-###2. 7. Scalability
-    * The system shall be able to serve 100.000 users on launch.
-###2. 8. Security
-    * The system shall be able to defend itself common attacks/injections, violating security.
-    * The system shall use https tag before the website url starts.
+###2. 2. Supportability and Maintainability
+    2. 2. 1. Developers shall fix quickly whenever a bug/issue emerges.
+    2. 2. 2. The system shall be available for web and android.
+###2. 3. Usability
+    2. 3. 1. The system shall has a friendly user interface.
+    2. 3. 2. The interface shall be simple so that user can search a topic or post a comment easily.
+###2. 4. Reliability
+    2. 4. 1. The system shall be available %100 of time.
+    2. 4. 2. The MTBF shall be more than one week.
+###2. 5. Scalability
+    2. 5. 1. The system shall be able to serve 100.000 users on launch.
+###2. 6. Security
+    2. 6. 1. The system shall be able to defend itself common attacks/injections, violating security.
+    2. 6. 2. The system shall use https tag before the website url starts.
