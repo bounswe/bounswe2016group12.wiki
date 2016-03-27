@@ -39,48 +39,40 @@ The system is a web and android crowdsourcing application to collect information
 ####1. 2. 1. Guest User Requirements
     1. 2. 1. 1. A guest user shall be able to read questions and answers.
     1. 2. 1. 2. A guest user shall be able to see links and multimedia.
-    1. 2. 1. 3. A guest user shall choose the language every time she logs in.
+    1. 2. 1. 3. A guest user shall be able to choose default language to use in system.
 ####1. 2. 2. Member Requirements
-    1. 2. 2. 1. A member shall see trending topics based on country.
-    1. 2. 2. 2. A user shall see trending topics based on country.
-    1. 2. 2. 3. A member shall get himself a unique username and change it only with consent of administration.
-    1. 2. 2. 4. A member shall be able to report inappropriate posts.
-    1. 2. 2. 5. A member shall be able to add the information about him/herself into the his/her user account.
-    1. 2. 2. 6. A member shall be able to have profile photo.
-    1. 2. 2. 7. A member shall be able to edit the information which has added into him/her user profile page before.
-    1. 2. 2. 8. A member shall be able to delete his/her account.
-    1. 2. 2. 9. A member shall see related questions to his/her questions. 
-    1. 2. 2. 10. A member shall be able to add links to his/her questions in a way that link URL's appear as expected.
-    1. 2. 2. 11. A member shall be able to open a survey so that s/he knows what other people think about his/her question.
-    1. 2. 2. 12. A member shall be able to login his/her social media account successfully.
-    1. 2. 2. 13. A user shall be able to select a custom sorting for posts.
-    1. 2. 2. 14. A member shall be able to upload images and videos with most commonly used image and video file extensions with given memory limit.
-    1. 2. 2. 15. A member shall be able to quickly get back to post he is reading if he signs in to system.
-####1. 2. 3. Popular User Requirements
-    1. 2. 2. 1. The system shall be able to approve official accounts of famous people. 
+    1. 2. 2. 1. A member shall see trending topics based on language.
+    1. 2. 2. 2. A user shall see trending topics based on language.
+    1. 2. 2. 3. A member shall be able to report inappropriate posts.
+    1. 2. 2. 4. A member shall be able to add the information about him/herself into the his/her user account.
+    1. 2. 2. 5. A member shall be able to have profile photo.
+    1. 2. 2. 6. A member shall be able to edit the information which has added into him/her user profile page before.
+    1. 2. 2. 7. A member shall be able to delete his/her account.
+    1. 2. 2. 8. System shall recommend the member questions whose subject / topic is semantically related to his contributions/questions. 
+    1. 2. 2. 9. A member shall be able to open a survey so that s/he knows what other people think about his/her question.
+    1. 2. 2. 10. A member shall be able to login his/her social media account.
+    1. 2. 2. 11. A user shall be able to sort posts by their time (newer posts will be graphically bigger).
+    1. 2. 2. 12. A user shall be able to sort posts by their upvotes (posts with most upvotes will be graphically bigger).
+    1. 2. 2. 12. A member shall be able to upload images and videos with most commonly used image and video file extensions with given memory limit.
+    1. 2. 2. 13. A member shall be able to quickly get back to post he is reading if he signs in to system.
 
 ###1. 3. Search Requirements
 
 ####1. 3. 1. Search with Tag Requirements
-    1. 3. 1. 1. The system shall provide tags for content.
-    1. 3. 1. 2. The system shall provide categorization of content based on tags.
+    1. 3. 1. 1. The member shall provide tags for content.
+    1. 3. 1. 2. The system shall recommend tags for member based on previously used tags by member.
     1. 3. 1. 3. The system shall provide tags with specific color coding.
-    1. 3. 1. 4. The system shall provide "duplicate" and "closed" tags.  
 ####1. 3. 2. Search with Keyword Requirements 
-    1. 3. 2. 1. The system shall suggest tags resembling given keyword.
-    1. 3. 2. 2. The system shall suggest tags with auto complete.
-    1. 3. 2. 3. The system shall be able to search with given keyword and give result for all familiar results to keyword.
+    1. 3. 2. 1. The system shall suggest content with searched tag.
+    1. 3. 2. 2. The system shall be able to search with given keyword and give result for all familiar results to keyword ordered with rating calculated from upvotes and time.
 ###1. 4. Rating System Requirements 
     1. 4. 1. A system shall allow members to upvote/downvote a post.
 ###1. 5. Help & Support Requirements
-    1. 5. 1. A user shall be able to request new features.
-    1. 5. 2. A user shall be able to access FAQ page.
+    1. 5. 1. A user shall be able to access FAQ page.
 
 ###1. 6. Location Requirements
-    1. 6. 1. Client shall be able to find location of user using API (e.g. Google) or from user's ISP automatically.
-    1. 6. 2. The system shall provide a location filter based on countries.
-    1. 6. 3. The system shall provide choosing multiple filters at a time.
-    1. 6. 4. The system shall provide location tags next to answerers.
+    1. 6. 1. The system shall provide a location filter based on countries.
+    1. 6. 2. The system shall provide choosing multiple filters at a time.
 
 ###1. 7. Feed Requirements
     1. 7. 1. A user shall be able to see posts related to trending topics.
