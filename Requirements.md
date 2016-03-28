@@ -25,7 +25,7 @@ The system is a web and android crowdsourcing application to collect information
 * **Requirements:** Things that has to done in order to make sure that this system works.
 * **MTBF:** Mean time between failure.
 
-# Requirement
+# Requirements
 1. **Functional Requirements**
 
   1. **Sign-Up/Login Requirements**
