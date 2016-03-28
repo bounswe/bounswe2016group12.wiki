@@ -117,7 +117,10 @@ The system is a web and android crowdsourcing application to collect information
     1. 10. 10. a member shall be able to answer a post with a secure link.
     1. 10. 11. The answers shall behave as posts and they can be linked with other answers.
     1. 10. 12. When viewing a post, system will show only linked answers and linked super posts to it.
-    1. 10. 13. a user shall be able to follow links from a post to answer to see them bigger and new links will be shown accordingly as selected answer will behave as current post.
+       1.10.12.1 System will show only the direct neighbors.
+       1.10.12.2 System will show only a limited number of neighbors in one page and create a "see more" neighbor for the others. 
+    1. 10. 13. a user shall be able to follow links from a post to answer to see them bigger and new links will be shown 
+accordingly as selected answer will behave as current post.
 
 ##2. Non-Functional Requirements
 
