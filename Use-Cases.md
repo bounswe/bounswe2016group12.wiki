@@ -28,4 +28,6 @@
   * System will check the (e-mail/username - password) tuple.
 
  * _Post Conditions_:
-  *
+
+  * If the tuple matches, then user will be able to get in his/her account.
+  * Either password or e-mail/username does not match, the system will notify the user that "Username/password does not match"
