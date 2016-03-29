@@ -4,4 +4,12 @@
 * _Goal_: Creating an account successfully.
 * _Preconditions_: Not having an account before.
 * _Steps_: 
- * User will enter the website.
+ * Guest will enter the website.
+ * Guest will press sign-up button.
+ * Guest will fill required fields(account name, e-mail,country etc).
+ * Guest will check password and user name format.
+ * System will check user name is not registered before.
+ * Guest will press create account button.
+
+*_Post Conditions_:
+ *
