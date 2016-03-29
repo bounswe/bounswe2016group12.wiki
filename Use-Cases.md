@@ -99,3 +99,16 @@
  * System will check video, picture limits in terms of memory.
 * _Postconditions_:
  * If optional elements are under bounds, post will be successfully created otherwise the system will notify user that "The memory of video or music is X MB".
+
+## Edit Post
+
+* _Actors_: Registered users.
+* _Purpose_: Editing a post successfully.
+* _Preconditions_:
+ * User shall log in the account.
+* _Steps_:
+ * User will click on "Edit" tab for which post will be changed.
+ * User will add/remove comments, materials, etc.
+ * System will check the limits.
+* _Postconditions_:
+ * It has the same postcondition with Create Post.
