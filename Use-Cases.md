@@ -212,7 +212,7 @@
   * Admin will approve that.
  
  * _Postconditions_:
-  * Admin removed the post and it is invisible for users.
+  * Admin removed the post and it becomes invisible for users.
 
 ## Delete comments
 
@@ -230,4 +230,4 @@
   * Admin will approve that.
  
  * _Postconditions_:
-  * Admin removed the comment and it is invisible for users.
+  * Admin removed the comment and it becomes invisible for users.
