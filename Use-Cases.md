@@ -97,10 +97,14 @@
 ## View Posts
 
 * _Actors_: Registered users and guests.
+
 * _Purpose_: Viewing comments,tags, videos etc about the post successfully.
+
 * _Preconditions_: User shall enter the website.
+
 * _Steps_:
  * Users will be able to see all videos, comments, photos etc. about the post.
+
 * _Postcondition_: No postcondition.
 
 ## Create Posts
