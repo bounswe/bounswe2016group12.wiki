@@ -12,4 +12,4 @@
  * Guest will press create account button.
 
 *_Post Conditions_:
- *
+ * Either password or user name format has incorrect format, account creation cannot be completed until correct format appears.
