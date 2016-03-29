@@ -1,7 +1,7 @@
 ##Sign Up
 
 * _Actors_: Guests
-* _Goal_: Creating an account successfully.
+* _Purpose_: Creating an account successfully.
 * _Preconditions_: Not having an account before.
 * _Steps_: 
  * Guest will enter the website.
