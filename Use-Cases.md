@@ -113,6 +113,19 @@
 * _Postconditions_:
  * It has the same postcondition with Create Post.
 
+## Edit Comments
+
+* _Actors_: Registered users.
+* _Purpose_: Editing a comment successfully.
+* _Preconditions_:
+ * User shall log in the account.
+* _Steps_:
+ * User will click on "Edit" tab for which comment will be changed.
+ * User will add/remove links,sentences, etc. to the comment.
+ * System will check the limits.
+* _Postconditions_:
+ * It has the same postcondition with Edit Post.
+
 ## Report Posts
 
 * _Actors_: Registered users.
