@@ -1,7 +1,7 @@
 ![Use Cases](https://github.com/bounswe/bounswe2016group12/blob/master/images/useCaseDiagram.png)
 
 
-##Sign Up
+## UC #1: Sign Up
 
 * _Actors_: Unregistered users (Guests).
 
@@ -22,7 +22,7 @@
  * If username exists in the system, creation cannot be completed.
  * After these steps are completed, a verification mail will be sent to user e-mail. After verification, creating the account will be completed.
 
-## Login
+## UC #2: Login
 
  * _Actors_: Registered users.
 
@@ -60,7 +60,7 @@
  * If user/password combination matches, then user will change his/her own password.
  * Either password or e-mail/username does not match, the system will notify the user that "Username/password does not match".
 
-## Search
+## UC #3: Search
 
 * _Actors_: Registered users and guests.
 
@@ -76,7 +76,7 @@
 * _Postconditions_:
  * Users and guests should see the results related to keywords.
 
-## Changing Profile
+## UC #4: Changing Profile
 
 * _Actors_: Registered users.
 
@@ -107,7 +107,7 @@
 
 * _Postcondition_: No postcondition.
 
-## Create Posts
+## UC #5: Create Posts
 
 * _Actors_: Registered users.
 
@@ -124,7 +124,7 @@
 * _Postconditions_:
  * If optional elements are under bounds, post will be successfully created otherwise the system will notify user that "The memory of video or music is X MB".
 
-## Edit Posts
+## UC #6: Edit Posts
 
 * _Actors_: Registered users.
 
@@ -141,7 +141,7 @@
 * _Postconditions_:
  * It has the same postcondition with Create Post.
 
-## Edit Comments
+## UC #7: Edit Comments
 
 * _Actors_: Registered users.
 
@@ -158,7 +158,7 @@
 * _Postconditions_:
  * It has the same postcondition with Edit Post.
 
-## Report Posts
+## UC #8: Report Posts
 
 * _Actors_: Registered users.
 
@@ -177,7 +177,7 @@
  * The system admin will check the request.
  * Admin will remove the post if it has a violation issue.
 
-## Report Comments
+## UC #9: Report Comments
 
 * _Actors_: Registered users.
 
@@ -196,7 +196,7 @@
  * The system admin will check the request.
  * Admin will remove the comment if it has a violation issue.
 
-## Delete posts
+## UC #10: Delete posts
 
  * _Actors_:Admins of the system.
 
