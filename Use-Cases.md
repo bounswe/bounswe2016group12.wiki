@@ -31,3 +31,19 @@
 
   * If the tuple matches, then user will be able to get in his/her account.
   * Either password or e-mail/username does not match, the system will notify the user that "Username/password does not match".
+
+## Forgot Password
+
+* _Actors_: Registered users.
+* _Purpose_: Enabling user to reaccess his/her account.
+* _Preconditions_: User's username/password combination does not match.
+* _Steps_:
+ * User will click on "Forgot password" tab.
+ * User will type the e-mail in the tab.
+ * System will send the temporary password to user's e-mail.
+ * User will login with it if combination matches.
+ * System will check the password format.
+
+* _Post Conditions_:
+ * If user/password combination matches, then user will change his/her own password.
+ * Either password or e-mail/username does not match, the system will notify the user that "Username/password does not match".
