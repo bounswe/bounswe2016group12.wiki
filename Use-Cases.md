@@ -1,6 +1,6 @@
 ##Sign Up
 
-* Actors__: Guests
-* Goal__: Creating an account successfully.
-* Preconditions__: Not having an account before.
+* _Actors_: Guests
+* _Goal_: Creating an account successfully.
+* _Preconditions_: Not having an account before.
 * _Steps_:
