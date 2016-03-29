@@ -1,4 +1,4 @@
-![Use Cases](http://i.hizliresim.com/0n0opR.png)
+![Use Cases](https://github.com/bounswe/bounswe2016group12/blob/master/images/useCaseDiagram.png)
 
 
 ##Sign Up
