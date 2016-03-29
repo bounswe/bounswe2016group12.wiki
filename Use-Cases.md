@@ -231,3 +231,24 @@
  
  * _Postconditions_:
   * Admin removed the comment and it becomes invisible for users.
+
+## UC #13: Ban user
+ 
+ * _Actors_: Admins.
+ 
+ * _Goals_: Removing an user violating rules.
+
+ * _Preconditions_:
+
+  * The user must be reported by another user.
+  * Admin shall agree that user has inappropriate issues.
+
+* _Steps_:
+
+ * Admin will see the report.
+ * Admin will use ban button.
+
+* _Postconditions_:
+ 
+ * The user will be banned and the user will not be visible anymore.
+ * His account details put into a blacklist in the system.
