@@ -14,7 +14,7 @@
  * System will check user name is not registered before.
  * Guest will press create account button.
 
-* _Post Conditions_:
+* _Postconditions_:
  * Either password or user name format has incorrect format, account creation cannot be completed until correct format appears.
  * If username exists in the system, creation cannot be completed.
  * After these steps are completed, a verification mail will be sent to user e-mail. After verification, creating the account will be completed.
@@ -23,14 +23,14 @@
 
  * _Actors_: Registered users.
  * _Goal_: Successfully logging in into user account.
- * _Pre Conditions_: User shall have an account.
+ * _Preconditions_: User shall have an account.
  * _Steps_:
   * User will open the website.
   * User will press log-in part.
   * User will type username/e-mail and password.
   * System will check the (e-mail/username - password) tuple.
 
- * _Post Conditions_:
+ * _Postconditions_:
 
   * If the tuple matches, then user will be able to get in his/her account.
   * Either password or e-mail/username does not match, the system will notify the user that "Username/password does not match".
@@ -47,7 +47,7 @@
  * User will login with it if combination matches.
  * System will check the password format.
 
-* _Post Conditions_:
+* _Postconditions_:
  * If user/password combination matches, then user will change his/her own password.
  * Either password or e-mail/username does not match, the system will notify the user that "Username/password does not match".
 
@@ -60,7 +60,7 @@
  * Users will type the keyword or tag in the search tab.
  * System will check for possible duplicates and will give appropriate results to users.
 
-* _Post Conditions_:
+* _Postconditions_:
  * Users and guests should see the results related to keywords.
 
 ## Changing Profile
@@ -75,5 +75,14 @@
  * User will click on the profile tab.
  * In the profile page, user will edit information about himself/herself.
  * User will save them by clicking on save button.
-* _Post Conditions_:
+* _Postconditions_:
  * System will save the changes.
+
+## View Posts
+
+* _Actors_: Registered users and guests.
+* _Purpose_: Viewing comments,tags, videos etc about the post successfully.
+* _Preconditions_: User shall enter the website.
+* _Steps_:
+ * Users will be able to see all videos, comments, photos etc. about the post.
+* _Postcondition_: No postcondition.
