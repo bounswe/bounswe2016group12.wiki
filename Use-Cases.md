@@ -50,3 +50,15 @@
 * _Post Conditions_:
  * If user/password combination matches, then user will change his/her own password.
  * Either password or e-mail/username does not match, the system will notify the user that "Username/password does not match".
+
+## Search
+
+* _Actors_: Registered users and guests
+* _Purpose_: Searching successfully with tag or keyword.
+* _Preconditions_: Entering the website.
+* _Steps_:
+ * Users will type the keyword or tag in the search tab.
+ * System will check for possible duplicates and will give appropriate results to users.
+
+* _Post Conditions_:
+ * Users and guests should see the results related to keywords.
