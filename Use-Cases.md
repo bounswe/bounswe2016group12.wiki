@@ -1,7 +1,6 @@
-##Use Case #1
+##Sign Up
 
-* Name_: Sign Up
-* Actors: Guests
-* Goal: Creating an account successfully.
-* Preconditions: Not having an account before.
-* Steps:
+* Actors__: Guests
+* Goal__: Creating an account successfully.
+* Preconditions__: Not having an account before.
+* Steps__:
