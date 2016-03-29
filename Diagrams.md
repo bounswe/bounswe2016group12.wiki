@@ -1,0 +1,1 @@
+* [Class Diagram] (https://github.com/bounswe/bounswe2016group12/wiki/Diagrams/Class)
