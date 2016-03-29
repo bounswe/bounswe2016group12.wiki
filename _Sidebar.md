@@ -8,6 +8,7 @@ Project
 * [RAM](https://github.com/bounswe/bounswe2016group12/wiki/RAM)
 * [Communication Plan] (https://github.com/bounswe/bounswe2016group12/wiki/Communication-Plan)
 * [Use Cases] (https://github.com/bounswe/bounswe2016group12/wiki/Use-Cases)
+* [Diagrams] (https://github.com/bounswe/bounswe2016group12/wiki/Diagrams)
 
 Group Members
 * [Ahmet Ercan Tekden](https://github.com/bounswe/bounswe2016group12/wiki/Ahmet-Ercan-Tekden)
