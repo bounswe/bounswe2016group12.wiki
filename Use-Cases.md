@@ -203,7 +203,7 @@
  * _Goals_: Deleting post/posts have violation issues.
 
  * _Preconditions_:
-  * The comment must be reported.
+  * The post must be reported.
   * Admin shall find the post inappropriate.
  
  * _Steps_:
@@ -213,3 +213,21 @@
  
  * _Postconditions_:
   * Admin removed the post and it is invisible for users.
+
+## Delete comments
+
+ * _Actors_:Admins of the system.
+
+ * _Goals_: Deleting comment/comments have violation issues.
+
+ * _Preconditions_:
+  * The comment must be reported.
+  * Admin shall find the comment inappropriate.
+ 
+ * _Steps_:
+  * Admin will click on the comment.
+  * Admin will check the delete option.
+  * Admin will approve that.
+ 
+ * _Postconditions_:
+  * Admin removed the comment and it is invisible for users.
