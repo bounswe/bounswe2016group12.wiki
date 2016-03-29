@@ -1,6 +1,6 @@
 ##Sign Up
 
-* _Actors_: Unregistered users (Guests)
+* _Actors_: Unregistered users (Guests).
 * _Purpose_: Creating an account successfully.
 * _Preconditions_: Not having an account before.
 * _Steps_: 
@@ -18,11 +18,11 @@
 
 ## Login
 
- * _Actors_: Registered users
+ * _Actors_: Registered users.
  * _Goal_: Successfully logging in into user account.
- * _Pre Conditions_: User shall have an account
+ * _Pre Conditions_: User shall have an account.
  * _Steps_:
-  * User will open the website
+  * User will open the website.
   * User will press log-in part.
   * User will type username/e-mail and password.
   * System will check the (e-mail/username - password) tuple.
@@ -30,4 +30,4 @@
  * _Post Conditions_:
 
   * If the tuple matches, then user will be able to get in his/her account.
-  * Either password or e-mail/username does not match, the system will notify the user that "Username/password does not match"
+  * Either password or e-mail/username does not match, the system will notify the user that "Username/password does not match".
