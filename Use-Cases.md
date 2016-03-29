@@ -72,3 +72,8 @@
  * User shall register the system.
  * User shall be logged into account.
 * _Steps_:
+ * User will click on the profile tab.
+ * In the profile page, user will edit information about himself/herself.
+ * User will save them by clicking on save button.
+* _Post Conditions_:
+ * System will save the changes.
