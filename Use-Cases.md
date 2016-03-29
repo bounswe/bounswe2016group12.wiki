@@ -5,7 +5,7 @@
 
 * _Actors_: Unregistered users (Guests).
 * _Purpose_: Creating an account successfully.
-* _Preconditions_: Not having an account before.
+* _Preconditions_: User shall not have an account before.
 * _Steps_: 
  * Guest will enter the website.
  * Guest will press sign-up button.
@@ -53,12 +53,22 @@
 
 ## Search
 
-* _Actors_: Registered users and guests
+* _Actors_: Registered users and guests.
 * _Purpose_: Searching successfully with tag or keyword.
-* _Preconditions_: Entering the website.
+* _Preconditions_: User shall enter the website.
 * _Steps_:
  * Users will type the keyword or tag in the search tab.
  * System will check for possible duplicates and will give appropriate results to users.
 
 * _Post Conditions_:
  * Users and guests should see the results related to keywords.
+
+## Changing Profile
+
+* _Actors_: Registered users.
+* _Purpose_: Successfully changing the information about the profile.
+
+* _Preconditions_:
+ * User shall register the system.
+ * User shall be logged into account.
+* _Steps_:
