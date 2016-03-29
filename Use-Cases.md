@@ -43,7 +43,7 @@
 * _Steps_:
  * User will click on "Forgot password" tab.
  * User will type the e-mail in the tab.
- * System will send the temporary password to user's e-mail.
+ * System will send the temporary password and current username to user's e-mail.
  * User will login with it if combination matches.
  * System will check the password format.
 
