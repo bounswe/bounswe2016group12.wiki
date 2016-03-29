@@ -87,7 +87,7 @@
  * Users will be able to see all videos, comments, photos etc. about the post.
 * _Postcondition_: No postcondition.
 
-## Create Post
+## Create Posts
 
 * _Actors_: Registered users.
 * _Purpose_: Creating a post with or without adding videos, photos etc. successfully.
@@ -100,7 +100,7 @@
 * _Postconditions_:
  * If optional elements are under bounds, post will be successfully created otherwise the system will notify user that "The memory of video or music is X MB".
 
-## Edit Post
+## Edit Posts
 
 * _Actors_: Registered users.
 * _Purpose_: Editing a post successfully.
@@ -112,3 +112,18 @@
  * System will check the limits.
 * _Postconditions_:
  * It has the same postcondition with Create Post.
+
+## Report Posts
+
+* _Actors_: Registered users.
+* _Purpose_: Reporting posts violating ethical issues, etc.
+* _Preconditions_:
+ * User shall log in the account.
+* _Steps_:
+ * User will see the post.
+ * User will click on "Report post" button.
+ * User can write a reason as optional.
+ * User will click on "Send" button.
+ * The system admin will check the request.
+* _Postconditions_:
+ * Admin will remove the post if it has a violation issue.
