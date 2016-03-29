@@ -253,7 +253,7 @@
  * The user will be banned and the user will not be visible anymore.
  * His account details put into a blacklist in the system.
 
-## UC #14: Up/Down vote for a post/comment.
+## UC #14: Up/Down vote for a post/comment
 
 * _Actors_: Registered users.
 
@@ -269,3 +269,20 @@
 
 * _Postconditions_: There is no postcondition.
 
+## UC #15: Sorting comments
+
+* _Actors_: Registered users.
+
+* _Goal_: Sotring comments based on either voting or time based successfully.
+
+* _Precondition_: User shall be logged in.
+
+* _Steps_:
+
+ * User will click on the sort button.
+ * User will choose either time or vote base option.
+ * System will implement the sorting algorithm in behind.
+
+* _Postconditions_: 
+
+ * System will show the new results to the user.
