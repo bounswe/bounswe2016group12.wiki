@@ -252,3 +252,20 @@
  
  * The user will be banned and the user will not be visible anymore.
  * His account details put into a blacklist in the system.
+
+## UC #14: Up/Down vote for a post/comment.
+
+* _Actors_: Registered users.
+
+* _Goal_: Voting the post/comment successfully.
+
+* _Precondition_: User shall be logged in.
+
+* _Steps_:
+
+ * User will see the post/comment.
+ * User will click on either up or down button for a post/comment.
+ * System will save the changes.
+
+* _Postconditions_: There is no postcondition.
+
