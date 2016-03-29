@@ -1,1 +1,1 @@
-![](http://i.hizliresim.com/pz5ZXz.png)
+![](https://github.com/bounswe/bounswe2016group12/blob/master/images/classDiagram.png)
