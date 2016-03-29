@@ -13,3 +13,5 @@
 
 * _Post Conditions_:
  * Either password or user name format has incorrect format, account creation cannot be completed until correct format appears.
+ * If username exists in the system, creation cannot be completed.
+ * After these steps are completed, a verification mail will be sent to user e-mail. After verification, creating the account will be completed.
