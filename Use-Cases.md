@@ -195,3 +195,21 @@
 * _Postconditions_:
  * The system admin will check the request.
  * Admin will remove the comment if it has a violation issue.
+
+## Delete posts
+
+ * _Actors_:Admins of the system.
+
+ * _Goals_: Deleting post/posts have violation issues.
+
+ * _Preconditions_:
+  * The comment must be reported.
+  * Admin shall find the post inappropriate.
+ 
+ * _Steps_:
+  * Admin will click on the post.
+  * Admin will check the delete option.
+  * Admin will approve that.
+ 
+ * _Postconditions_:
+  * Admin removed the post and it is invisible for users.
