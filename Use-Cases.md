@@ -1,3 +1,6 @@
+![Use Cases](http://i.hizliresim.com/0n0opR.png)
+
+
 ##Sign Up
 
 * _Actors_: Unregistered users (Guests).
