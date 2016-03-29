@@ -41,7 +41,7 @@
   * If the tuple matches, then user will be able to get in his/her account.
   * Either password or e-mail/username does not match, the system will notify the user that "Username/password does not match".
 
-## Forgot Password
+## UC #3: Forgot Password
 
 * _Actors_: Registered users.
 
@@ -60,7 +60,7 @@
  * If user/password combination matches, then user will change his/her own password.
  * Either password or e-mail/username does not match, the system will notify the user that "Username/password does not match".
 
-## UC #3: Search
+## UC #4: Search
 
 * _Actors_: Registered users and guests.
 
@@ -76,7 +76,7 @@
 * _Postconditions_:
  * Users and guests should see the results related to keywords.
 
-## UC #4: Changing Profile
+## UC #5: Changing Profile
 
 * _Actors_: Registered users.
 
@@ -107,7 +107,7 @@
 
 * _Postcondition_: No postcondition.
 
-## UC #5: Create Posts
+## UC #6: Create Posts
 
 * _Actors_: Registered users.
 
@@ -124,7 +124,7 @@
 * _Postconditions_:
  * If optional elements are under bounds, post will be successfully created otherwise the system will notify user that "The memory of video or music is X MB".
 
-## UC #6: Edit Posts
+## UC #7: Edit Posts
 
 * _Actors_: Registered users.
 
@@ -141,7 +141,7 @@
 * _Postconditions_:
  * It has the same postcondition with Create Post.
 
-## UC #7: Edit Comments
+## UC #8: Edit Comments
 
 * _Actors_: Registered users.
 
@@ -158,7 +158,7 @@
 * _Postconditions_:
  * It has the same postcondition with Edit Post.
 
-## UC #8: Report Posts
+## UC #9: Report Posts
 
 * _Actors_: Registered users.
 
@@ -177,7 +177,7 @@
  * The system admin will check the request.
  * Admin will remove the post if it has a violation issue.
 
-## UC #9: Report Comments
+## UC #10: Report Comments
 
 * _Actors_: Registered users.
 
@@ -196,7 +196,7 @@
  * The system admin will check the request.
  * Admin will remove the comment if it has a violation issue.
 
-## UC #10: Delete posts
+## UC #11: Delete posts
 
  * _Actors_:Admins of the system.
 
@@ -214,7 +214,7 @@
  * _Postconditions_:
   * Admin removed the post and it becomes invisible for users.
 
-## Delete comments
+## UC #12: Delete comments
 
  * _Actors_:Admins of the system.
 
