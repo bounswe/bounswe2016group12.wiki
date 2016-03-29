@@ -86,3 +86,16 @@
 * _Steps_:
  * Users will be able to see all videos, comments, photos etc. about the post.
 * _Postcondition_: No postcondition.
+
+## Create Post
+
+* _Actors_: Registered users.
+* _Purpose_: Creating a post with or without adding videos, photos etc. successfully.
+* _Preconditions_: User shall log in the account.
+* _Steps_:
+ * User will write comments.
+ * Optionally user can add videos, pictures, other comments or tags etc.
+ * User will click on create post button.
+ * System will check video, picture limits in terms of memory.
+* _Postconditions_:
+ * If optional elements are under bounds, post will be successfully created otherwise the system will notify user that "The memory of video or music is X MB".
