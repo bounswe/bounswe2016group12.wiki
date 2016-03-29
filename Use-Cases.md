@@ -124,6 +124,21 @@
  * User will click on "Report post" button.
  * User can write a reason as optional.
  * User will click on "Send" button.
- * The system admin will check the request.
 * _Postconditions_:
+ * The system admin will check the request.
  * Admin will remove the post if it has a violation issue.
+
+## Report Comments
+
+* _Actors_: Registered users.
+* _Purpose_: Reporting comments violating ethical issues, etc.
+* _Preconditions_:
+ * User shall log in the account.
+* _Steps_:
+ * User will see the post.
+ * User will click on "Report comment" button.
+ * User can write a reason as optional.
+ * User will click on "Send" button.
+* _Postconditions_:
+ * The system admin will check the request.
+ * Admin will remove the comment if it has a violation issue.
