@@ -273,12 +273,13 @@
 
 * _Actors_: Registered users.
 
-* _Goal_: Sotring comments based on either voting or time based successfully.
+* _Goal_: Sotring comments based on either voting or time based in a post successfully.
 
 * _Precondition_: User shall be logged in.
 
 * _Steps_:
 
+ * User will be able to see the post.
  * User will click on the sort button.
  * User will choose either time or vote base option.
  * System will implement the sorting algorithm in behind.
