@@ -4,8 +4,11 @@
 ##Sign Up
 
 * _Actors_: Unregistered users (Guests).
+
 * _Purpose_: Creating an account successfully.
+
 * _Preconditions_: User shall not have an account before.
+
 * _Steps_: 
  * Guest will enter the website.
  * Guest will press sign-up button.
@@ -22,8 +25,11 @@
 ## Login
 
  * _Actors_: Registered users.
+
  * _Goal_: Successfully logging in into user account.
+
  * _Preconditions_: User shall have an account.
+
  * _Steps_:
   * User will open the website.
   * User will press log-in part.
@@ -38,8 +44,11 @@
 ## Forgot Password
 
 * _Actors_: Registered users.
+
 * _Purpose_: Enabling user to reaccess his/her account.
+
 * _Preconditions_: User's username/password combination does not match.
+
 * _Steps_:
  * User will click on "Forgot password" tab.
  * User will type the e-mail in the tab.
@@ -54,9 +63,13 @@
 ## Search
 
 * _Actors_: Registered users and guests.
+
 * _Purpose_: Searching successfully with tag or keyword.
+
 * _Preconditions_: User shall enter the website.
+
 * _Steps_:
+
  * Users will type the keyword or tag in the search tab.
  * System will check for possible duplicates and will give appropriate results to users.
 
@@ -66,15 +79,18 @@
 ## Changing Profile
 
 * _Actors_: Registered users.
+
 * _Purpose_: Successfully changing the information about the profile.
 
 * _Preconditions_:
  * User shall register the system.
  * User shall be logged into account.
+
 * _Steps_:
  * User will click on the profile tab.
  * In the profile page, user will edit information about himself/herself.
  * User will save them by clicking on save button.
+
 * _Postconditions_:
  * System will save the changes.
 
@@ -90,53 +106,69 @@
 ## Create Posts
 
 * _Actors_: Registered users.
+
 * _Purpose_: Creating a post with or without adding videos, photos etc. successfully.
+
 * _Preconditions_: User shall log in the account.
+
 * _Steps_:
  * User will write comments.
  * Optionally user can add videos, pictures, other comments or tags etc.
  * User will click on create post button.
  * System will check video, picture limits in terms of memory.
+
 * _Postconditions_:
  * If optional elements are under bounds, post will be successfully created otherwise the system will notify user that "The memory of video or music is X MB".
 
 ## Edit Posts
 
 * _Actors_: Registered users.
+
 * _Purpose_: Editing a post successfully.
+
 * _Preconditions_:
  * User shall log in the account.
+
 * _Steps_:
  * User will click on "Edit" tab for which post will be changed.
  * User will add/remove comments, materials, etc.
  * System will check the limits.
+
 * _Postconditions_:
  * It has the same postcondition with Create Post.
 
 ## Edit Comments
 
 * _Actors_: Registered users.
+
 * _Purpose_: Editing a comment successfully.
+
 * _Preconditions_:
  * User shall log in the account.
+
 * _Steps_:
  * User will click on "Edit" tab for which comment will be changed.
  * User will add/remove links,sentences, etc. to the comment.
  * System will check the limits.
+
 * _Postconditions_:
  * It has the same postcondition with Edit Post.
 
 ## Report Posts
 
 * _Actors_: Registered users.
+
 * _Purpose_: Reporting posts violating ethical issues, etc.
+
 * _Preconditions_:
  * User shall log in the account.
+
 * _Steps_:
  * User will see the post.
  * User will click on "Report post" button.
  * User can write a reason as optional.
  * User will click on "Send" button.
+
 * _Postconditions_:
  * The system admin will check the request.
  * Admin will remove the post if it has a violation issue.
@@ -144,14 +176,18 @@
 ## Report Comments
 
 * _Actors_: Registered users.
+
 * _Purpose_: Reporting comments violating ethical issues, etc.
+
 * _Preconditions_:
  * User shall log in the account.
+
 * _Steps_:
  * User will see the post.
  * User will click on "Report comment" button.
  * User can write a reason as optional.
  * User will click on "Send" button.
+
 * _Postconditions_:
  * The system admin will check the request.
  * Admin will remove the comment if it has a violation issue.
