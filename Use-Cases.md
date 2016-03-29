@@ -1,6 +1,6 @@
 ##Sign Up
 
-* _Actors_: Guests
+* _Actors_: Unregistered users (Guests)
 * _Purpose_: Creating an account successfully.
 * _Preconditions_: Not having an account before.
 * _Steps_: 
@@ -17,3 +17,15 @@
  * After these steps are completed, a verification mail will be sent to user e-mail. After verification, creating the account will be completed.
 
 ## Login
+
+ * _Actors_: Registered users
+ * _Goal_: Successfully logging in into user account.
+ * _Pre Conditions_: User shall have an account
+ * _Steps_:
+  * User will open the website
+  * User will press log-in part.
+  * User will type username/e-mail and password.
+  * System will check the (e-mail/username - password) tuple.
+
+ * _Post Conditions_:
+  *
