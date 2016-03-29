@@ -3,4 +3,4 @@
 * Actors__: Guests
 * Goal__: Creating an account successfully.
 * Preconditions__: Not having an account before.
-* Steps__:
+* _Steps_:
