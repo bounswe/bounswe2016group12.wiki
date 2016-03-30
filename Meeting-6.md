@@ -41,6 +41,9 @@ Absent: Enes Yılmaz, Levent Baş
 * Ahmet: Update requirements & RAM
 * Kayahan: Write use cases
 * İrem, Enes, Ezgi, Furkan, Ahmet, Levent: Do use case, activity, class and sequence diagrams  
+ 
   İrem: Class diagram
+
   Enes, Furkan: Sequence diagram
+
   Ahmet: Use case diagram
