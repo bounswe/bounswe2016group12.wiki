@@ -37,12 +37,16 @@ Absent: Enes Yılmaz, Levent Baş
 
 **Assignments:**
 * Everyone: Have access to Bitrix24 and lucidchart.com
+* Ezgi: Write down minutes of meeting
 * Utkan: Take certain tasks in ProjectLibre & requirements and put them into Bitrix24
 * Ahmet: Update requirements & RAM
 * Kayahan: Write use cases
 * İrem, Enes, Ezgi, Furkan, Ahmet, Levent: Do use case, activity, class and sequence diagrams  
  
   İrem: Class Diagram
+
   Enes: Activity Diagram 
+
   Furkan: Sequence Diagram
+
   Ahmet: Use Case Diagram
