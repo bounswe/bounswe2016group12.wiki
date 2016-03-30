@@ -42,8 +42,7 @@ Absent: Enes Yılmaz, Levent Baş
 * Kayahan: Write use cases
 * İrem, Enes, Ezgi, Furkan, Ahmet, Levent: Do use case, activity, class and sequence diagrams  
  
-  İrem: Class diagram
-
-  Enes, Furkan: Sequence diagram
-
-  Ahmet: Use case diagram
+  İrem: Class Diagram
+  Enes: Activity Diagram 
+  Furkan: Sequence Diagram
+  Ahmet: Use Case Diagram
