@@ -26,7 +26,7 @@ Group Meetings
 * [Meeting 3  (03.03.2016)](https://github.com/bounswe/bounswe2016group12/wiki/Meeting-3-(03.03.2016))
 * [Meeting 4 (08.03.2016)](https://github.com/bounswe/bounswe2016group12/wiki/Meeting-4)
 * [Meeting 5 (14.03.2016)](https://github.com/bounswe/bounswe2016group12/wiki/Meeting-5)
-* [Meeting 6 ()] (https://github.com/bounswe/bounswe2016group12/wiki/Meeting-6)
+* [Meeting 6 (28.03.2016)] (https://github.com/bounswe/bounswe2016group12/wiki/Meeting-6)
 
 
 About Github
