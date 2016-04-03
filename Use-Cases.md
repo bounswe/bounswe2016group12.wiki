@@ -273,7 +273,7 @@
 
 * _Actors_: Registered users.
 
-* _Goal_: Sotring comments based on either voting or time based in a post successfully.
+* _Goal_: Sorting comments based on either voting or time based in a post successfully.
 
 * _Precondition_: User shall be logged in.
 
@@ -287,3 +287,21 @@
 * _Postconditions_: 
 
  * System will show the new results to the user.
+
+## UC #16: Follow User
+
+* _Actors_: Registered users.
+
+* _Goal_: Following a user successfully.
+
+* _Precondition_: User shall be logged in.
+
+* _Steps_: 
+ 
+ * User will click on the user's profile page link which will be followed.
+
+ * On the profile page, user will click on the follow button.
+ 
+ * The system will inform that "Following completed".
+
+* _Postconditions_: All things about the user will appear when posted.
