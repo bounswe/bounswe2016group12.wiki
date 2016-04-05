@@ -32,13 +32,14 @@
 * We decided to add Suggestions class to Class Diagram.
 * We decided to update requirements according to customer meeting notes.
 * We decided to use local tags in our project.
+* We decided to add follow tag to Use Case Diagram.
 
 **Assignments:**
 
 * Everyone: Reviewing diagrams of Group 8
 * Furkan: Mobile Mock-ups(Feed,Popular Tags, Followed Tags, Search Results)
 * Kayahan: Web Mock-ups(Question Page)
-* Ahmet: Requirement Update
+* Ahmet: Requirement Update, Use Case Diagram Update
 * Enes: Web Mock-ups(Login/Signup, Profile Page)
 * İrem: Writing minutes of meeting, Web Mock-ups(Feed), Class Diagram Update
 * Ezgi: Mobile Mock-ups(Question Page)
