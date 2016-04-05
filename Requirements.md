@@ -54,6 +54,11 @@ The system is a web and android crowdsourcing application to collect information
         1.2.2.12. A user shall be able to sort posts by their upvotes (posts with most upvotes will be graphically bigger).
         1.2.2.13. A member shall be able to upload images and videos with most commonly used image and video file extensions with given memory limit.
         1.2.2.14. A member shall be able to quickly get back to post he is reading if he signs in to system.
+        1.2.2.15. A member shall be able to follow other members.
+        1.2.2.16. A member shall be able to follow tags.
+        1.2.2.17. A member shall be able to follow questions.
+        1.2.2.18. A member shall be able to follow topics related to a question.
+
 
 ###1.3. Search Requirements
     1.3.1. Search with Tag Requirements 
@@ -79,6 +84,8 @@ The system is a web and android crowdsourcing application to collect information
     1.7.2. A member shall be able to see posts related to topics of interest.
     1.7.3. A member shall see trending posts in feed.
     1.7.4. A member shall be able to quickly go to specific topic from his feed.
+    1.7.5. A member shall see posts of members he followed in his feed.
+    1.7.6. A member shall see posts linked to tags he followed in his feed.
 
 ###1.8. Notification Requirements
     1.8.1. A member shall get notifications on phone when needed.
@@ -105,21 +112,21 @@ The system is a web and android crowdsourcing application to collect information
     1.9.17. The system shall be able to provide the suggestions which are related with a user interests for the user.
     1.9.18. The system shall enable the persons who have professional title to entitle themselves with their degrees so that when their profiles are visited, their titles appear below their names first. 
     1.10. Post Requirements
-    1.10.1.  The system shall allow user to ask spesific question with a tag.
-    1.10.2.  The system shall allow user to post answer linking to a question.
-    1.10.3.  The system shall show posts inside a shape depending on its content.
-    1.10.4.  The system shall show posts bigger depending on its rating.
-    1.10.5.  a member shall be able to answer a post with another question.
-    1.10.6.  a member shall be able to answer a post with a writing.
-    1.10.7.  a member shall be able to answer a post with a video.
-    1.10.8.  a member shall be able to answer a post with a photo.
-    1.10.9.  a member shall be able to answer a post with a survey.
-    1.10.10. a member shall be able to answer a post with a secure link.
-    1.10.11. The answers shall behave as posts and they can be linked with other answers.
-    1.10.12. When viewing a post, system will show only linked answers and linked super posts to it. 
-        1.10.12.1. System will show only the direct neighbors.
-        1.10.12.2. System will show only a limited number of neighbors in one page and create a "see more" neighbor for the others. 
-    1.10.13. a user shall be able to follow links from a post to answer to see them bigger and new links will be shown accordingly as selected answer will behave as current post.
+    1.10.1.  The system shall allow user to ask a question linking it to a tag.
+    1.10.2.  The system shall allow user to post answer linking to a question with a topic that mediates question.
+    1.10.3.  Intermediate topics shall be locally stored within the tag. 
+    1.10.4.  The system shall show posts inside a shape depending on its content.
+    1.10.5.  The system shall show posts bigger depending on its rating.
+    1.10.6.  A member shall be able to answer a post with another question.
+    1.10.7.  A member shall be able to answer a post with a writing.
+    1.10.8.  A member shall be able to answer a post with a video.
+    1.10.9.  A member shall be able to answer a post with a photo.
+    1.10.10.  A member shall be able to answer a post with a survey.
+    1.10.11. A member shall be able to answer a post with a secure link.
+    1.10.12. The answers shall behave as posts and they can be linked with other answers.
+    1.10.13. When viewing a post, system will show only linked answers and linked super posts to it.
+        1.10.13.1. System will show only a limited number of neighbors in one page and create a "see more" neighbor for the others. 
+    1.10.14. A user shall be able to follow links from a post to answer to see them bigger and new links will be shown accordingly as selected answer will behave as current post.
 
 
 ##2. Non-Functional Requirements
