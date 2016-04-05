@@ -41,4 +41,4 @@
 
 **Assignments:**
 
-** All UML Diagrams will be updated based on customer review.
+* All UML Diagrams will be updated based on customer review.
