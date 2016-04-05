@@ -29,7 +29,7 @@ Group Meetings
 * [Meeting 6 (28.03.2016)] (https://github.com/bounswe/bounswe2016group12/wiki/Meeting-6)
 
 Peer Review
-* [Peer Review For Group 8] (https://github.com/bounswe/bounswe2016group12/wiki/Peer-Review-g8)
+* [Peer Review For Group 8] (https://github.com/bounswe/bounswe2016group12/wiki/Peer-Review-Group-8)
 
 About Github
 * [Issue System] (https://github.com/bounswe/bounswe2016group12/wiki/Issue-System)
