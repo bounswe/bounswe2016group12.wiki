@@ -36,8 +36,8 @@
 * Customer shows the missing parts of project plan.
 * Requirement and use case review
 * New Requirements and Use cases will be added
-** Content Creation
-** Follow topics and users
+  * Content Creation
+  * Follow topics and users
 
 **Assignments:**
 
