@@ -2,4 +2,4 @@
 
 # Mobile Mockups
 
-![Edit Profile](bounswe2016group12/images/mobile_mockup_1.png)
+![Edit Profile](https://github.com/bounswe/bounswe2016group12/blob/master/images/mobile_mockup_1.png)
