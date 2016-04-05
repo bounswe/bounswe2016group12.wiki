@@ -2,13 +2,11 @@
 
 **Date:** 05.04.2016
 
-**Time:** 5.35 - 6.45 pm
+**Time:** 5.35 - 6.30 pm
 
 **Location:** New Hall Çatı , Boğaziçi University
 
 **In attendance:**
-
-* Utkan Gezer
 
 * Furkan Erdem Perşembe
 
@@ -20,15 +18,30 @@
 
 * İrem Zöğ
 
-* Ezgi Tekdemir
-
-**Absent:** Levent Baş
+**Absent:** Levent Baş, Ezgi Tekdemir, Utkan Gezer
 
 **Meeting objectives:**
 
+* Discussing costumer meeting notes 
+* Discussing about the design
+* Sharing mock-ups
 
 **Outcomes:**
 
+* We assigned at least 2 mock-ups to each group member.
+* We decided to add Suggestions class to Class Diagram.
+* We decided to update requirements according to customer meeting notes.
+* We decided to use local tags in our project.
 
 **Assignments:**
+
+* Everyone: Reviewing diagrams of Group 8
+* Furkan: Mobile Mock-ups(Feed,Popular Tags, Followed Tags, Search Results)
+* Kayahan: Web Mock-ups(Question Page)
+* Ahmet: Requirement Update
+* Enes: Web Mock-ups(Login/Signup, Profile Page)
+* İrem: Writing minutes of meeting, Web Mock-ups(Feed), Class Diagram Update
+* Ezgi: Mobile Mock-ups(Question Page)
+* Utkan: Web Mock-ups(Search Results, Posting/Editing Questions)
+* Levent: Mobile Mock-ups(Profile Page, Posting/Editing Questions)
 
