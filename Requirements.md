@@ -111,22 +111,23 @@ The system is a web and android crowdsourcing application to collect information
     1.9.16. The system shall provide a customizable list page for topics.
     1.9.17. The system shall be able to provide the suggestions which are related with a user interests for the user.
     1.9.18. The system shall enable the persons who have professional title to entitle themselves with their degrees so that when their profiles are visited, their titles appear below their names first. 
-    1.10. Post Requirements
+###1.10. Post Requirements
     1.10.1.  The system shall allow user to ask a question linking it to a tag.
     1.10.2.  The system shall allow user to post answer linking to a question with a topic that mediates question.
-    1.10.3.  Intermediate topics shall be locally stored within the tag. 
-    1.10.4.  The system shall show posts inside a shape depending on its content.
-    1.10.5.  The system shall show posts bigger depending on its rating.
-    1.10.6.  A member shall be able to answer a post with another question.
-    1.10.7.  A member shall be able to answer a post with a writing.
-    1.10.8.  A member shall be able to answer a post with a video.
-    1.10.9.  A member shall be able to answer a post with a photo.
-    1.10.10.  A member shall be able to answer a post with a survey.
-    1.10.11. A member shall be able to answer a post with a secure link.
-    1.10.12. The answers shall behave as posts and they can be linked with other answers.
-    1.10.13. When viewing a post, system will show only linked answers and linked super posts to it.
-        1.10.13.1. System will show only a limited number of neighbors in one page and create a "see more" neighbor for the others. 
-    1.10.14. A user shall be able to follow links from a post to answer to see them bigger and new links will be shown accordingly as selected answer will behave as current post.
+    1.10.3.  If Member doesn't provide a intermediate topic for his answer, his answer will be linked to another intermediate topic which has the same name as question.
+    1.10.4.  Intermediate topics shall be locally stored within the tag and shall not be reached from another tag. 
+    1.10.5.  The system shall show posts inside a shape depending on its content.
+    1.10.6.  The system shall show posts bigger depending on its rating.
+    1.10.7.  A member shall be able to answer a post with another question.
+    1.10.8.  A member shall be able to answer a post with a writing.
+    1.10.9.  A member shall be able to answer a post with a video.
+    1.10.10.  A member shall be able to answer a post with a photo.
+    1.10.11.  A member shall be able to answer a post with a survey.
+    1.10.12. A member shall be able to answer a post with a secure link.
+    1.10.13. The answers shall behave as posts and they can be linked with other answers.
+    1.10.14. When viewing a post, system will show only linked answers and linked super posts to it.
+        1.10.14.1. System shall show only a limited number of neighbors in one page and create a "see more" neighbor for the others. 
+    1.10.15. A member shall be able to follow links from a post to answer to see them bigger and new links will be shown accordingly as selected answer will behave as current post.
 
 
 ##2. Non-Functional Requirements
