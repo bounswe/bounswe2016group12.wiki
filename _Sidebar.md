@@ -29,6 +29,7 @@ Group Meetings
 * [Meeting 5 (14.03.2016)](https://github.com/bounswe/bounswe2016group12/wiki/Meeting-5)
 * [Meeting 6 (28.03.2016)] (https://github.com/bounswe/bounswe2016group12/wiki/Meeting-6)
 * [Customer Meeting 1 (31.03.2016)](https://github.com/bounswe/bounswe2016group12/wiki/Customer-Meeting-1)
+* [Meeting 7](https://github.com/bounswe/bounswe2016group12/wiki/Meeting-7)
 
 Peer Review
 * [Peer Review For Group 8] (https://github.com/bounswe/bounswe2016group12/wiki/Peer-Review-Group-8)
