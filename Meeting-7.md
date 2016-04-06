@@ -42,7 +42,7 @@
 * Ahmet: Requirement Update, Use Case Diagram Update
 * Enes: Web Mock-ups(Login/Signup, Profile Page)
 * İrem: Writing minutes of meeting, Web Mock-ups(Feed), Class Diagram Update
-* Ezgi: Mobile Mock-ups(Question Page)
+* Ezgi: Mobile Mock-ups(Question Page, Login/Sign-Up Page)
 * Utkan: Web Mock-ups(Search Results, Posting/Editing Questions)
 * Levent: Mobile Mock-ups(Profile Page, Posting/Editing Questions)
 
