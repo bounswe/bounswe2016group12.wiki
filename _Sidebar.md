@@ -10,6 +10,7 @@ Project
 * [Use Cases] (https://github.com/bounswe/bounswe2016group12/wiki/Use-Cases)
 * [Diagrams] (https://github.com/bounswe/bounswe2016group12/wiki/Diagrams)
 * [Mockups] (https://github.com/bounswe/bounswe2016group12/wiki/Mockups)
+* [Peer Reviews](https://github.com/bounswe/bounswe2016group12/wiki/Peer-Reviews)
 
 Group Members
 * [Ahmet Ercan Tekden](https://github.com/bounswe/bounswe2016group12/wiki/Ahmet-Ercan-Tekden)
