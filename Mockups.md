@@ -2,6 +2,18 @@
 
 # Mobile Mockups
 
+##Feed
+
+![](https://github.com/bounswe/bounswe2016group12/blob/master/images/feed-mockup.PNG)
+
+##Popular/Followed Tags
+
+![](https://github.com/bounswe/bounswe2016group12/blob/master/images/tags-mockup.PNG)
+
+##Search
+
+![](https://github.com/bounswe/bounswe2016group12/blob/master/images/search-mockup.PNG)
+
 ## Edit Profile
 
 ![Edit Profile 1](https://github.com/bounswe/bounswe2016group12/blob/master/images/mobile_mockup_profile1.png)
@@ -11,5 +23,4 @@
 ## Post Question
 
 ![Edit Post Question](https://github.com/bounswe/bounswe2016group12/blob/master/images/mobile_mockup_post.png)
-
 
