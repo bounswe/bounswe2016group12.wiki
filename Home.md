@@ -14,6 +14,7 @@ This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://
  * [Use Cases] (https://github.com/bounswe/bounswe2016group12/wiki/Use-Cases)
  * [Diagrams] (https://github.com/bounswe/bounswe2016group12/wiki/Diagrams)
  * [Mock-Ups](https://github.com/bounswe/bounswe2016group12/wiki/Mockups)
+ * [Peer Reviews](https://github.com/bounswe/bounswe2016group12/wiki/Peer-Reviews)
 
 ## Group Members
  * [Ahmet Ercan Tekden](https://github.com/bounswe/bounswe2016group12/wiki/Ahmet-Ercan-Tekden)
