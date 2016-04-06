@@ -28,3 +28,6 @@
 
 ![Edit Post Question](https://github.com/bounswe/bounswe2016group12/blob/master/images/mobile_mockup_post.png)
 
+## Questions
+
+![](http://i.hizliresim.com/bDpGv8.png)
