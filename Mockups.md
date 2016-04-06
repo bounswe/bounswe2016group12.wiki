@@ -1,5 +1,9 @@
 # Web Mockups
 
+##Question with graph
+
+![](https://github.com/bounswe/bounswe2016group12/blob/master/images/Questiong.PNG)
+
 # Mobile Mockups
 
 ##Login Page
