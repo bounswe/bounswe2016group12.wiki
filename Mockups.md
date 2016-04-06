@@ -4,6 +4,9 @@
 
 ![](https://github.com/bounswe/bounswe2016group12/blob/master/images/Questiong.PNG)
 
+## Question with nongraph
+
+![] (https://github.com/bounswe/bounswe2016group12/blob/master/images/Questionng.PNG)
 # Mobile Mockups
 
 ##Login Page
