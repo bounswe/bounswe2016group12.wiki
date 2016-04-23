@@ -31,7 +31,7 @@ The system is a web and android crowdsourcing application to collect information
 ###1.1. Sign-Up/Login Requirements
     1.1.1. A user shall be able to sign up to the system with a valid email and a password they choose.
     1.1.2. Members shall be able to log in to the system by providing their emails and their passwords.
-    1.1.3. In the case of forgetting their passwords, members shall be able to receive this information via their emails.
+    1.1.3. In the case of forgetting their passwords, members shall be able to recover their accounts by changing their passwords via their emails.
     1.1.4. A member shall be able to log off to protect account.
 
 ###1.2. User Requirements
