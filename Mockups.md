@@ -43,7 +43,7 @@ He said to himself well maybe I'll look at them later after he sees his profile 
 
 ##Feed
 
-![](https://github.com/bounswe/bounswe2016group12/blob/master/images/feed-mockup.PNG)
+![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/MOBILE/feed-mockup.PNG)
 
 ##Popular/Followed Tags
 
