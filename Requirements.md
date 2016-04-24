@@ -38,7 +38,6 @@ The system is a web and android crowdsourcing application to collect information
     1.2.1. Guest User Requirements 
         1.2.1.1. A guest user shall be able to read questions and answers.
         1.2.1.2. A guest user shall be able to see links and multimedia.
-        1.2.1.3. A guest user shall be able to choose default language to use in system.
     1.2.2. Member Requirements 
         1.2.2.1.  A member shall see trending topics based on language.
         1.2.2.2.  A user shall see trending topics based on language.
