@@ -38,25 +38,24 @@ The system is a web and android crowdsourcing application to collect information
     1.2.1. Guest User Requirements 
         1.2.1.1. A guest user shall be able to read questions and answers.
         1.2.1.2. A guest user shall be able to see links and multimedia.
-    1.2.2. Member Requirements 
-        1.2.2.1.  A member shall see trending topics based on language.
-        1.2.2.2.  A user shall see trending topics based on language.
-        1.2.2.3.  A member shall be able to report inappropriate posts.
-        1.2.2.4.  A member shall be able to add the information about him/herself into the his/her user account.
-        1.2.2.5.  A member shall be able to have profile photo.
-        1.2.2.6.  A member shall be able to edit the information which has added into him/her user profile page before.
-        1.2.2.7.  A member shall be able to delete his/her account.
-        1.2.2.8.  System shall recommend the member questions whose subject / topic is semantically related to his contributions/questions. 
-        1.2.2.9.  A member shall be able to open a survey so that s/he knows what other people think about his/her question.
-        1.2.2.10. A member shall be able to login his/her social media account.
-        1.2.2.11. A user shall be able to sort posts by their time (newer posts will be graphically bigger).
-        1.2.2.12. A user shall be able to sort posts by their upvotes (posts with most upvotes will be graphically bigger).
-        1.2.2.13. A member shall be able to upload images and videos with most commonly used image and video file extensions with given memory limit.
-        1.2.2.14. A member shall be able to quickly get back to post he is reading if he signs in to system.
-        1.2.2.15. A member shall be able to follow other members.
-        1.2.2.16. A member shall be able to follow tags.
-        1.2.2.17. A member shall be able to follow questions.
-        1.2.2.18. A member shall be able to follow topics related to a question.
+        1.2.2.3. A guest user shall be able to see trending topics based on language.
+    1.2.2. Member Requirements
+        1.2.2.1.  A member shall be able to report inappropriate posts.
+        1.2.2.2.  A member shall be able to add the information about him/herself into the his/her user account.
+        1.2.2.3.  A member shall be able to have profile photo.
+        1.2.2.4.  A member shall be able to edit the information which has added into him/her user profile page before.
+        1.2.2.5.  A member shall be able to delete his/her account.
+        1.2.2.6.  System shall recommend the member questions whose subject / topic is semantically related to his contributions/questions. 
+        1.2.2.7.  A member shall be able to open a survey so that s/he knows what other people think about his/her question.
+        1.2.2.8. A member shall be able to login his/her social media account.
+        1.2.2.9. A user shall be able to sort posts by their time (newer posts will be graphically bigger).
+        1.2.2.10. A user shall be able to sort posts by their upvotes (posts with most upvotes will be graphically bigger).
+        1.2.2.11. A member shall be able to upload images and videos with most commonly used image and video file extensions with given memory limit.
+        1.2.2.12. A member shall be able to quickly get back to post he is reading if he signs in to system.
+        1.2.2.13. A member shall be able to follow other members.
+        1.2.2.14. A member shall be able to follow tags.
+        1.2.2.15. A member shall be able to follow questions.
+        1.2.2.16. A member shall be able to follow topics related to a question.
 
 
 ###1.3. Search Requirements
