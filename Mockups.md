@@ -1,9 +1,39 @@
 # Web Mockups
 
-##Question with graph
+We have a user. User enters our site,Meanco.com.
+![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/WEB/SignUpPage.png)
 
-![](https://github.com/bounswe/bounswe2016group12/blob/master/images/Questiong.PNG)
+He signs in to site using account he created before.
 
+His now in home page, looking for trending tags. Wondering which topic to select and read.
+
+![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/WEB/HomePage.png)
+
+After seeing "Panama paper leak" pretty popular, he focuses his screen on it by clicking on its bubble.
+
+![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/WEB/FocusedGraph.png)
+
+After seeing Putin one of the popular topics of Panama paper leak, he wonders which other politicians are also involved.So he create a new question as topic.
+
+![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/WEB/CreateTopic.png) 
+
+Thinking that it could improve his question and may get him more response, he links Putin with which politicians are involved.
+
+![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/WEB/MakeRelation.png)
+
+After thinking he is done he get backs to previous page to see topic he added.
+
+![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/WEB/OpenTopic.png)
+
+He easily find topic he added because it was highlighted for himself. He also saw that relation he added is also looking good. While waiting he though "I may as well read other topics". So he entered "Putin should ..." wondering what it is.
+
+![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/WEB/TopicPage.png)
+
+After reading few answer there he returned to his user page to see previous comments of his. He though maybe I will look if anyone responded to my answers.
+
+![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/WEB/UserProfile.png)
+
+He said to himself well maybe I'll look at them later after he sees his profile and closes the website.
 
 # Mobile Mockups
 
