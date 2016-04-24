@@ -43,6 +43,10 @@ You can also acces to our database from Database from right toolbar by making it
 You should create your own branch to code and then merge commit it to master.
 Previous Settings may broke intellijs link to github. You can reconnect to github by adding bounswe12 folder as module to your project.
 
+# Doxygen
+
+I couldn't find a doxygen plugin for intellij, but you can manually use doxygen by installing its application and selecting directories for now.
+
 
  
 
