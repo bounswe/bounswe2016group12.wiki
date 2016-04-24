@@ -1,8 +1,8 @@
 # Project Installation Tutorial
 
-I used intellij as my Ide so I'll explain it for intellij.
+I used intellij as my Ide so I'll explain it for intellij. 
 
-1. Get a Education account from jetbrains and install intellij.
+1. Get a Education account from jetbrains and install intellij (with boun.edu.tr mail address).
 
 1. Clone source code and install project to your computer.
 
