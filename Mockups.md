@@ -61,7 +61,7 @@ He said to himself well maybe I'll look at them later after he sees his profile 
 
 ## Post Question
 
-![Edit Post Question](https://github.com/bounswe/bounswe2016group12/blob/master/images/mobile_mockup_post.png)
+![Edit Post Question (https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/MOBILE/mobile_mockup_post.png)
 
 ## Questions
 
