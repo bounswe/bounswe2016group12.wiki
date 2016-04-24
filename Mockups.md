@@ -47,17 +47,17 @@ He said to himself well maybe I'll look at them later after he sees his profile 
 
 ##Popular/Followed Tags
 
-![](https://github.com/bounswe/bounswe2016group12/blob/master/images/tags-mockup.PNG)
+![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/MOBILE/tags-mockup.PNG)
 
 ##Search
 
-![](https://github.com/bounswe/bounswe2016group12/blob/master/images/search-mockup.PNG)
+![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/MOBILE/search-mockup.PNG)
 
 ## Edit Profile
 
-![Edit Profile 1](https://github.com/bounswe/bounswe2016group12/blob/master/images/mobile_mockup_profile1.png)
+![Edit Profile 1](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/MOBILE/mobile_mockup_profile1.png)
 
-![Edit Profile 2](https://github.com/bounswe/bounswe2016group12/blob/master/images/mobile_mockup_profile2.png)
+![Edit Profile 2](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/MOBILE/mobile_mockup_profile2.png)
 
 ## Post Question
 
