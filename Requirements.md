@@ -47,7 +47,7 @@ The system is a web and android crowdsourcing application to collect information
         1.2.2.5.  A member shall be able to delete his/her account.
         1.2.2.6.  System shall recommend the member questions whose subject / topic is semantically related to his contributions/questions. 
         1.2.2.7.  A member shall be able to open a survey so that s/he knows what other people think about his/her question.
-        1.2.2.8.  A member shall be able to login his/her social media account.
+        1.2.2.8.  A member shall be able to login with his/her social media account.
         1.2.2.9.  A user shall be able to sort posts by their time (newer posts will be graphically bigger).
         1.2.2.10. A user shall be able to sort posts by their upvotes (posts with most upvotes will be graphically bigger).
         1.2.2.11. A member shall be able to upload images and videos with most commonly used image and video file extensions with given memory limit.
