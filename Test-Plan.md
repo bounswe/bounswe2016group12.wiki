@@ -10,8 +10,9 @@
 
 - Preconditions: None
 
-- Steps to take ==> Postconditions:
---- 1: Navigate to the sign-up page.
+- Steps to take:
+*  Postconditions:
+   *  1: Navigate to the sign-up page.
    ==> Registration form with an email and a password field should appear.
        Form should be submittable.
 --- 2: Enter a random valid email address. May use the following: https://fightingforalostcause.net/content/misc/2006/compare-email-regex.php
