@@ -1,6 +1,6 @@
 ###Sign Up Use Case
 ![](https://github.com/bounswe/bounswe2016group12/blob/master/images/Register-sequence.png)
 ###Login Use Case
-![](https://github.com/bounswe/bounswe2016group12/blob/master/images/Login-sequence.png)
+![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/diagrams/for_Login.png)
 ###Search Use Case
-![](https://github.com/bounswe/bounswe2016group12/blob/master/images/Search-Sequence%20-%20New%20Page.png)
+![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/diagrams/for_Search.png)
