@@ -243,5 +243,5 @@
       * There should be a facility to submit changes. 
     * 3: Make some not-necessarily-meaningful changes, and submit.     
       * The profile page of the user should appear with the new information.
-   * 3: Make some not-necessarily-meaningful changes, and submit.     
+    * 3: Make some not-necessarily-meaningful changes, and submit.     
       * The profile page of the user should appear with the new information.   
