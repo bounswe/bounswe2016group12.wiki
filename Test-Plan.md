@@ -23,4 +23,26 @@
        * Form should get accepted.
        * Account should get created and should be ready to get activated.
 
+## TC #02
+
+- Module Name:      Authorization
+- Test Title:       Logging in with credentials
+- Purpose:          To test if a member will be able to log in.
+- Designer:         Utkan Gezer
+- Design Date:      23.03.2016
+- Related Req.:     1.1.2.
+
+- Preconditions:
+--- There should be active accounts along with their associated emails and passwords.
+
+- Steps to take ==> Postconditions:
+--- 1: Navigate to the log-in page.
+   ==> Log-in form with an email and a password field should appear.
+       Form should be submittable.
+--- 2: Pick an account.
+       Enter its associated email to the email field.
+       Enter its associated password to the password field.
+       Submit the form.
+   ==> Form should get accepted.
+       Application should now have elements indicating that the user is now logged in.
 
