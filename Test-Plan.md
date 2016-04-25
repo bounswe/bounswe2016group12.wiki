@@ -251,3 +251,15 @@
 
     * 4: Submit the dialog form.     
       * The profile page of the user should appear with the new profile picture.  
+
+##TC #12
+
+- Test Priority:    Not Specified
+- Module Name:      Privileges
+- Test Title:       Member deleting their account
+- Purpose:          To test if a member user can delete their account
+- Designer:         Utkan Gezer
+- Design Date:      24.03.2016
+- Related Req.:     1.2.2.5.
+
+- Preconditions: User should be logged in.
