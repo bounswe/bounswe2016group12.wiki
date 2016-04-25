@@ -16,6 +16,7 @@ This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://
  * [Mock-Ups](https://github.com/bounswe/bounswe2016group12/wiki/Mockups)
  * [Peer Reviews](https://github.com/bounswe/bounswe2016group12/wiki/Peer-Reviews)
  * [Project Tutorial](https://github.com/bounswe/bounswe2016group12/wiki/Project-Tutorial)
+ * [Test Plan] (https://github.com/bounswe/bounswe2016group12/wiki/Test-Plan)
 
 ## Group Members
  * [Ahmet Ercan Tekden](https://github.com/bounswe/bounswe2016group12/wiki/Ahmet-Ercan-Tekden)
