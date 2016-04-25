@@ -8,8 +8,7 @@
 - Design Date:      23.03.2016
 - Related Req.:     1.1.1.
 
-- Preconditions:
---- -
+- Preconditions: None
 
 - Steps to take ==> Postconditions:
 --- 1: Navigate to the sign-up page.
