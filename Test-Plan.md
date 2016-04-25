@@ -113,3 +113,11 @@ TC #05:
 - Preconditions:
  * User should NOT be logged in.
  * There should be a question which is known to have an answer.
+
+- Steps to take:
+ *  Postconditions:
+   * 1: Navigate to the question known to have an answer.
+     * Content related to the specific question should appear.
+      *  Question and its answer should be viewable.
+
+## TC#06
