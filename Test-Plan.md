@@ -193,8 +193,10 @@
  *  Postconditions:
    * 1: Navigate to any post.
       * Post should be on the view with a report facility in the vicinity.
+
     * 2: Activate the report facility.
       * A form to provide inquiry details should appear.  
+
     * 3: Fill the form with some not-necessarily-correct information and submit the report.      
       * Success message should appear, possibly after a confirmation for the submission.
 
@@ -215,9 +217,11 @@
    * 1: Navigate to the user's profile page.
       * The profile page of the user should appear.
       * There should be a facility to edit.
+
     * 2: Activate the editing facility.
       * The profile page should now be editable.
       * There should be a facility to submit changes. 
+
     * 3: Make some not-necessarily-meaningful changes, and submit.     
       * The profile page of the user should appear with the new information.
 
@@ -238,10 +242,12 @@
    * 1: Navigate to the user's profile page.
       * The profile page of the user should appear.
       * There should be a facility to change the profile picture.
+
     * 2: Activate the facility for changing the profile picture.
       * There should be a dialog to provide a new profile picture..
       
     * 3: Provide a new profile picture.     
       * The dialog form should now be submittable.
+
     * 4: Submit the dialog form.     
       * The profile page of the user should appear with the new profile picture.  
