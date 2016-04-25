@@ -96,6 +96,7 @@
 - Preconditions: User should be logged in.
 - Steps to take:
  *  Postconditions:
+
    * 1: Log out.
      * Application should now have less elements indicating that it is being viewed by a guest.
 
