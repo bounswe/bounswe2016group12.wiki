@@ -102,7 +102,6 @@
 
 ## TC#05
 
-TC #05:
 - Test Priority:    Not Specified
 - Module Name:      Privileges
 - Test Title:       Viewing questions and answers as a guest
