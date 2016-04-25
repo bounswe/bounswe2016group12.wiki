@@ -32,8 +32,7 @@
 - Design Date:      23.03.2016
 - Related Req.:     1.1.2.
 
-- Preconditions:
---- There should be active accounts along with their associated emails and passwords.
+- Preconditions: There should be active accounts along with their associated emails and passwords.
 
 - Steps to take ==> Postconditions:
 --- 1: Navigate to the log-in page.
