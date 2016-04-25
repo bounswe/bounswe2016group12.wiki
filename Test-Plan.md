@@ -289,3 +289,9 @@
 - Preconditions:
  * User should be logged in.
  * The previous contributions of the user should be known.
+
+- Steps to take:
+ *  Postconditions:
+   * 1: Navigate to the recommended titles for the user.
+      * The recommended tags and questions for the user should be in view.
+      * The recommended tags and questions should be related to the previous contributions of the user.
