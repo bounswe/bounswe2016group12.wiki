@@ -19,7 +19,7 @@
        Account should get created and should be ready to get activated.
 
 
-# TC #02:
+## TC #02:
 - Module Name:      Authorization
 - Test Title:       Logging in with credentials
 - Purpose:          To test if a member will be able to log in.
@@ -41,9 +41,8 @@
    ==> Form should get accepted.
        Application should now have elements indicating that the user is now logged in.
 
------------------------------------------------------------
 
-# TC #03:
+## TC #03:
 
 - Module Name:      Authorization
 - Test Title:       Recover account with forgotten password
@@ -77,7 +76,7 @@
 
 
 
-# TC #04:
+## TC #04:
 
 - Module Name:      Authorization
 - Test Title:       Log out
@@ -93,10 +92,10 @@
 --- 1: Log out.
    ==> Application should now have less elements indicating that it is being viewed by a guest.
 
------------------------------------------------------------
 
-TC #05:
-- Test Priority:    ...
+
+##TC #05:
+
 - Module Name:      Privileges
 - Test Title:       Viewing questions and answers as a guest
 - Purpose:          To test if a guest user can view the questions and answers
@@ -113,10 +112,10 @@ TC #05:
    ==> Content related to the specific question should appear.
        Question and its answer should be viewable.
 
------------------------------------------------------------
 
-TC #06:
-- Test Priority:    ...
+
+##TC #06:
+
 - Module Name:      Privileges
 - Test Title:       Viewing URLs as a guest
 - Purpose:          To test if a guest user can view the URL
@@ -132,10 +131,9 @@ TC #06:
 --- 1: Navigate to the post known to have a URL.
    ==> The URL within the post should at least be viewable.
 
------------------------------------------------------------
 
-TC #07:
-- Test Priority:    ...
+##TC #07:
+
 - Module Name:      Privileges
 - Test Title:       Viewing multimedia as a guest
 - Purpose:          To test if a guest user can view the multimedia content
@@ -151,10 +149,10 @@ TC #07:
 --- 1 (loop): For k from 1 to n, navigate to the post A_k known to have some multimedia content.
    ==> The multimedia content within the post should be viewable.
 
------------------------------------------------------------
 
-TC #08:
-- Test Priority:    ...
+
+##TC #08:
+
 - Module Name:      Privileges
 - Test Title:       Viewing the trending topics as a guest
 - Purpose:          To test if a guest user can view the trending topics
@@ -170,7 +168,7 @@ TC #08:
    ==> Trending topics should be viewable.
 
 
-TC #09:
+##TC #09:
 - Module Name:      Privileges
 - Test Title:       Reporting a post to be inappropriate as a member
 - Purpose:          To test if a member user can report a post to be inappropriate
@@ -191,7 +189,7 @@ TC #09:
    ==> Success message should appear, possibly after a confirmation for the submission.
 
 
-TC #10:
+##TC #10:
 - Test Priority:    ...
 - Module Name:      Privileges
 - Test Title:       Providing personal information as a member
@@ -214,7 +212,7 @@ TC #10:
    ==> The profile page of the user should appear with the new information.
 
 
-#TC #11:
+##TC #11:
 - Module Name:      Privileges
 - Test Title:       Providing a profile picture as a member
 - Purpose:          To test if a member user can provide a picture for their profile
@@ -237,7 +235,7 @@ TC #10:
    ==> The profile page of the user should appear with the new profile picture.
 
 
-#TC #12:
+##TC #12:
 
 - Module Name:      Privileges
 - Test Title:       Member deleting their account
@@ -259,7 +257,7 @@ TC #10:
    ==> The user should now be logged out and redirected to the homepage.
 
 
-#TC #13:
+##TC #13:
 - Module Name:      Privileges
 - Test Title:       Recommendations related to a member user's contributions
 - Purpose:          To see if the recommendations provided to a user are related with their contributions
