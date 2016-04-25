@@ -35,16 +35,15 @@
 - Preconditions: There should be active accounts along with their associated emails and passwords.
 
 - Steps to take:
- * Postconditions:
-
+ *  Postconditions:
    * 1: Navigate to the log-in page.
-   * Log-in form with an email and a password field should appear.
-   * Form should be submittable.
+     * Log-in form with an email and a password field should appear.
+      *  Form should be submittable.
 
-  * 2: Pick an account.
-   * Enter its associated email to the email field.
-   * Enter its associated password to the password field.
-   * Submit the form.
-   ==> Form should get accepted.
-       Application should now have elements indicating that the user is now logged in.
+    * 2: Pick an account.               
+       * Enter its associated email to the email field.
+       * Enter its associated password to the password field.
+       * Submit the form.
+       * Form should get accepted.
+       * Application should now have elements indicating that the user is now logged in.
 
