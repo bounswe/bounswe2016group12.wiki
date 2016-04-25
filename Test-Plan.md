@@ -101,3 +101,15 @@
      * Application should now have less elements indicating that it is being viewed by a guest.
 
 ## TC#05
+
+TC #05:
+- Test Priority:    Not Specified
+- Module Name:      Privileges
+- Test Title:       Viewing questions and answers as a guest
+- Purpose:          To test if a guest user can view the questions and answers
+- Designer:         Utkan Gezer
+- Design Date:      24.03.2016
+- Related Req.:     1.2.1.1.
+- Preconditions:
+ * User should NOT be logged in.
+ * There should be a question which is known to have an answer.
