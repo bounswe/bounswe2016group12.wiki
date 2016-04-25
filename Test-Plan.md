@@ -1,4 +1,4 @@
-## TC #01:
+##TC #01:
 - Module Name:      Authorization
 - Test Title:       Signing up with a valid email and password
 - Purpose:          To test if a user will be able to sign up with a valid email and password.
