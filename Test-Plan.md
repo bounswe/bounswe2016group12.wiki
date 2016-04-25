@@ -155,7 +155,45 @@
 - Steps to take:
  *  Postconditions:
    * 1 (loop): For k from 1 to n, navigate to the post A_k known to have some multimedia content.
-     * Registration form with an email and a password field should appear.
       *  The multimedia content within the post should be viewable.
 
 #TC#08
+
+- Test Priority:    Not Specified
+- Module Name:      Privileges
+- Test Title:       Viewing the trending topics as a guest
+- Purpose:          To test if a guest user can view the trending topics
+- Designer:         Utkan Gezer
+- Design Date:      24.03.2016
+- Related Req.:     1.2.1.3.
+
+- Preconditions: User should NOT be logged in.
+
+- Steps to take:
+ *  Postconditions:
+   * 1: Navigate to the homepage.
+      * Trending topics should be viewable.
+
+#TC#09
+
+- Test Priority:    ...
+- Module Name:      Privileges
+- Test Title:       Reporting a post to be inappropriate as a member
+- Purpose:          To test if a member user can report a post to be inappropriate
+- Designer:         Utkan Gezer
+- Design Date:      24.03.2016
+- Related Req.:     1.2.2.1.
+
+- Preconditions:
+
+ * User should be logged in.
+ * There should be a post.
+
+- Steps to take:
+ *  Postconditions:
+   * 1: Navigate to any post.
+      * Post should be on the view with a report facility in the vicinity.
+   * 2: Activate the report facility.
+      * A form to provide inquiry details should appear.  
+   * 3: Fill the form with some not-necessarily-correct information and submit the report.      
+      * Success message should appear, possibly after a confirmation for the submission.
