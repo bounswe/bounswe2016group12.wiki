@@ -1,6 +1,6 @@
 #Test Plans
 
-TC #01:
+## TC #01:
 - Module Name:      Authorization
 - Test Title:       Signing up with a valid email and password
 - Purpose:          To test if a user will be able to sign up with a valid email and password.
@@ -9,7 +9,6 @@ TC #01:
 - Related Req.:     1.1.1.
 
 - Preconditions:
---- -
 
 - Steps to take ==> Postconditions:
 --- 1: Navigate to the sign-up page.
