@@ -56,3 +56,6 @@
 - Designer:         Utkan Gezer
 - Design Date:      23.03.2016
 - Related Req.:     1.1.3.
+- Preconditions:
+ * There should be active user accounts.
+ * Email accounts associated with the user accounts should be in reach.
