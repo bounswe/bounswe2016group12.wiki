@@ -214,7 +214,7 @@ TC #10:
    ==> The profile page of the user should appear with the new information.
 
 
-TC #11:
+#TC #11:
 - Module Name:      Privileges
 - Test Title:       Providing a profile picture as a member
 - Purpose:          To test if a member user can provide a picture for their profile
@@ -237,8 +237,8 @@ TC #11:
    ==> The profile page of the user should appear with the new profile picture.
 
 
-TC #12:
-- Test Priority:    ...
+#TC #12:
+
 - Module Name:      Privileges
 - Test Title:       Member deleting their account
 - Purpose:          To test if a member user can delete their account
@@ -259,7 +259,7 @@ TC #12:
    ==> The user should now be logged out and redirected to the homepage.
 
 
-TC #13:
+#TC #13:
 - Module Name:      Privileges
 - Test Title:       Recommendations related to a member user's contributions
 - Purpose:          To see if the recommendations provided to a user are related with their contributions
