@@ -49,7 +49,7 @@
 
 ## TC #03
 
-- Test Priority:    ...
+- Test Priority:    Not Specified
 - Module Name:      Authorization
 - Test Title:       Recover account with forgotten password
 - Purpose:          To test if it is possible to recover an account with a forgotten password
@@ -83,4 +83,14 @@
 
     * 6: Navigate back to the log-in page and log in with the email and the new password.            
        * Log-in should be successful.
-       
+
+## TC#04
+
+- Test Priority:    Not Specified
+- Module Name:      Authorization
+- Test Title:       Log out
+- Purpose:          To test if it is possible to log out
+- Designer:         Utkan Gezer
+- Design Date:      24.03.2016
+- Related Req.:     1.1.4.
+- Preconditions: User should be logged in.
