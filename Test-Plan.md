@@ -120,3 +120,15 @@
       *  Question and its answer should be viewable.
 
 ## TC#06
+
+- Test Priority:    Not Specified
+- Module Name:      Privileges
+- Test Title:       Viewing URLs as a guest
+- Purpose:          To test if a guest user can view the URL
+- Designer:         Utkan Gezer
+- Design Date:      24.03.2016
+- Related Req.:     1.2.1.2.
+
+- Preconditions:
+ * User should NOT be logged in.
+ * There should be a post which is known to have a URL.
