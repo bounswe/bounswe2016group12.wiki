@@ -132,3 +132,10 @@
 - Preconditions:
  * User should NOT be logged in.
  * There should be a post which is known to have a URL.
+
+- Steps to take:
+ *  Postconditions:
+   * 1: Navigate to the post known to have a URL.
+     * The URL within the post should at least be viewable.
+
+## TC#07
