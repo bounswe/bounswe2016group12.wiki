@@ -157,7 +157,7 @@
    * 1 (loop): For k from 1 to n, navigate to the post A_k known to have some multimedia content.
       *  The multimedia content within the post should be viewable.
 
-#TC#08
+##TC#08
 
 - Test Priority:    Not Specified
 - Module Name:      Privileges
@@ -174,7 +174,7 @@
    * 1: Navigate to the homepage.
       * Trending topics should be viewable.
 
-#TC#09
+##TC#09
 
 - Test Priority:    ...
 - Module Name:      Privileges
@@ -197,3 +197,15 @@
       * A form to provide inquiry details should appear.  
     * 3: Fill the form with some not-necessarily-correct information and submit the report.      
       * Success message should appear, possibly after a confirmation for the submission.
+
+##TC#10
+
+- Test Priority:    Not Specified
+- Module Name:      Privileges
+- Test Title:       Providing personal information as a member
+- Purpose:          To test if a member user can provide their personal information on their profile page
+- Designer:         Utkan Gezer
+- Design Date:      24.03.2016
+- Related Req.:     1.2.2.2. and 1.2.2.4.
+
+- Preconditions: User should be logged in.
