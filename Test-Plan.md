@@ -80,3 +80,7 @@
     * 5: Put down a password, different than the previous one if possible, into the field.             
        * Submit the form.
        * Success message shall appear.
+
+    * 6: Navigate back to the log-in page and log in with the email and the new password.            
+       * Log-in should be successful.
+       
