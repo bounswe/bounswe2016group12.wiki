@@ -273,7 +273,19 @@
     * 2: Use the facility to delete the account.
       * A dialog of confirmation should appear.
       
-    * 3: 3: Confirm the deletion request.     
+    * 3: Confirm the deletion request.     
       * The user should now be logged out and redirected to the homepage.
 
 ## TC#13
+
+- Test Priority:    Not Specified
+- Module Name:      Privileges
+- Test Title:       Recommendations related to a member user's contributions
+- Purpose:          To see if the recommendations provided to a user are related with their contributions
+- Designer:         Utkan Gezer
+- Design Date:      24.03.2016
+- Related Req.:     1.2.2.6.
+
+- Preconditions:
+ * User should be logged in.
+ * The previous contributions of the user should be known.
