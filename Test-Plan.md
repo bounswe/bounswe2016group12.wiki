@@ -222,3 +222,26 @@
       * The profile page of the user should appear with the new information.
 
 ##TC#11
+
+- Test Priority:    Not Specified
+- Module Name:      Privileges
+- Test Title:       Providing a profile picture as a member
+- Purpose:          To test if a member user can provide a picture for their profile
+- Designer:         Utkan Gezer
+- Design Date:      24.03.2016
+- Related Req.:     1.2.2.3.
+
+- Preconditions: User should be logged in.
+
+- Steps to take:
+ *  Postconditions:
+   * 1: Navigate to the user's profile page.
+      * The profile page of the user should appear.
+      * There should be a facility to edit.
+    * 2: Activate the editing facility.
+      * The profile page should now be editable.
+      * There should be a facility to submit changes. 
+    * 3: Make some not-necessarily-meaningful changes, and submit.     
+      * The profile page of the user should appear with the new information.
+   * 3: Make some not-necessarily-meaningful changes, and submit.     
+      * The profile page of the user should appear with the new information.   
