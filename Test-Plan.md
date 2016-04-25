@@ -193,7 +193,7 @@
  *  Postconditions:
    * 1: Navigate to any post.
       * Post should be on the view with a report facility in the vicinity.
-   * 2: Activate the report facility.
+    * 2: Activate the report facility.
       * A form to provide inquiry details should appear.  
-   * 3: Fill the form with some not-necessarily-correct information and submit the report.      
+    * 3: Fill the form with some not-necessarily-correct information and submit the report.      
       * Success message should appear, possibly after a confirmation for the submission.
