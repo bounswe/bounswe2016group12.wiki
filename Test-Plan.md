@@ -47,3 +47,12 @@
        * Form should get accepted.
        * Application should now have elements indicating that the user is now logged in.
 
+## TC #03
+
+- Test Priority:    ...
+- Module Name:      Authorization
+- Test Title:       Recover account with forgotten password
+- Purpose:          To test if it is possible to recover an account with a forgotten password
+- Designer:         Utkan Gezer
+- Design Date:      23.03.2016
+- Related Req.:     1.1.3.
