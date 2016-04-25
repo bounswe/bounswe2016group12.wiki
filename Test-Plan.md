@@ -263,3 +263,17 @@
 - Related Req.:     1.2.2.5.
 
 - Preconditions: User should be logged in.
+
+- Steps to take:
+ *  Postconditions:
+   * 1: Navigate to the account's control panel.
+      * The control panel of the user's account should appear.
+      * There should be a facility to delete the account.
+
+    * 2: Use the facility to delete the account.
+      * A dialog of confirmation should appear.
+      
+    * 3: 3: Confirm the deletion request.     
+      * The user should now be logged out and redirected to the homepage.
+
+## TC#13
