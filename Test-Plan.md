@@ -151,3 +151,11 @@
 - Preconditions:
  * User should NOT be logged in.
  * There should be some posts A_n which are known to have various types of multimedia content.
+
+- Steps to take:
+ *  Postconditions:
+   * 1 (loop): For k from 1 to n, navigate to the post A_k known to have some multimedia content.
+     * Registration form with an email and a password field should appear.
+      *  The multimedia content within the post should be viewable.
+
+#TC#08
