@@ -73,3 +73,10 @@
        * Application shall send an email to the associated account with the link to this page.
        * Success message should appear.
        * User should be informed about how to proceed.
+
+    * 4: Follow the link on the email.             
+       * A form to change the password of the associated account shall appear.
+
+    * 5: Put down a password, different than the previous one if possible, into the field.             
+       * Submit the form.
+       * Success message shall appear.
