@@ -139,3 +139,15 @@
      * The URL within the post should at least be viewable.
 
 ## TC#07
+
+- Test Priority:    Not Specified
+- Module Name:      Privileges
+- Test Title:       Viewing multimedia as a guest
+- Purpose:          To test if a guest user can view the multimedia content
+- Designer:         Utkan Gezer
+- Design Date:      24.03.2016
+- Related Req.:     1.2.1.2.
+
+- Preconditions:
+ * User should NOT be logged in.
+ * There should be some posts A_n which are known to have various types of multimedia content.
