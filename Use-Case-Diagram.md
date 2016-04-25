@@ -1,1 +1,1 @@
-![Use Cases](https://github.com/bounswe/bounswe2016group12/blob/master/images/useCaseDiagram.png)
+![Use Cases](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/diagrams/useCaseDiagram.png)
