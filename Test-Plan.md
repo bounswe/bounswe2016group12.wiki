@@ -8,7 +8,7 @@
 
 - Preconditions: None.
 
-- Steps to take ==> Postconditions:
+- Postconditions:
 --- 1: Navigate to the sign-up page.
    ==> Registration form with an email and a password field should appear.
        Form should be submittable.
