@@ -59,3 +59,17 @@
 - Preconditions:
  * There should be active user accounts.
  * Email accounts associated with the user accounts should be in reach.
+- Steps to take:
+ *  Postconditions:
+   * 1: Navigate to the log-in page.
+     * A link should read "password recovery", "forgot my password" or something similar. Specifications are TBD.
+
+    * 2: Navigate to the password recovery form.               
+       * A form with email field should appear.
+       * Some text should inform the user about the recovery process.
+
+    * 3: Provide the email associated with the account and submit the form.              
+       * Application shall create a page with a form to change the password of the associated account.
+       * Application shall send an email to the associated account with the link to this page.
+       * Success message should appear.
+       * User should be informed about how to proceed.
