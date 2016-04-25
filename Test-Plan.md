@@ -94,3 +94,9 @@
 - Design Date:      24.03.2016
 - Related Req.:     1.1.4.
 - Preconditions: User should be logged in.
+- Steps to take:
+ *  Postconditions:
+   * 1: Log out.
+     * Application should now have less elements indicating that it is being viewed by a guest.
+
+## TC#05
