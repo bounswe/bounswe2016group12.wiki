@@ -1,6 +1,6 @@
 ## TC#01
 
-- Test Priority:    High
+- Test Priority:    High/Medium/Low
 - Module Name:      Authorization
 - Test Title:       Signing up with a valid email and password
 - Purpose:          To test if a user will be able to sign up with a valid email and password.
@@ -25,6 +25,7 @@
 
 ## TC #02
 
+- Test Priority:    ...
 - Module Name:      Authorization
 - Test Title:       Logging in with credentials
 - Purpose:          To test if a member will be able to log in.
@@ -49,7 +50,7 @@
 
 ## TC #03
 
-- Test Priority:    Not Specified
+- Test Priority:    ...
 - Module Name:      Authorization
 - Test Title:       Recover account with forgotten password
 - Purpose:          To test if it is possible to recover an account with a forgotten password
@@ -86,7 +87,7 @@
 
 ## TC#04
 
-- Test Priority:    Not Specified
+- Test Priority:    ...
 - Module Name:      Authorization
 - Test Title:       Log out
 - Purpose:          To test if it is possible to log out
@@ -102,7 +103,7 @@
 
 ## TC#05
 
-- Test Priority:    Not Specified
+- Test Priority:    ...
 - Module Name:      Privileges
 - Test Title:       Viewing questions and answers as a guest
 - Purpose:          To test if a guest user can view the questions and answers
@@ -121,7 +122,7 @@
 
 ## TC#06
 
-- Test Priority:    Not Specified
+- Test Priority:    ...
 - Module Name:      Privileges
 - Test Title:       Viewing URLs as a guest
 - Purpose:          To test if a guest user can view the URL
@@ -140,7 +141,7 @@
 
 ## TC#07
 
-- Test Priority:    Not Specified
+- Test Priority:    ...
 - Module Name:      Privileges
 - Test Title:       Viewing multimedia as a guest
 - Purpose:          To test if a guest user can view the multimedia content
@@ -159,7 +160,7 @@
 
 ##TC#08
 
-- Test Priority:    Not Specified
+- Test Priority:    ...
 - Module Name:      Privileges
 - Test Title:       Viewing the trending topics as a guest
 - Purpose:          To test if a guest user can view the trending topics
@@ -202,7 +203,7 @@
 
 ##TC#10
 
-- Test Priority:    Not Specified
+- Test Priority:    ...
 - Module Name:      Privileges
 - Test Title:       Providing personal information as a member
 - Purpose:          To test if a member user can provide their personal information on their profile page
@@ -227,7 +228,7 @@
 
 ##TC#11
 
-- Test Priority:    Not Specified
+- Test Priority:    ...
 - Module Name:      Privileges
 - Test Title:       Providing a profile picture as a member
 - Purpose:          To test if a member user can provide a picture for their profile
@@ -254,7 +255,7 @@
 
 ##TC #12
 
-- Test Priority:    Not Specified
+- Test Priority:    ...
 - Module Name:      Privileges
 - Test Title:       Member deleting their account
 - Purpose:          To test if a member user can delete their account
@@ -278,7 +279,7 @@
 
 ## TC#13
 
-- Test Priority:    Not Specified
+- Test Priority:    ...
 - Module Name:      Privileges
 - Test Title:       Recommendations related to a member user's contributions
 - Purpose:          To see if the recommendations provided to a user are related with their contributions
@@ -312,4 +313,4 @@
  *  Any user writes a tag in search field such as @papasmurf
  *  The website navigates user to the results page.
 - Postconditions:
-   * 1: The website gives results related to the tag if exists. Otherwise, gives "No results found"
+   * The website gives results related to the tag if exists. Otherwise, gives "No results found"
