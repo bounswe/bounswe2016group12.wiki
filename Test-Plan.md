@@ -366,7 +366,7 @@
 - Purpose:          Successfully redirecting to the social media account
 - Designer:         Kayahan Tasyaran
 - Design Date:      26.04.2016
-- Related Req.:     1.4.1
+- Related Req.:     1.9.5
 
 - Preconditions: None
 
@@ -376,3 +376,25 @@
 
 - Postconditions:
    * If social media account not connected, logged in manually and post. Otherwise, normal social media account main page appears and posts.
+
+## TC#18
+
+- Test Priority:    Medium
+- Module Name:      Answers
+- Test Title:       Answering with materials other than sentences
+- Purpose:          To guarantee that user can answer with materials posted questions.
+- Designer:         Kayahan Tasyaran
+- Design Date:      26.04.2016
+- Related Req.:     1.10.7-1.10.8-1.10.9-1.10.10
+
+- Preconditions: User must be logged in
+
+- Steps to take:
+ * In a question, user can 
+  * give a reference of another question (related or unrelated)
+  * give a video link or upload video within memory boundaries.
+  * upload within memory boundaries or give photo link.
+  * copy the writing or give the link.
+
+- Postconditions:
+   * If successfull, new answer will appear on the question page.
