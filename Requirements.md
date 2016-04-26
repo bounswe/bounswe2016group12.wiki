@@ -56,7 +56,7 @@ The system is a web and android crowdsourcing application to collect information
         1.2.2.14. A member shall be able to follow tags.
         1.2.2.15. A member shall be able to follow questions.
         1.2.2.16. A member shall be able to follow topics related to a question.
-
+        1.2.2.17. A member should be able to add relations between topics.
 
 ###1.3. Search Requirements
     1.3.1. Search with Tag Requirements 
