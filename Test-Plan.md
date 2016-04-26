@@ -1,4 +1,4 @@
-## TC#01
+## TC #01
 
 - Test Priority:    High/Medium/Low
 - Module Name:      Authorization
@@ -85,7 +85,7 @@
     * 6: Navigate back to the log-in page and log in with the email and the new password.            
        * Log-in should be successful.
 
-## TC#04
+## TC #04
 
 - Test Priority:    ...
 - Module Name:      Authorization
@@ -101,7 +101,7 @@
    * 1: Log out.
      * Application should now have less elements indicating that it is being viewed by a guest.
 
-## TC#05
+## TC #05
 
 - Test Priority:    ...
 - Module Name:      Privileges
@@ -120,7 +120,7 @@
      * Content related to the specific question should appear.
       *  Question and its answer should be viewable.
 
-## TC#06
+## TC #06
 
 - Test Priority:    ...
 - Module Name:      Privileges
@@ -139,7 +139,7 @@
    * 1: Navigate to the post known to have a URL.
      * The URL within the post should at least be viewable.
 
-## TC#07
+## TC #07
 
 - Test Priority:    ...
 - Module Name:      Privileges
@@ -158,7 +158,7 @@
    * 1 (loop): For k from 1 to n, navigate to the post A_k known to have some multimedia content.
       *  The multimedia content within the post should be viewable.
 
-##TC#08
+##TC #08
 
 - Test Priority:    ...
 - Module Name:      Privileges
@@ -175,7 +175,7 @@
    * 1: Navigate to the homepage.
       * Trending topics should be viewable.
 
-##TC#09
+##TC #09
 
 - Test Priority:    ...
 - Module Name:      Privileges
@@ -201,7 +201,7 @@
     * 3: Fill the form with some not-necessarily-correct information and submit the report.      
       * Success message should appear, possibly after a confirmation for the submission.
 
-##TC#10
+##TC #10
 
 - Test Priority:    ...
 - Module Name:      Privileges
@@ -226,7 +226,7 @@
     * 3: Make some not-necessarily-meaningful changes, and submit.     
       * The profile page of the user should appear with the new information.
 
-##TC#11
+##TC #11
 
 - Test Priority:    ...
 - Module Name:      Privileges
@@ -277,7 +277,7 @@
     * 3: Confirm the deletion request.     
       * The user should now be logged out and redirected to the homepage.
 
-## TC#13
+## TC #13
 
 - Test Priority:    ...
 - Module Name:      Privileges
@@ -297,7 +297,7 @@
       * The recommended tags and questions for the user should be in view.
       * The recommended tags and questions should be related to the previous contributions of the user.
 
-## TC#14
+## TC #14
 
 - Test Priority:    High
 - Module Name:      Searching
