@@ -304,7 +304,7 @@
 - Test Title:       Searching with tags.
 - Purpose:          To test that the website gives the appropriate results via searching.
 - Designer:         Kayahan Tasyaran
-- Design Date:      26.03.2016
+- Design Date:      26.04.2016
 - Related Req.:     1.3.1.1.
 
 - Preconditions: None
@@ -322,7 +322,7 @@
 - Test Title:       Adding relations between topics.
 - Purpose:          To check that relations between topics are successfully added.
 - Designer:         Kayahan Tasyaran
-- Design Date:      26.03.2016
+- Design Date:      26.04.2016
 - Related Req.:     1.2.2.17
 
 - Preconditions:
