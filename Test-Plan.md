@@ -336,3 +336,24 @@
 
 - Postconditions:
    * If successfull, the new relation will be seen on the graph.
+
+## TC #16
+
+- Test Priority:    Low(For this course).
+- Module Name:      Voting
+- Test Title:       Up/down voting topics.
+- Purpose:          To confirm that voting mechanism works.
+- Designer:         Kayahan Tasyaran
+- Design Date:      26.04.2016
+- Related Req.:     1.4.1
+
+- Preconditions:
+ * User should be registered to the system.
+
+- Steps to take:
+ *  User searches for a topic/question
+ *  Results emerge with its votes.
+ * User presses cross or click buttons for up/down votes.
+
+- Postconditions:
+   * Changed votes will be shown on the webpage.
