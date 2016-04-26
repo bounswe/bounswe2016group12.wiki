@@ -314,3 +314,25 @@
  *  The website navigates user to the results page.
 - Postconditions:
    * The website gives results related to the tag if exists. Otherwise, gives "No results found".
+
+## TC#15
+
+- Test Priority:    Low(For this course).
+- Module Name:      Relations.
+- Test Title:       Adding relations between topics.
+- Purpose:          To check that relations between topics are successfully added.
+- Designer:         Kayahan Tasyaran
+- Design Date:      26.03.2016
+- Related Req.:     1.2.2.17
+
+- Preconditions:
+ * User should be registered to the system.
+
+- Steps to take:
+ *  In user homepage, user sees a relation graph.
+ *  The user presses make relation button.
+ *  User fills topic, link and relation areas (For example: When will the new elder scrolls game release?, the elder scrolls, game releases with respect to topic, link and relation).
+ * User submits.
+
+- Postconditions:
+   * If successfull, the new relation will be seen on the graph.
