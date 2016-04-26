@@ -313,4 +313,4 @@
  *  Any user writes a tag in search field such as @papasmurf
  *  The website navigates user to the results page.
 - Postconditions:
-   * The website gives results related to the tag if exists. Otherwise, gives "No results found"
+   * The website gives results related to the tag if exists. Otherwise, gives "No results found".
