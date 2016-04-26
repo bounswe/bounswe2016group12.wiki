@@ -377,7 +377,7 @@
 - Postconditions:
    * If social media account not connected, logged in manually and post. Otherwise, normal social media account main page appears and posts.
 
-## TC#18
+## TC #18
 
 - Test Priority:    Medium
 - Module Name:      Answers
