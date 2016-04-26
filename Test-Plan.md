@@ -295,3 +295,21 @@
    * 1: Navigate to the recommended titles for the user.
       * The recommended tags and questions for the user should be in view.
       * The recommended tags and questions should be related to the previous contributions of the user.
+
+## TC#14
+
+- Test Priority:    High
+- Module Name:      Searching
+- Test Title:       Searching with tags.
+- Purpose:          To test that the website gives the appropriate results via searching.
+- Designer:         Kayahan Tasyaran
+- Design Date:      26.03.2016
+- Related Req.:     1.3.1.1.
+
+- Preconditions: None
+
+- Steps to take:
+ *  Any user writes a tag in search field such as @papasmurf
+ *  The website navigates user to the results page.
+- Postconditions:
+   * 1: The website gives results related to the tag if exists. Otherwise, gives "No results found"
