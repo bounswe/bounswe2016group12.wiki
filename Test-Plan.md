@@ -357,3 +357,22 @@
 
 - Postconditions:
    * Changed votes will be shown on the webpage.
+
+## TC #17
+
+- Test Priority:    Medium
+- Module Name:      Social media
+- Test Title:       Linking social media account
+- Purpose:          Successfully redirecting to the social media account
+- Designer:         Kayahan Tasyaran
+- Design Date:      26.04.2016
+- Related Req.:     1.4.1
+
+- Preconditions: None
+
+- Steps to take:
+ *  Pressing social media button which to post.
+ *  Redirects to social media account.
+
+- Postconditions:
+   * If social media account not connected, logged in manually and post. Otherwise, normal social media account main page appears and posts.
