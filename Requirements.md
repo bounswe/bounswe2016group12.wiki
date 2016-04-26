@@ -109,7 +109,6 @@ The system is a web and android crowdsourcing application to collect information
     1.9.16. The system shall provide a customizable list page for topics.
     1.9.17. The system shall be able to provide the suggestions which are related with a user interests for the user.
     1.9.18. The system shall enable the persons who have professional title to entitle themselves with their degrees so that when their profiles are visited, their titles appear below their names first. 
-    1.9.19. The system shall allow registered users for adding relations between tags.
 ###1.10. Post Requirements
     1.10.1.  The system shall allow user to ask a question linking it to a tag.
     1.10.2.  The system shall allow user to post answer linking to a question with a topic that mediates question.
