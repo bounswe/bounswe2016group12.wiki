@@ -398,3 +398,29 @@
 
 - Postconditions:
    * If successfull, new answer will appear on the question page.
+
+## TC #19
+
+- Test Priority:    Medium
+- Module Name:      Server
+- Test Title:       Server Reliability Check
+- Purpose:          To guarantee that server is up and MTBF is low.
+- Designer:         Ahmet Ercan Tekden
+- Design Date:      27.04.2016
+- Related Req.:     2.4.1-2.4.2
+
+- Preconditions:
+ 
+ * Server must be up.
+ * Server must have recorded downtimes, failure count and sum failure time.
+
+- Steps to take:
+
+ * Server calculates MTBF by dividing failure time with failure count.
+ * Server gets downtime from last server restart.  
+ * Server compares downtime if downtime is bigger than 0+ε.
+ * Server compares MTBF with one week.
+
+- Postconditions:
+
+  * If downtime>ε or MTBF>1week, server logs it, and sends error message to developers. 
