@@ -11,17 +11,11 @@
 - Preconditions: None
 
 - Steps to take:
- *  Postconditions:
-   * 1: Navigate to the sign-up page.
-     * Registration form with an email and a password field should appear.
-      *  Form should be submittable.
 
-    * 2: Enter a random valid email address. May use the following:                
-       * https://fightingforalostcause.net/content/misc/2006/compare-email-regex.php
-       * Enter a random valid password. Specifications are TBD.
-       * Submit the form.
-       * Form should get accepted.
-       * Account should get created and should be ready to get activated.
+| Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
+| -------: | ----------- | ---- | --------------- | ------------- | :---: |
+| 1 | <ol><li>Navigate to the sign-up page.</ol> | | <ol><li>Registration form with an email and a password field should appear.<li>Form should be submittable.</ol> | | |
+| 2 | <ol><li>Enter a random valid email address. May use the following: https://fightingforalostcause.net/content/misc/2006/compare-email-regex.php<li>Enter a random valid password. Specifications are TBD.<li>Submit the form.</ol> | | <ol><li>Form should get accepted.<li>Account should get created and should be ready to get activated.</ol> | | |
 
 ## TC #02
 
@@ -36,17 +30,11 @@
 - Preconditions: There should be active accounts along with their associated emails and passwords.
 
 - Steps to take:
- *  Postconditions:
-   * 1: Navigate to the log-in page.
-     * Log-in form with an email and a password field should appear.
-      *  Form should be submittable.
 
-    * 2: Pick an account.               
-       * Enter its associated email to the email field.
-       * Enter its associated password to the password field.
-       * Submit the form.
-       * Form should get accepted.
-       * Application should now have elements indicating that the user is now logged in.
+| Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
+| -------: | ----------- | ---- | --------------- | ------------- | :---: |
+| 1 | <ol><li>Navigate to the log-in page.</ol> | | <ol><li>Log-in form with an email and a password field should appear.<li>Form should be submittable.</ol> | | |
+| 2 | <ol><li>Pick an account.<li>Enter its associated email to the email field.<li>Enter its associated password to the password field.<li>Submit the form.</ol> | | <ol><li>Form should get accepted.<li>Application should now have elements indicating that the user is now logged in.</ol> | | |
 
 ## TC #03
 
@@ -60,30 +48,17 @@
 - Preconditions:
  * There should be active user accounts.
  * Email accounts associated with the user accounts should be in reach.
+
 - Steps to take:
- *  Postconditions:
-   * 1: Navigate to the log-in page.
-     * A link should read "password recovery", "forgot my password" or something similar. Specifications are TBD.
 
-    * 2: Navigate to the password recovery form.               
-       * A form with email field should appear.
-       * Some text should inform the user about the recovery process.
-
-    * 3: Provide the email associated with the account and submit the form.              
-       * Application shall create a page with a form to change the password of the associated account.
-       * Application shall send an email to the associated account with the link to this page.
-       * Success message should appear.
-       * User should be informed about how to proceed.
-
-    * 4: Follow the link on the email.             
-       * A form to change the password of the associated account shall appear.
-
-    * 5: Put down a password, different than the previous one if possible, into the field.             
-       * Submit the form.
-       * Success message shall appear.
-
-    * 6: Navigate back to the log-in page and log in with the email and the new password.            
-       * Log-in should be successful.
+| Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
+| -------: | ----------- | ---- | --------------- | ------------- | :---: |
+| 1 | <ol><li>Navigate to the log-in page.</ol> | | <ol><li>A link should read "password recovery", "forgot my password" or something similar. Specifications are TBD.</ol> | | |
+| 2 | <ol><li>Navigate to the password recovery form.</ol> | | <ol><li>A form with email field should appear.<li>Some text should inform the user about the recovery process.</ol> | | |
+| 3 | <ol><li>Provide the email associated with the account and submit the form.</ol> | | <ol><li>Application shall create a page with a form to change the password of the associated account.<li>Application shall send an email to the associated account with the link to this page.<li>Success message should appear.<li>User should be informed about how to proceed.</ol> | | |
+| 4 | <ol><li>Follow the link on the email.</ol> | | <ol><li>A form to change the password of the associated account shall appear.</ol> | | |
+| 5 | <ol><li>Put down a password, different than the previous one if possible, into the field.<li>Submit the form.</ol> | | <ol><li>Success message shall appear.</ol> | | |
+| 6 | <ol><li>Navigate back to the log-in page and log in with the email and the new password.</ol> | | <ol><li>Log-in should be successful.</ol> | | |
 
 ## TC #04
 
@@ -196,9 +171,9 @@
       * Post should be on the view with a report facility in the vicinity.
 
     * 2: Activate the report facility.
-      * A form to provide inquiry details should appear.  
+      * A form to provide inquiry details should appear.
 
-    * 3: Fill the form with some not-necessarily-correct information and submit the report.      
+    * 3: Fill the form with some not-necessarily-correct information and submit the report.
       * Success message should appear, possibly after a confirmation for the submission.
 
 ##TC #10
@@ -223,7 +198,7 @@
       * The profile page should now be editable.
       * There should be a facility to submit changes. 
 
-    * 3: Make some not-necessarily-meaningful changes, and submit.     
+    * 3: Make some not-necessarily-meaningful changes, and submit.
       * The profile page of the user should appear with the new information.
 
 ##TC #11
@@ -247,11 +222,11 @@
     * 2: Activate the facility for changing the profile picture.
       * There should be a dialog to provide a new profile picture..
       
-    * 3: Provide a new profile picture.     
+    * 3: Provide a new profile picture.
       * The dialog form should now be submittable.
 
-    * 4: Submit the dialog form.     
-      * The profile page of the user should appear with the new profile picture.  
+    * 4: Submit the dialog form.
+      * The profile page of the user should appear with the new profile picture.
 
 ##TC #12
 
@@ -274,7 +249,7 @@
     * 2: Use the facility to delete the account.
       * A dialog of confirmation should appear.
       
-    * 3: Confirm the deletion request.     
+    * 3: Confirm the deletion request.
       * The user should now be logged out and redirected to the homepage.
 
 ## TC #13
@@ -417,7 +392,7 @@
 - Steps to take:
 
  * Server calculates MTBF by dividing failure time with failure count.
- * Server gets downtime from last server restart.  
+ * Server gets downtime from last server restart.
  * Server compares downtime if downtime is bigger than 0+ε.
  * Server compares MTBF with one week.
 
