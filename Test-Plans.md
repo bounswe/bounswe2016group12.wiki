@@ -1,14 +1,19 @@
 ## TC #01
 
-- Test Priority:    High/Medium/Low
-- Module Name:      Authorization
-- Test Title:       Signing up with a valid email and password
-- Purpose:          To test if a user will be able to sign up with a valid email and password.
-- Designer:         Utkan Gezer
-- Design Date:      23.03.2016
-- Related Req.:     1.1.1.
+### Metadata
 
-- Preconditions: None
+| Property             | Value |
+| -------------------- | ----- |
+| Test Priority        | High/Medium/Low |
+| Module Name          | Authorization |
+| Test Title           | Signing up with a valid email and password |
+| Purpose              | To test if a user will be able to sign up with a valid email and password. |
+| Designer             | Utkan Gezer |
+| Design Date          | 23.03.2016 |
+| Related Requirements | 1.1.1. |
+
+### Preconditions
+None
 
 - Steps to take:
 
@@ -19,15 +24,20 @@
 
 ## TC #02
 
-- Test Priority:    ...
-- Module Name:      Authorization
-- Test Title:       Logging in with credentials
-- Purpose:          To test if a member will be able to log in.
-- Designer:         Utkan Gezer
-- Design Date:      23.03.2016
-- Related Req.:     1.1.2.
+### Metadata
 
-- Preconditions: There should be active accounts along with their associated emails and passwords.
+| Property             | Value |
+| -------------------- | ----- |
+| Test Priority        | ... |
+| Module Name          | Authorization |
+| Test Title           | Logging in with credentials |
+| Purpose              | To test if a member will be able to log in. |
+| Designer             | Utkan Gezer |
+| Design Date          | 23.03.2016 |
+| Related Requirements | 1.1.2. |
+
+### Preconditions
+* There should be active accounts along with their associated emails and passwords.
 
 - Steps to take:
 
@@ -38,16 +48,21 @@
 
 ## TC #03
 
-- Test Priority:    ...
-- Module Name:      Authorization
-- Test Title:       Recover account with forgotten password
-- Purpose:          To test if it is possible to recover an account with a forgotten password
-- Designer:         Utkan Gezer
-- Design Date:      23.03.2016
-- Related Req.:     1.1.3.
-- Preconditions:
- * There should be active user accounts.
- * Email accounts associated with the user accounts should be in reach.
+### Metadata
+
+| Property             | Value |
+| -------------------- | ----- |
+| Test Priority        | ... |
+| Module Name          | Authorization |
+| Test Title           | Recover account with forgotten password |
+| Purpose              | To test if it is possible to recover an account with a forgotten password |
+| Designer             | Utkan Gezer |
+| Design Date          | 23.03.2016 |
+| Related Requirements | 1.1.3. |
+
+### Preconditions
+* There should be active user accounts.
+* Email accounts associated with the user accounts should be in reach.
 
 - Steps to take:
 
@@ -62,14 +77,21 @@
 
 ## TC #04
 
-- Test Priority:    ...
-- Module Name:      Authorization
-- Test Title:       Log out
-- Purpose:          To test if it is possible to log out
-- Designer:         Utkan Gezer
-- Design Date:      24.03.2016
-- Related Req.:     1.1.4.
-- Preconditions: User should be logged in.
+### Metadata
+
+| Property             | Value |
+| -------------------- | ----- |
+| Test Priority        | ... |
+| Module Name          | Authorization |
+| Test Title           | Log out |
+| Purpose              | To test if it is possible to log out |
+| Designer             | Utkan Gezer |
+| Design Date          | 24.03.2016 |
+| Related Requirements | 1.1.4. |
+
+### Preconditions
+* User should be logged in.
+
 - Steps to take:
  *  Postconditions:
 
@@ -78,16 +100,21 @@
 
 ## TC #05
 
-- Test Priority:    ...
-- Module Name:      Privileges
-- Test Title:       Viewing questions and answers as a guest
-- Purpose:          To test if a guest user can view the questions and answers
-- Designer:         Utkan Gezer
-- Design Date:      24.03.2016
-- Related Req.:     1.2.1.1.
-- Preconditions:
- * User should NOT be logged in.
- * There should be a question which is known to have an answer.
+### Metadata
+
+| Property             | Value |
+| -------------------- | ----- |
+| Test Priority        | ... |
+| Module Name          | Privileges |
+| Test Title           | Viewing questions and answers as a guest |
+| Purpose              | To test if a guest user can view the questions and answers |
+| Designer             | Utkan Gezer |
+| Design Date          | 24.03.2016 |
+| Related Requirements | 1.2.1.1. |
+
+### Preconditions
+* User should NOT be logged in.
+* There should be a question which is known to have an answer.
 
 - Steps to take:
  *  Postconditions:
@@ -97,17 +124,21 @@
 
 ## TC #06
 
-- Test Priority:    ...
-- Module Name:      Privileges
-- Test Title:       Viewing URLs as a guest
-- Purpose:          To test if a guest user can view the URL
-- Designer:         Utkan Gezer
-- Design Date:      24.03.2016
-- Related Req.:     1.2.1.2.
+### Metadata
 
-- Preconditions:
- * User should NOT be logged in.
- * There should be a post which is known to have a URL.
+| Property             | Value |
+| -------------------- | ----- |
+| Test Priority        | ... |
+| Module Name          | Privileges |
+| Test Title           | Viewing URLs as a guest |
+| Purpose              | To test if a guest user can view the URL |
+| Designer             | Utkan Gezer |
+| Design Date          | 24.03.2016 |
+| Related Requirements | 1.2.1.2. |
+
+### Preconditions
+* User should NOT be logged in.
+* There should be a post which is known to have a URL.
 
 - Steps to take:
  *  Postconditions:
@@ -116,17 +147,21 @@
 
 ## TC #07
 
-- Test Priority:    ...
-- Module Name:      Privileges
-- Test Title:       Viewing multimedia as a guest
-- Purpose:          To test if a guest user can view the multimedia content
-- Designer:         Utkan Gezer
-- Design Date:      24.03.2016
-- Related Req.:     1.2.1.2.
+### Metadata
 
-- Preconditions:
- * User should NOT be logged in.
- * There should be some posts A_n which are known to have various types of multimedia content.
+| Property             | Value |
+| -------------------- | ----- |
+| Test Priority        | ... |
+| Module Name          | Privileges |
+| Test Title           | Viewing multimedia as a guest |
+| Purpose              | To test if a guest user can view the multimedia content |
+| Designer             | Utkan Gezer |
+| Design Date          | 24.03.2016 |
+| Related Requirements | 1.2.1.2. |
+
+### Preconditions
+* User should NOT be logged in.
+* There should be some posts A_n which are known to have various types of multimedia content.
 
 - Steps to take:
  *  Postconditions:
@@ -135,15 +170,18 @@
 
 ##TC #08
 
-- Test Priority:    ...
-- Module Name:      Privileges
-- Test Title:       Viewing the trending topics as a guest
-- Purpose:          To test if a guest user can view the trending topics
-- Designer:         Utkan Gezer
-- Design Date:      24.03.2016
-- Related Req.:     1.2.1.3.
+| Property             | Value |
+| -------------------- | ----- |
+| Test Priority        | ... |
+| Module Name          | Privileges |
+| Test Title           | Viewing the trending topics as a guest |
+| Purpose              | To test if a guest user can view the trending topics |
+| Designer             | Utkan Gezer |
+| Design Date          | 24.03.2016 |
+| Related Requirements | 1.2.1.3. |
 
-- Preconditions: User should NOT be logged in.
+### Preconditions
+* User should NOT be logged in.
 
 - Steps to take:
  *  Postconditions:
@@ -152,18 +190,19 @@
 
 ##TC #09
 
-- Test Priority:    ...
-- Module Name:      Privileges
-- Test Title:       Reporting a post to be inappropriate as a member
-- Purpose:          To test if a member user can report a post to be inappropriate
-- Designer:         Utkan Gezer
-- Design Date:      24.03.2016
-- Related Req.:     1.2.2.1.
+| Property             | Value |
+| -------------------- | ----- |
+| Test Priority        | ... |
+| Module Name          | Privileges |
+| Test Title           | Reporting a post to be inappropriate as a member |
+| Purpose              | To test if a member user can report a post to be inappropriate |
+| Designer             | Utkan Gezer |
+| Design Date          | 24.03.2016 |
+| Related Requirements | 1.2.2.1. |
 
-- Preconditions:
-
- * User should be logged in.
- * There should be a post.
+### Preconditions
+* User should be logged in.
+* There should be a post.
 
 - Steps to take:
  *  Postconditions:
@@ -176,17 +215,20 @@
     * 3: Fill the form with some not-necessarily-correct information and submit the report.
       * Success message should appear, possibly after a confirmation for the submission.
 
-##TC #10
+## TC #10
 
-- Test Priority:    ...
-- Module Name:      Privileges
-- Test Title:       Providing personal information as a member
-- Purpose:          To test if a member user can provide their personal information on their profile page
-- Designer:         Utkan Gezer
-- Design Date:      24.03.2016
-- Related Req.:     1.2.2.2. and 1.2.2.4.
+| Property             | Value |
+| -------------------- | ----- |
+| Test Priority        | ... |
+| Module Name          | Privileges |
+| Test Title           | Providing personal information as a member |
+| Purpose              | To test if a member user can provide their personal information on their profile page |
+| Designer             | Utkan Gezer |
+| Design Date          | 24.03.2016 |
+| Related Requirements | 1.2.2.2. and 1.2.2.4. |
 
-- Preconditions: User should be logged in.
+### Preconditions
+* User should be logged in.
 
 - Steps to take:
  *  Postconditions:
@@ -203,15 +245,18 @@
 
 ##TC #11
 
-- Test Priority:    ...
-- Module Name:      Privileges
-- Test Title:       Providing a profile picture as a member
-- Purpose:          To test if a member user can provide a picture for their profile
-- Designer:         Utkan Gezer
-- Design Date:      24.03.2016
-- Related Req.:     1.2.2.3.
+| Property             | Value |
+| -------------------- | ----- |
+| Test Priority        | ... |
+| Module Name          | Privileges |
+| Test Title           | Providing a profile picture as a member |
+| Purpose              | To test if a member user can provide a picture for their profile |
+| Designer             | Utkan Gezer |
+| Design Date          | 24.03.2016 |
+| Related Requirements | 1.2.2.3. |
 
-- Preconditions: User should be logged in.
+### Preconditions
+* User should be logged in.
 
 - Steps to take:
  *  Postconditions:
@@ -230,15 +275,18 @@
 
 ##TC #12
 
-- Test Priority:    ...
-- Module Name:      Privileges
-- Test Title:       Member deleting their account
-- Purpose:          To test if a member user can delete their account
-- Designer:         Utkan Gezer
-- Design Date:      24.03.2016
-- Related Req.:     1.2.2.5.
+| Property             | Value |
+| -------------------- | ----- |
+| Test Priority        | ... |
+| Module Name          | Privileges |
+| Test Title           | Member deleting their account |
+| Purpose              | To test if a member user can delete their account |
+| Designer             | Utkan Gezer |
+| Design Date          | 24.03.2016 |
+| Related Requirements | 1.2.2.5. |
 
-- Preconditions: User should be logged in.
+### Preconditions
+* User should be logged in.
 
 - Steps to take:
  *  Postconditions:
@@ -254,17 +302,21 @@
 
 ## TC #13
 
-- Test Priority:    ...
-- Module Name:      Privileges
-- Test Title:       Recommendations related to a member user's contributions
-- Purpose:          To see if the recommendations provided to a user are related with their contributions
-- Designer:         Utkan Gezer
-- Design Date:      24.03.2016
-- Related Req.:     1.2.2.6.
+### Metadata
 
-- Preconditions:
- * User should be logged in.
- * The previous contributions of the user should be known.
+| Property             | Value |
+| -------------------- | ----- |
+| Test Priority        | ... |
+| Module Name          | Privileges |
+| Test Title           | Recommendations related to a member user's contributions |
+| Purpose              | To see if the recommendations provided to a user are related with their contributions |
+| Designer             | Utkan Gezer |
+| Design Date          | 24.03.2016 |
+| Related Requirements | 1.2.2.6. |
+
+### Preconditions
+* User should be logged in.
+* The previous contributions of the user should be known.
 
 - Steps to take:
  *  Postconditions:
@@ -274,15 +326,20 @@
 
 ## TC #14
 
-- Test Priority:    High
-- Module Name:      Searching
-- Test Title:       Searching with tags.
-- Purpose:          To test that the website gives the appropriate results via searching.
-- Designer:         Kayahan Tasyaran
-- Design Date:      26.04.2016
-- Related Req.:     1.3.1.1.
+### Metadata
 
-- Preconditions: None
+| Property             | Value |
+| -------------------- | ----- |
+| Test Priority        | High |
+| Module Name          | Searching |
+| Test Title           | Searching with tags. |
+| Purpose              | To test that the website gives the appropriate results via searching. |
+| Designer             | Kayahan Tasyaran |
+| Design Date          | 26.04.2016 |
+| Related Requirements | 1.3.1.1. |
+
+### Preconditions
+None
 
 - Steps to take:
  *  Any user writes a tag in search field such as @papasmurf
@@ -292,16 +349,20 @@
 
 ## TC#15
 
-- Test Priority:    Low(For this course).
-- Module Name:      Relations.
-- Test Title:       Adding relations between topics.
-- Purpose:          To check that relations between topics are successfully added.
-- Designer:         Kayahan Tasyaran
-- Design Date:      26.04.2016
-- Related Req.:     1.2.2.17
+### Metadata
 
-- Preconditions:
- * User should be registered to the system.
+| Property             | Value |
+| -------------------- | ----- |
+| Test Priority        | Low(For this course). |
+| Module Name          | Relations. |
+| Test Title           | Adding relations between topics. |
+| Purpose              | To check that relations between topics are successfully added. |
+| Designer             | Kayahan Tasyaran |
+| Design Date          | 26.04.2016 |
+| Related Requirements | 1.2.2.17 |
+
+### Preconditions
+* User should be registered to the system.
 
 - Steps to take:
  *  In user homepage, user sees a relation graph.
@@ -314,16 +375,20 @@
 
 ## TC #16
 
-- Test Priority:    Low(For this course).
-- Module Name:      Voting
-- Test Title:       Up/down voting topics.
-- Purpose:          To confirm that voting mechanism works.
-- Designer:         Kayahan Tasyaran
-- Design Date:      26.04.2016
-- Related Req.:     1.4.1
+### Metadata
 
-- Preconditions:
- * User should be registered to the system.
+| Property             | Value |
+| -------------------- | ----- |
+| Test Priority        | Low(For this course). |
+| Module Name          | Voting |
+| Test Title           | Up/down voting topics. |
+| Purpose              | To confirm that voting mechanism works. |
+| Designer             | Kayahan Tasyaran |
+| Design Date          | 26.04.2016 |
+| Related Requirements | 1.4.1 |
+
+### Preconditions
+* User should be registered to the system.
 
 - Steps to take:
  *  User searches for a topic/question
@@ -335,15 +400,20 @@
 
 ## TC #17
 
-- Test Priority:    Medium
-- Module Name:      Social media
-- Test Title:       Linking social media account
-- Purpose:          Successfully redirecting to the social media account
-- Designer:         Kayahan Tasyaran
-- Design Date:      26.04.2016
-- Related Req.:     1.9.5
+### Metadata
 
-- Preconditions: None
+| Property             | Value |
+| -------------------- | ----- |
+| Test Priority        | Medium |
+| Module Name          | Social media |
+| Test Title           | Linking social media account |
+| Purpose              | Successfully redirecting to the social media account |
+| Designer             | Kayahan Tasyaran |
+| Design Date          | 26.04.2016 |
+| Related Requirements | 1.9.5 |
+
+### Preconditions
+None
 
 - Steps to take:
  *  Pressing social media button which to post.
@@ -354,15 +424,20 @@
 
 ## TC #18
 
-- Test Priority:    Medium
-- Module Name:      Answers
-- Test Title:       Answering with materials other than sentences
-- Purpose:          To guarantee that user can answer with materials posted questions.
-- Designer:         Kayahan Tasyaran
-- Design Date:      26.04.2016
-- Related Req.:     1.10.7-1.10.8-1.10.9-1.10.10
+### Metadata
 
-- Preconditions: User must be logged in
+| Property             | Value |
+| -------------------- | ----- |
+| Test Priority        | Medium |
+| Module Name          | Answers |
+| Test Title           | Answering with materials other than sentences |
+| Purpose              | To guarantee that user can answer with materials posted questions. |
+| Designer             | Kayahan Tasyaran |
+| Design Date          | 26.04.2016 |
+| Related Requirements | 1.10.7-1.10.8-1.10.9-1.10.10 |
+
+### Preconditions
+* User must be logged in
 
 - Steps to take:
  * In a question, user can 
@@ -376,18 +451,21 @@
 
 ## TC #19
 
-- Test Priority:    Medium
-- Module Name:      Server
-- Test Title:       Server Reliability Check
-- Purpose:          To guarantee that server is up and MTBF is low.
-- Designer:         Ahmet Ercan Tekden
-- Design Date:      27.04.2016
-- Related Req.:     2.4.1-2.4.2
+### Metadata
 
-- Preconditions:
- 
- * Server must be up.
- * Server must have recorded downtimes, failure count and sum failure time.
+| Property             | Value |
+| -------------------- | ----- |
+| Test Priority        | Medium |
+| Module Name          | Server |
+| Test Title           | Server Reliability Check |
+| Purpose              | To guarantee that server is up and MTBF is low. |
+| Designer             | Ahmet Ercan Tekden |
+| Design Date          | 27.04.2016 |
+| Related Requirements | 2.4.1-2.4.2 |
+
+### Preconditions
+* Server must be up.
+* Server must have recorded downtimes, failure count and sum failure time.
 
 - Steps to take:
 
