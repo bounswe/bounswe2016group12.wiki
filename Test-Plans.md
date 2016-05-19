@@ -15,7 +15,7 @@
 ### Preconditions
 None
 
-- Steps to take:
+### Steps to take
 
 | Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
 | -------: | ----------- | ---- | --------------- | ------------- | :---: |
@@ -39,7 +39,7 @@ None
 ### Preconditions
 * There should be active accounts along with their associated emails and passwords.
 
-- Steps to take:
+### Steps to take
 
 | Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
 | -------: | ----------- | ---- | --------------- | ------------- | :---: |
@@ -64,7 +64,7 @@ None
 * There should be active user accounts.
 * Email accounts associated with the user accounts should be in reach.
 
-- Steps to take:
+### Steps to take
 
 | Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
 | -------: | ----------- | ---- | --------------- | ------------- | :---: |
@@ -92,11 +92,11 @@ None
 ### Preconditions
 * User should be logged in.
 
-- Steps to take:
- *  Postconditions:
+### Steps to take
 
-   * 1: Log out.
-     * Application should now have less elements indicating that it is being viewed by a guest.
+| Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
+| -------: | ----------- | ---- | --------------- | ------------- | :---: |
+| 1 | <ol><li>Log out.</ol> | | <ol><li>Application should now have less elements indicating that it is being viewed by a guest.</ol> | | |
 
 ## TC #05
 
@@ -113,14 +113,13 @@ None
 | Related Requirements | 1.2.1.1. |
 
 ### Preconditions
-* User should NOT be logged in.
+* User should __not__ be logged in.
 * There should be a question which is known to have an answer.
 
-- Steps to take:
- *  Postconditions:
-   * 1: Navigate to the question known to have an answer.
-     * Content related to the specific question should appear.
-      *  Question and its answer should be viewable.
+### Steps to take
+| Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
+| -------: | ----------- | ---- | --------------- | ------------- | :---: |
+| 1 | <ol><li>Navigate to the question known to have an answer.</ol> | | <ol><li>Content related to the specific question should appear.<li>Question and its answer should be viewable.</ol> | | |
 
 ## TC #06
 
@@ -140,7 +139,11 @@ None
 * User should NOT be logged in.
 * There should be a post which is known to have a URL.
 
-- Steps to take:
+### Steps to take
+| Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
+| -------: | ----------- | ---- | --------------- | ------------- | :---: |
+| 1 | <ol><li>Navigate to the post known to have a URL.</ol> | | <ol><li>The URL within the post should at least be viewable.</ol> | | |
+
  *  Postconditions:
    * 1: Navigate to the post known to have a URL.
      * The URL within the post should at least be viewable.
@@ -161,14 +164,14 @@ None
 
 ### Preconditions
 * User should NOT be logged in.
-* There should be some posts A_n which are known to have various types of multimedia content.
+* There should be some posts A<sub>k</sub> which are known to have various types of multimedia content.
 
-- Steps to take:
- *  Postconditions:
-   * 1 (loop): For k from 1 to n, navigate to the post A_k known to have some multimedia content.
-      *  The multimedia content within the post should be viewable.
+### Steps to take
+| Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
+| -------: | ----------- | ---- | --------------- | ------------- | :---: |
+| 1 (loop) | <ol><li>For k from 1 to n, navigate to the post A<sub>k</sub> known to have some multimedia content.</ol> | | <ol><li>The multimedia content within all of the posts should be viewable.</ol> | | |
 
-##TC #08
+## TC #08
 
 | Property             | Value |
 | -------------------- | ----- |
@@ -181,14 +184,14 @@ None
 | Related Requirements | 1.2.1.3. |
 
 ### Preconditions
-* User should NOT be logged in.
+* User should __not__ be logged in.
 
-- Steps to take:
- *  Postconditions:
-   * 1: Navigate to the homepage.
-      * Trending topics should be viewable.
+### Steps to take
+| Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
+| -------: | ----------- | ---- | --------------- | ------------- | :---: |
+| 1 | <ol><li>Navigate to the homepage.</ol> | | <ol><li>Trending topics should be viewable.</ol> | | |
 
-##TC #09
+## TC #09
 
 | Property             | Value |
 | -------------------- | ----- |
@@ -204,16 +207,12 @@ None
 * User should be logged in.
 * There should be a post.
 
-- Steps to take:
- *  Postconditions:
-   * 1: Navigate to any post.
-      * Post should be on the view with a report facility in the vicinity.
-
-    * 2: Activate the report facility.
-      * A form to provide inquiry details should appear.
-
-    * 3: Fill the form with some not-necessarily-correct information and submit the report.
-      * Success message should appear, possibly after a confirmation for the submission.
+### Steps to take
+| Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
+| -------: | ----------- | ---- | --------------- | ------------- | :---: |
+| 1 | <ol><li>Navigate to any post.</ol> | | <ol><li>Post should be on the view with a report facility in the vicinity.</ol> | | |
+| 2 | <ol><li>Activate the report facility.</ol> | | <ol><li>A form to provide inquiry details should appear.</ol> | | |
+| 3 | <ol><li>Fill the form with some not-necessarily-correct information and submit the report.</ol> | | <ol><li>Success message should appear, possibly after a confirmation for the submission.</ol> | | |
 
 ## TC #10
 
@@ -230,20 +229,14 @@ None
 ### Preconditions
 * User should be logged in.
 
-- Steps to take:
- *  Postconditions:
-   * 1: Navigate to the user's profile page.
-      * The profile page of the user should appear.
-      * There should be a facility to edit.
+### Steps to take
+| Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
+| -------: | ----------- | ---- | --------------- | ------------- | :---: |
+| 1 | <ol><li>Navigate to the user's profile page.</ol> | | <ol><li>The profile page of the user should appear.<li>There should be a facility to edit.</ol> | | |
+| 2 | <ol><li>Activate the editing facility.</ol> | | <ol><li>The profile page should now be editable.<li>There should be a facility to submit changes.</ol> | | |
+| 3 | <ol><li>Make some not-necessarily-meaningful changes, and submit.</ol> | | <ol><li>The profile page of the user should appear with the new information.</ol> | | |
 
-    * 2: Activate the editing facility.
-      * The profile page should now be editable.
-      * There should be a facility to submit changes. 
-
-    * 3: Make some not-necessarily-meaningful changes, and submit.
-      * The profile page of the user should appear with the new information.
-
-##TC #11
+## TC #11
 
 | Property             | Value |
 | -------------------- | ----- |
@@ -258,22 +251,15 @@ None
 ### Preconditions
 * User should be logged in.
 
-- Steps to take:
- *  Postconditions:
-   * 1: Navigate to the user's profile page.
-      * The profile page of the user should appear.
-      * There should be a facility to change the profile picture.
+### Steps to take
+| Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
+| -------: | ----------- | ---- | --------------- | ------------- | :---: |
+| 1 | <ol><li>Navigate to the user's profile page.</ol> | | <ol><li>The profile page of the user should appear.<li>There should be a facility to change the profile picture.</ol> | | |
+| 2 | <ol><li>Activate the facility for changing the profile picture.</ol> | | <ol><li>There should be a dialog to provide a new profile picture.</ol> | | |
+| 3 | <ol><li>Provide a new profile picture.</ol> | | <ol><li>The dialog form should now be submittable.</ol> | | |
+| 4 | <ol><li>Submit the dialog form.</ol> | | <ol><li>The profile page of the user should appear with the new profile picture.</ol> | | |
 
-    * 2: Activate the facility for changing the profile picture.
-      * There should be a dialog to provide a new profile picture..
-      
-    * 3: Provide a new profile picture.
-      * The dialog form should now be submittable.
-
-    * 4: Submit the dialog form.
-      * The profile page of the user should appear with the new profile picture.
-
-##TC #12
+## TC #12
 
 | Property             | Value |
 | -------------------- | ----- |
@@ -288,17 +274,12 @@ None
 ### Preconditions
 * User should be logged in.
 
-- Steps to take:
- *  Postconditions:
-   * 1: Navigate to the account's control panel.
-      * The control panel of the user's account should appear.
-      * There should be a facility to delete the account.
-
-    * 2: Use the facility to delete the account.
-      * A dialog of confirmation should appear.
-      
-    * 3: Confirm the deletion request.
-      * The user should now be logged out and redirected to the homepage.
+### Steps to take
+| Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
+| -------: | ----------- | ---- | --------------- | ------------- | :---: |
+| 1 | <ol><li>Navigate to the account's control panel.</ol> | | <ol><li>The control panel of the user's account should appear.<li>There should be a facility to delete the account.</ol> | | |
+| 2 | <ol><li>Use the facility to delete the account.</ol> | | <ol><li>A dialog of confirmation should appear.</ol> | | |
+| 3 | <ol><li>Confirm the deletion request.</ol> | | <ol><li>The user should now be logged out and redirected to the homepage.</ol> | | |
 
 ## TC #13
 
@@ -318,11 +299,10 @@ None
 * User should be logged in.
 * The previous contributions of the user should be known.
 
-- Steps to take:
- *  Postconditions:
-   * 1: Navigate to the recommended titles for the user.
-      * The recommended tags and questions for the user should be in view.
-      * The recommended tags and questions should be related to the previous contributions of the user.
+### Steps to take
+| Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
+| -------: | ----------- | ---- | --------------- | ------------- | :---: |
+| 1 | <ol><li>Navigate to the recommended titles for the user.</ol> | | <ol><li>The recommended tags and questions for the user should be in view.<li>The recommended tags and questions should be related to the previous contributions of the user.</ol> | | |
 
 ## TC #14
 
@@ -341,7 +321,7 @@ None
 ### Preconditions
 None
 
-- Steps to take:
+### Steps to take
  *  Any user writes a tag in search field such as @papasmurf
  *  The website navigates user to the results page.
 - Postconditions:
@@ -364,7 +344,7 @@ None
 ### Preconditions
 * User should be registered to the system.
 
-- Steps to take:
+### Steps to take
  *  In user homepage, user sees a relation graph.
  *  The user presses make relation button.
  *  User fills topic, link and relation areas (For example: When will the new elder scrolls game release?, the elder scrolls, game releases with respect to topic, link and relation).
@@ -390,7 +370,7 @@ None
 ### Preconditions
 * User should be registered to the system.
 
-- Steps to take:
+### Steps to take
  *  User searches for a topic/question
  *  Results emerge with its votes.
  * User presses cross or click buttons for up/down votes.
@@ -415,7 +395,7 @@ None
 ### Preconditions
 None
 
-- Steps to take:
+### Steps to take
  *  Pressing social media button which to post.
  *  Redirects to social media account.
 
@@ -439,7 +419,7 @@ None
 ### Preconditions
 * User must be logged in
 
-- Steps to take:
+### Steps to take
  * In a question, user can 
   * give a reference of another question (related or unrelated)
   * give a video link or upload video within memory boundaries.
@@ -467,7 +447,7 @@ None
 * Server must be up.
 * Server must have recorded downtimes, failure count and sum failure time.
 
-- Steps to take:
+### Steps to take
 
  * Server calculates MTBF by dividing failure time with failure count.
  * Server gets downtime from last server restart.
