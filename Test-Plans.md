@@ -316,16 +316,18 @@ None
 | Purpose              | To test that the website gives the appropriate results via searching. |
 | Designer             | Kayahan Tasyaran |
 | Design Date          | 26.04.2016 |
+| Reviewer             | Ezgi Tekdemir |
+| Review Date         | 19.05.2016 |
 | Related Requirements | 1.3.1.1. |
 
 ### Preconditions
 None
 
 ### Steps to take
- *  Any user writes a tag in search field such as @papasmurf
- *  The website navigates user to the results page.
-- Postconditions:
-   * The website gives results related to the tag if exists. Otherwise, gives "No results found".
+| Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
+| -------: | ----------- | ---- | --------------- | ------------- | :---: |
+| 1 | <ol><li>Search a tag that has results within database.</ol> | <ol><li>A tag with results</ol> | <ol><li>Expected results show up according to the search algorithm.</ol> | | |
+| 2 | <ol><li>Search a tag that does have results in database.</ol> | <ol><li>A tag without results</ol> | <ol><li>"No results found" shows up.</ol> | | |
 
 ## TC#15
 
@@ -339,19 +341,20 @@ None
 | Purpose              | To check that relations between topics are successfully added. |
 | Designer             | Kayahan Tasyaran |
 | Design Date          | 26.04.2016 |
+| Reviewer             | Ezgi Tekdemir |
+| Review Date         | 19.05.2016 |
 | Related Requirements | 1.2.2.17 |
 
 ### Preconditions
 * User should be registered to the system.
+* User is on homepage.
 
-### Steps to take
- *  In user homepage, user sees a relation graph.
- *  The user presses make relation button.
- *  User fills topic, link and relation areas (For example: When will the new elder scrolls game release?, the elder scrolls, game releases with respect to topic, link and relation).
- * User submits.
 
-- Postconditions:
-   * If successfull, the new relation will be seen on the graph.
+| Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
+| -------: | ----------- | ---- | --------------- | ------------- | :---: |
+| 1 | <ol><li>Choose graph.</ol> | <ol><li>Trigger input (press on graph etc)</ol> | <ol><li>"Make relation input" shows up (button, page etc).</ol> | | |
+| 2 | <ol><li>Create relation.</ol> | <ol><li>Trigger input (make relation button etc)</ol> | <ol><li>A form to fill about the relation comes up.</ol> | | |
+| 3 | <ol><li>Fill the form with fields "topic", "link" and "relation" and submit.</ol> | <ol><li>A topic<li>A link to topic<li>A relation<li>Trigger input (submit button etc)</ol> | <ol><li>New relation is seen on graph.</ol> | | |
 
 ## TC #16
 
@@ -365,42 +368,68 @@ None
 | Purpose              | To confirm that voting mechanism works. |
 | Designer             | Kayahan Tasyaran |
 | Design Date          | 26.04.2016 |
+| Reviewer             | Ezgi Tekdemir |
+| Review Date         | 19.05.2016 |
 | Related Requirements | 1.4.1 |
 
 ### Preconditions
 * User should be registered to the system.
 
-### Steps to take
- *  User searches for a topic/question
- *  Results emerge with its votes.
- * User presses cross or click buttons for up/down votes.
-
-- Postconditions:
-   * Changed votes will be shown on the webpage.
+| Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
+| -------: | ----------- | ---- | --------------- | ------------- | :---: |
+| 1 | <ol><li>Upvote a question</ol> | <ol><li>A topic<li>Upvote count of topic<li>Downvote count of topic<li>Vote count of topic<li>Trigger input (button etc)</ol> | <ol><li>Upvote count and vote count are both incremented by one.<li>Downvote count stays the same.</ol> | | |
+| 2 | <ol><li>Downvote a question</ol> | <ol><li>A topic<li>Upvote count of topic<li>Downvote count of topic<li>Vote count of topic<li>Trigger input (button etc)</ol> | <ol><li>Downvote count and vote count are both incremented by one.<li>Upvote count stays the same.</ol> | | |
 
 ## TC #17
 
+##TC #17.1
 ### Metadata
 
 | Property             | Value |
 | -------------------- | ----- |
 | Test Priority        | Medium |
 | Module Name          | Social media |
-| Test Title           | Linking social media account |
+| Test Title           | Linking social media account when user is logged in |
 | Purpose              | Successfully redirecting to the social media account |
 | Designer             | Kayahan Tasyaran |
 | Design Date          | 26.04.2016 |
+| Reviewer             | Ezgi Tekdemir |
+| Review Date         | 19.05.2016 |
 | Related Requirements | 1.9.5 |
 
 ### Preconditions
-None
+ * User should have a social media account.
+ * User should be logged in to that social media account.
 
 ### Steps to take
- *  Pressing social media button which to post.
- *  Redirects to social media account.
 
-- Postconditions:
-   * If social media account not connected, logged in manually and post. Otherwise, normal social media account main page appears and posts.
+| Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
+| -------: | ----------- | ---- | --------------- | ------------- | :---: |
+| 1 | <ol><li>Choose the social media account to post and "connect".</ol> | <ol><li>Trigger input (button press etc)</ol> | <ol><li>The page redirects to social media account and main page opens.</ol> | | |
+
+##TC #17.2
+### Metadata
+
+| Property             | Value |
+| -------------------- | ----- |
+| Test Priority        | Medium |
+| Module Name          | Social media |
+| Test Title           | Linking social media account when user is logged in |
+| Purpose              | Successfully redirecting to the social media account |
+| Designer             | Ezgi Tekdemir |
+| Design Date          | 19.05.2016 |
+| Related Requirements | 1.9.5 |
+
+### Preconditions
+  * User should have a social media account.
+
+### Steps to take
+
+| Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
+| -------: | ----------- | ---- | --------------- | ------------- | :---: |
+| 1 | <ol><li>Choose the social media account to post and "connect".</ol> | <ol><li>Trigger input (button press etc)</ol> | <ol><li>The page redirects to login page of social media account.</ol> | | |
+| 2 | <ol><li>Login to social media account and check if if it's linked.</ol> | <ol><li>Social media account</ol> | <ol><li>The page links to social media account.</ol> | | |
+
 
 ## TC #18
 
@@ -414,20 +443,23 @@ None
 | Purpose              | To guarantee that user can answer with materials posted questions. |
 | Designer             | Kayahan Tasyaran |
 | Design Date          | 26.04.2016 |
+| Reviewer             | Ezgi Tekdemir |
+| Review Date         | 19.05.2016 |
 | Related Requirements | 1.10.7-1.10.8-1.10.9-1.10.10 |
 
 ### Preconditions
 * User must be logged in
 
 ### Steps to take
- * In a question, user can 
-  * give a reference of another question (related or unrelated)
-  * give a video link or upload video within memory boundaries.
-  * upload within memory boundaries or give photo link.
-  * copy the writing or give the link.
 
-- Postconditions:
-   * If successfull, new answer will appear on the question page.
+| Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
+| -------: | ----------- | ---- | --------------- | ------------- | :---: |
+| 1 | <ol><li>Give a reference of another question.</ol> | <ol><li>Two questions</ol> | <ol><li>Reference of another question appears on question page.</ol> | | |
+| 2 | <ol><li>Give a video link within memory boundaries.</ol> | <ol><li>Video link</ol> | <ol><li>Video link appears on question page.</ol> | | |
+| 3 | <ol><li>Upload video within memory boundaries.</ol> | <ol><li>Video</ol> | <ol><li>Video appears on question page.</ol> | | |
+| 4 | <ol><li>Upload photo within memory boundaries.</ol> | <ol><li>Photo</ol> | <ol><li>Photo appears on question page.</ol> | | |
+| 5 | <ol><li>Give a photo link within memory boundaries.</ol> | <ol><li>Photo link</ol> | <ol><li>Photo link appears on question page.</ol> | | |
+| 6 | <ol><li>Give an article link.</ol> | <ol><li>Article link</ol> | <ol><li>Article link appears on question page.</ol> | | |
 
 ## TC #19
 
@@ -441,6 +473,8 @@ None
 | Purpose              | To guarantee that server is up and MTBF is low. |
 | Designer             | Ahmet Ercan Tekden |
 | Design Date          | 27.04.2016 |
+| Reviewer             | Ezgi Tekdemir |
+| Review Date         | 19.05.2016 |
 | Related Requirements | 2.4.1-2.4.2 |
 
 ### Preconditions
@@ -449,11 +483,6 @@ None
 
 ### Steps to take
 
- * Server calculates MTBF by dividing failure time with failure count.
- * Server gets downtime from last server restart.
- * Server compares downtime if downtime is bigger than 0+ε.
- * Server compares MTBF with one week.
-
-- Postconditions:
-
-  * If downtime>ε or MTBF>1week, server logs it, and sends error message to developers. 
+| Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
+| -------: | ----------- | ---- | --------------- | ------------- | :---: |
+| 1 | <ol><li>Server calculates MTBF by dividing failure time with failure count.<li>Server gets downtime from last server restart.<li>Server compares downtime if downtime is bigger than 0+ε.<li>Server compares MTBF with one week.</ol> | <ol><li>Failure time <li>Failure count <li>Downtime</ol> | <ol><li>If downtime>ε or MTBF>1week, server logs it, and sends error message to developers.</ol> | | |
