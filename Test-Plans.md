@@ -20,7 +20,7 @@ None
 | Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
 | -------: | ----------- | ---- | --------------- | ------------- | :---: |
 | 1 | <ol><li>Navigate to the sign-up page.</ol> | | <ol><li>Registration form with an email and a password field should appear.<li>Form should be submittable.</ol> | | |
-| 2 | <ol><li>Enter a random valid email address. May use the following: [Comparing E-mail Address Validating Regular Expressions](https://fightingforalostcause.net/content/misc/2006/compare-email-regex.php)<li>Enter a random valid password. Specifications are TBD.<li>Submit the form.</ol> | | <ol><li>Form should get accepted.<li>Account should get created and should be ready to get activated.</ol> | | |
+| 2 | <ol><li>Enter a random valid email address. May use the following: [Comparing E-mail Address Validating Regular Expressions](https://fightingforalostcause.net/content/misc/2006/compare-email-regex.php)<li>Enter a random valid password. Specifications are TBD.<li>Submit the form.</ol> | <ol><li>Email address<li>Password</ol>| <ol><li>Form should get accepted.<li>Account should get created and should be ready to get activated.</ol> | | |
 
 ## TC #02
 
@@ -44,7 +44,7 @@ None
 | Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
 | -------: | ----------- | ---- | --------------- | ------------- | :---: |
 | 1 | <ol><li>Navigate to the log-in page.</ol> | | <ol><li>Log-in form with an email and a password field should appear.<li>Form should be submittable.</ol> | | |
-| 2 | <ol><li>Pick an account.<li>Enter its associated email to the email field.<li>Enter its associated password to the password field.<li>Submit the form.</ol> | | <ol><li>Form should get accepted.<li>Application should now have elements indicating that the user is now logged in.</ol> | | |
+| 2 | <ol><li>Pick an account.<li>Enter its associated email to the email field.<li>Enter its associated password to the password field.<li>Submit the form.</ol> | <ol><li>Email address<li>Password (matching email)</ol> | <ol><li>Form should get accepted.<li>Application should now have elements indicating that the user is now logged in.</ol> | | |
 
 ## TC #03
 
@@ -70,8 +70,8 @@ None
 | -------: | ----------- | ---- | --------------- | ------------- | :---: |
 | 1 | <ol><li>Navigate to the log-in page.</ol> | | <ol><li>A link should read "password recovery", "forgot my password" or something similar. Specifications are TBD.</ol> | | |
 | 2 | <ol><li>Navigate to the password recovery form.</ol> | | <ol><li>A form with email field should appear.<li>Some text should inform the user about the recovery process.</ol> | | |
-| 3 | <ol><li>Provide the email associated with the account and submit the form.</ol> | | <ol><li>Application shall create a page with a form to change the password of the associated account.<li>Application shall send an email to the associated account with the link to this page.<li>Success message should appear.<li>User should be informed about how to proceed.</ol> | | |
-| 4 | <ol><li>Follow the link on the email.</ol> | | <ol><li>A form to change the password of the associated account shall appear.</ol> | | |
+| 3 | <ol><li>Provide the email associated with the account and submit the form.</ol> | <ol>Email address</ol> | <ol><li>Application shall create a page with a form to change the password of the associated account.<li>Application shall send an email to the associated account with the link to this page.<li>Success message should appear.<li>User should be informed about how to proceed.</ol> | | |
+| 4 | <ol><li>Follow the link on the email.</ol> | <ol><li>Link</ol> | <ol><li>A form to change the password of the associated account shall appear.</ol> | | |
 | 5 | <ol><li>Put down a password, different than the previous one if possible, into the field.<li>Submit the form.</ol> | | <ol><li>Success message shall appear.</ol> | | |
 | 6 | <ol><li>Navigate back to the log-in page and log in with the email and the new password.</ol> | | <ol><li>Log-in should be successful.</ol> | | |
 
