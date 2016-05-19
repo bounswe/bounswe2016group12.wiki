@@ -136,7 +136,7 @@ None
 | Related Requirements | 1.2.1.2. |
 
 #### Preconditions
-* User should NOT be logged in.
+* User should __not__ be logged in.
 * There should be a post which is known to have a URL.
 
 #### Steps to take
@@ -163,7 +163,7 @@ None
 | Related Requirements | 1.2.1.2. |
 
 #### Preconditions
-* User should NOT be logged in.
+* User should __not__ be logged in.
 * There should be some posts A<sub>k</sub> which are known to have various types of multimedia content.
 
 #### Steps to take
@@ -317,7 +317,7 @@ None
 | Designer             | Kayahan Tasyaran |
 | Design Date          | 26.04.2016 |
 | Reviewer             | Ezgi Tekdemir |
-| Review Date         | 19.05.2016 |
+| Review Date          | 19.05.2016 |
 | Related Requirements | 1.3.1.1. |
 
 #### Preconditions
@@ -342,7 +342,7 @@ None
 | Designer             | Kayahan Tasyaran |
 | Design Date          | 26.04.2016 |
 | Reviewer             | Ezgi Tekdemir |
-| Review Date         | 19.05.2016 |
+| Review Date          | 19.05.2016 |
 | Related Requirements | 1.2.2.17 |
 
 #### Preconditions
@@ -369,7 +369,7 @@ None
 | Designer             | Kayahan Tasyaran |
 | Design Date          | 26.04.2016 |
 | Reviewer             | Ezgi Tekdemir |
-| Review Date         | 19.05.2016 |
+| Review Date          | 19.05.2016 |
 | Related Requirements | 1.4.1 |
 
 #### Preconditions
@@ -394,7 +394,7 @@ None
 | Designer             | Kayahan Tasyaran |
 | Design Date          | 26.04.2016 |
 | Reviewer             | Ezgi Tekdemir |
-| Review Date         | 19.05.2016 |
+| Review Date          | 19.05.2016 |
 | Related Requirements | 1.9.5 |
 
 #### Preconditions
@@ -444,8 +444,8 @@ None
 | Designer             | Kayahan Tasyaran |
 | Design Date          | 26.04.2016 |
 | Reviewer             | Ezgi Tekdemir |
-| Review Date         | 19.05.2016 |
-| Related Requirements | 1.10.7-1.10.8-1.10.9-1.10.10 |
+| Review Date          | 19.05.2016 |
+| Related Requirements | 1.10.7, 1.10.8, 1.10.9 and 1.10.10 |
 
 #### Preconditions
 * User must be logged in
@@ -474,8 +474,8 @@ None
 | Designer             | Ahmet Ercan Tekden |
 | Design Date          | 27.04.2016 |
 | Reviewer             | Ezgi Tekdemir |
-| Review Date         | 19.05.2016 |
-| Related Requirements | 2.4.1-2.4.2 |
+| Review Date          | 19.05.2016 |
+| Related Requirements | 2.4.1 and 2.4.2 |
 
 #### Preconditions
 * Server must be up.
