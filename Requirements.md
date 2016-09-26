@@ -30,9 +30,9 @@ The system is a web and android crowdsourcing application to collect information
 * **Web server:** A computer which accepts HTTP/HTTPS requests and replies to them with HTML documents, etc.
 
 # Requirements
-## 1. Functional Requirements
+## `1.` Functional Requirements
 
-### 1.1. Sign-Up/Login Requirements
+### `1.1.` Sign-Up/Login Requirements
 * `1.1.1.` A user shall be able to sign up to the system with a valid email and a password they choose.
 * `1.1.2.` Members shall be able to log in to the system by providing their emails and their passwords.
 * `1.1.3.` A member shall be able to login with his/her social media account.
@@ -51,14 +51,14 @@ The system is a web and android crowdsourcing application to collect information
     * `1.2.2.1.4.` A member shall be able to entitle himself/herself with one of their professions/degrees they have.
   * `1.2.2.2.`  A member shall be able to delete his/her account.
   * `1.2.2.3.`  A member shall be able to report inappropriate posts.
-  * `00000001.2.2.4.`  System shall recommend the member topics that are semantically related to his contributions. 
-  * `00000001.2.2.4.`  A member shall be able to open a survey so that s/he knows what other people think about his/her topic` mı acaba`.
-  * `00000001.2.2.9.`  A user shall be able to sort posts by their time (newer posts will be graphically bigger).
-  * `00000001.2.2.10.` A user shall be able to sort posts by their upvotes (posts with most upvotes will be graphically bigger).
-  * `1.2.2.4.` A member shall be able to follow other members.
-  * `???????1.2.2.5.` A member shall be able to follow tags.
-  * `1.2.2.6.` A member shall be able to follow topics.
-  * `1.2.2.7.` A member shall be able to add relations between topics.
+  * `??1.2.2.4.`  System shall recommend the member topics that are semantically related to his contributions. 
+  * `??1.2.2.5.`  A member shall be able to open a survey so that s/he knows what other people think about his/her topic` mı acaba`.
+  * `??1.2.2.6.`  A user shall be able to sort posts by their time (newer posts will be graphically bigger).
+  * `??1.2.2.7.` A user shall be able to sort posts by their upvotes (posts with most upvotes will be graphically bigger).
+  * `1.2.2.8.` A member shall be able to follow other members.
+  * `??1.2.2.9.` A member shall be able to follow tags.
+  * `1.2.2.10.` A member shall be able to follow topics.
+  * `1.2.2.11.` A member shall be able to add relations between topics.
 
 ### 1.3. Search Requirements
 * `1.3.1.` The system shall provide a search box.
@@ -70,7 +70,7 @@ The system is a web and android crowdsourcing application to collect information
 * `1.4.1.` The system shall allow members to upvote/downvote a post.
 
 ### 1.5. Help & Support Requirements
-* `???????1.5.1.` A user shall be able to access to the FAQ page.
+* `??1.5.1.` A user shall be able to access to the FAQ page.
 
 ### 1.6. Language Requirements
 * `1.6.1.` The system shall have a different subdomain for each language.
