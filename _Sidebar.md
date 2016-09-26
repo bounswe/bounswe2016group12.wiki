@@ -15,7 +15,7 @@ Project
 Group Members
 * [Ahmet Ercan Tekden](https://github.com/bounswe/bounswe2016group12/wiki/Ahmet-Ercan-Tekden)
 * [Furkan Erdem Perşembe](https://github.com/bounswe/bounswe2016group12/wiki/Furkan-Erdem-Per%C5%9Fembe)
-* [İsmail Levent Baş](https://github.com/bounswe/bounswe2016group12/wiki/%C4%B0smail-Levent-Ba%C5%9F)
+* Esma Özelbaş
 * [Mehmet Utkan Gezer](https://github.com/bounswe/bounswe2016group12/wiki/Mehmet-Utkan-Gezer)
 * [Kayahan Taşyaran](https://github.com/bounswe/bounswe2016group12/wiki/Kayahan-Ta%C5%9Fyaran)
 * [Ezgi Tekdemir](https://github.com/bounswe/bounswe2016group12/wiki/Ezgi-Tekdemir)
