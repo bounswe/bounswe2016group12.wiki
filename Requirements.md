@@ -30,9 +30,9 @@ The system is a web and android crowdsourcing application to collect information
 * **Web server:** A computer which accepts HTTP/HTTPS requests and replies to them with HTML documents, etc.
 
 # Requirements
-## `1.` Functional Requirements
+## 1. Functional Requirements
 
-### `1.1.` Sign-Up/Login Requirements
+### 1.1. Sign-Up/Login Requirements
 * `1.1.1.` A user shall be able to sign up to the system with a valid email and a password they choose.
 * `1.1.2.` Members shall be able to log in to the system by providing their emails and their passwords.
 * `1.1.3.` A member shall be able to login with his/her social media account.
