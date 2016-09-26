@@ -49,9 +49,9 @@ She hates Trump so much that she decides to leave a comment on that topic.
 
 ![](http://i.hizliresim.com/A3XRoq.png)
 
-##Search
+She enters the search page to see if the relation "the worst president of" exists so that she can link Trump and US with it. Unfortunately,it does not exist.
 
-![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/MOBILE/search-mockup.PNG)
+![](http://i.hizliresim.com/OEzQq0.png)
 
 ## Edit Profile
 
