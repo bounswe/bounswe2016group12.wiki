@@ -9,10 +9,12 @@ The system is a web and android crowdsourcing application to collect information
 * **Sign up:** Providing an e-mail and a password and in return being accepted by the system as a member. Members have privilage interfere with the content on the system.
 * **Log in:** Entering the e-mail and the password previously provided in order to act as a member.
 * **Content:** Text and links to audio or video related to a topic.
-* **Topic:** A title for a semantic .
-* **Tag:** 
+* **Topic:** A title for a semantic entity.
+* **Tag:** A title for the relationship between two distinct topics.
 * **Contribution:** A topic, a comment or a relationship between topics that is introduced by a user.
 * **Post:** The most basic form of a content.
+* **Relevant:** 
+* **Relevancy:** 
 * **Related Post:** Posts that are related to each other.
 * **Owner:** The member that owns the post.
 * **Comment:** An opinion or information written under a topic.
@@ -61,22 +63,15 @@ The system is a web and android crowdsourcing application to collect information
     1.3.1. The system shall provide a search box.
     1.3.2. User shall be able to search among topics or tags.
     1.3.3. Search results shall include semantically relevant results.
-    1.3.4. 
-
-    1.3.1. Search with Tag Requirements 
-        1.3.1.1. The member shall provide tags for content.
-        1.3.1.2. The system shall recommend tags for member based on previously used tags by member.
-    1.3.2. Search with Keyword Requirements 
-        1.3.2.1. The system shall suggest content with searched tag.
-        1.3.2.2. The system shall be able to search with given keyword and give result for all familiar results to keyword ordered with rating calculated from upvotes and time.
+    1.3.4. Search results shall be sorted according to relevancy.
 
 ###1.4. Rating System Requirements
-    1.4.1. A system shall allow members to upvote/downvote a post.
+    1.4.1. The system shall allow members to upvote/downvote a post.
 
 ###1.5. Help & Support Requirements
-    1.5.1. A user shall be able to access FAQ page.
+    ???????1.5.1. A user shall be able to access to the FAQ page.
 
-###1.6. Location Requirements
+###1.6. Language Requirements
     1.6.1. The system shall provide a location filter based on countries.
     1.6.2. The system shall provide choosing multiple filters at a time.
 
