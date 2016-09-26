@@ -114,6 +114,18 @@ The system is a web and android crowdsourcing application to collect information
     1.9.7. The system shall provide suggestions to a member according to the member's activity.
 
 ### 1.10. Post Requirements
+
+#### Nested List
+
+* 1.10.1. The system shall allow a member to create a topic.
+* 1.10.2. The system shall allow a member to make a comment under a topic with a content.
+* 1.10.3. The system shall allow a member to relate a topic with another topic.
+  * 1.10.3.1. The system shall require the member to specify whether the relation is symmetric or not.
+  * 1.10.3.2. The system shall require the member to specify a tag for the relation if it's symmetric, specify a tag for each direction if it's not.
+  * 1.10.3.3. The system shall allow the member to introduce multiple relationships between the same pair of topics.
+
+#### Code Blocks with Manual Indentation
+
     1.10.1. The system shall allow a member to create a topic.
     1.10.2. The system shall allow a member to make a comment under a topic with a content.
     1.10.3. The system shall allow a member to relate a topic with another topic.
