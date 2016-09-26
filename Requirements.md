@@ -72,8 +72,7 @@ The system is a web and android crowdsourcing application to collect information
     ???????1.5.1. A user shall be able to access to the FAQ page.
 
 ###1.6. Language Requirements
-    1.6.1. The system shall provide a location filter based on countries.
-    1.6.2. The system shall provide choosing multiple filters at a time.
+    1.6.1. The system shall have a different subdomain for each language.
 
 ###1.7. Feed Requirements
     1.7.1. A user shall be able to see posts related to trending topics.
