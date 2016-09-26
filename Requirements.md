@@ -1,33 +1,33 @@
 # Summary
-The system is a web and android crowdsourcing application to collect information about inter-related subjects across global users in . Users will be able to introduce topics, typed relationships between topics, and supporting resources and conversations surrounding these subjects. Users will effectively be able to weave meaningful (processable) relationships between tweets, news, blogs, and additional user posts in this application. Subjects will be driven by the interests of users.
-# Glossary
+The system is a web and android crowdsourcing application to collect information about inter-related subjects from users all across the world. Users will be able to introduce topics, typed relationships between topics, and supporting resources and conversations surrounding these subjects. Users will effectively be able to weave meaningful (processable) relationships between tweets, news, blogs, and additional user posts in this application. Subjects will be driven by the interests of users.
 
-* **System:** The software that we are developing.
-* **User:** A person or a piece of code(i.e. web crawlers) that 'uses' this system.
-* **Using this system:** Reading or grabbing the content provided by this system. Adding new content to the system. Commenting or voting in the system.
-* **Member:** A user that is registered to the system.
-* **Sign up:** Providing an e-mail and a password and in return being accepted by the system as a member. Members have privilage interfere with the content on the system.
-* **Log in:** Entering the e-mail and the password previously provided in order to act as a member.
-* **Content:** Text and links to audio or video related to a topic.
-* **Topic:** A title for a semantic entity.
-* **Tag:** A title for the relationship between two distinct topics.
-* **Contribution:** A topic, a comment or a relationship between topics that is introduced by a user.
-* **Post:** The most basic form of a content.
-* **Relevant:** 
-* **Relevancy:** 
-* **Related Post:** Posts that are related to each other.
-* **Owner:** The member that owns the post.
-* **Comment:** An opinion or information written under a topic.
-* **Upvote/Downvote:** Expressing a positive/negative feedback about a post or a comment/answer.
-* **Graphical User Interface:** An interface provided to users which enables interaction with the system.
-* **Unauthorized access:** Trying to log in via using false credentials.
-* **Post Schema:** Collection of one or more comments,answers and related posts in a special GUI about a specific post.
-* **Internet browsers:** A software application for retrieving, presenting and traversing information resources on the World Wide Web.
-* **Web Server:** An information technology that distributes information on the World Wide Web.
-* **Android OS:** [Android  (Operating System)](https://en.wikipedia.org/wiki/Android_(operating_system))
+# Glossary
 * **Android Device:** Device that runs Android OS.
+* **Android OS:** [Android  (Operating System)](https://en.wikipedia.org/wiki/Android_(operating_system))
+* **Comment:** An opinion or information written under a topic.
+* **Content:** Text and links to audio or video related to a topic.
+* **Contribution:** A topic, a comment or a relationship between topics that is introduced by a user.
+* **Graphical User Interface:** An interface provided to users which enables interaction with the system.
+* **Internet browsers:** A software application for retrieving, presenting and traversing information resources on the World Wide Web.
+* **Log in:** Entering the e-mail and the password previously provided in order to act as a member.
+* **Member:** A user that is registered to the system.
+* **MTBF:** *abbr.* Mean time between failure.
+* **Owner:** The member that owns the post.
+* **Post:** The most basic form of a content.
+* **Post Schema:** Collection of one or more comments, answers and related posts in a special GUI about a specific post.
+* **Related Post:** Posts that are related to each other.
+* **Relevant:** Closely related in semantics.
+* **Relevancy:** An abstract measure for being relevant.
 * **Requirements:** Things that has to done in order to make sure that this system works.
-* **MTBF:** Mean time between failure.
+* **Sign up:** Providing an e-mail and a password and in return being accepted by the system as a member. Members have privilege interfere with the content on the system.
+* **System:** The software that we are developing.
+* **Tag:** A title for the relationship between two distinct topics.
+* **Topic:** A title for a semantic entity.
+* **Unauthorized access:** Trying to log in via using false credentials.
+* **Upvote/Downvote:** Expressing a positive/negative feedback about a contribution.
+* **User:** A person or a piece of code (i.e. web crawlers) that 'uses' this system.
+* **Using this system:** Reading or grabbing the content provided by this system. Adding new content to the system. Commenting or voting in the system.
+* **Web Server:** An information technology that distributes information on the World Wide Web.
 
 # Requirements
 ##1. Functional Requirements
@@ -74,18 +74,19 @@ The system is a web and android crowdsourcing application to collect information
 ###1.6. Language Requirements
     1.6.1. The system shall have a different subdomain for each language.
 
-###1.7. Feed Requirements
-    1.7.1. A user shall be able to see posts related to trending topics.
-    1.7.2. A member shall be able to see posts related to topics of interest.
+###1.7. Viewing Requirements
+    1.7.1. A member shall be able to view topics.
+    1.7.2. A member shall be able to identify which topics are trending.
+    1.7.2. A member shall be able to view the topics related to the topics.
     1.7.3. A member shall see trending posts in feed.
-    1.7.4. A member shall be able to quickly go to specific topic from his feed.
-    1.7.5. A member shall see posts of members he followed in his feed.
-    1.7.6. A member shall see posts linked to tags he followed in his feed.
+    1.7.4. A member shall be able to navigate to a specific topic on his/her feed.
+    1.7.5. A member shall see the recent contributions of the members he/she followed in his feed.
+    1.7.6. A member shall see the recent topics related to the tags he followed in his feed.
 
 ###1.8. Notification Requirements
     1.8.1. A member shall get notifications on phone when needed.
     1.8.2. A member shall receive periodical digest on mail about the topic of interest.
-    1.8.3. A member shall be able to follow a topic and get push notifications whenever a new answer/followup discussion is posted. 
+    1.8.3. A member shall be able to follow a topic and get push notifications whenever a new answer/follow-up discussion is posted. 
 
 ###1.9. System Requirements
     1.9.1.  The system shall provide members an Edit button so that they will able edit their questions.
