@@ -37,13 +37,13 @@ He said to himself well maybe I'll look at them later after he sees his profile 
 
 # Mobile Mockups
 
-ezgineer, who is an active user of this app, enters the app to see home page. 
+ezgineer, who is an active user of this app, enters her credentials to sign in. 
 
 ![](http://i.hizliresim.com/yVp7q9.png)
 
-##Feed
+She enters the homepage to see popular topics. 
 
-![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/MOBILE/feed-mockup.PNG)
+![](http://i.hizliresim.com/oENDMb.png)
 
 ##Popular/Followed Tags
 
