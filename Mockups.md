@@ -37,9 +37,9 @@ He said to himself well maybe I'll look at them later after he sees his profile 
 
 # Mobile Mockups
 
-##Login Page
+ezgineer, who is an active user of this app, enters the app to see home page. 
 
-![](http://i.hizliresim.com/nMpWYM.png)
+![](http://i.hizliresim.com/yVp7q9.png)
 
 ##Feed
 
