@@ -8,12 +8,14 @@ The system is a web and android crowdsourcing application to collect information
 * **Member:** A user that is registered to the system.
 * **Sign up:** Providing an e-mail and a password and in return being accepted by the system as a member. Members have privilage interfere with the content on the system.
 * **Log in:** Entering the e-mail and the password previously provided in order to act as a member.
-* **Content:** Text, audio or video related to a topic.
-* **Topic:** Anything on earth.
+* **Content:** Text and links to audio or video related to a topic.
+* **Topic:** A title for a semantic .
+* **Tag:** 
+* **Contribution:** A topic, a comment or a relationship between topics that is introduced by a user.
 * **Post:** The most basic form of a content.
 * **Related Post:** Posts that are related to each other.
 * **Owner:** The member that owns the post.
-* **Answer/Comment:** Expessing an opinion or information related to a post under that post.
+* **Comment:** An opinion or information written under a topic.
 * **Upvote/Downvote:** Expressing a positive/negative feedback about a post or a comment/answer.
 * **Graphical User Interface:** An interface provided to users which enables interaction with the system.
 * **Unauthorized access:** Trying to log in via using false credentials.
@@ -31,38 +33,39 @@ The system is a web and android crowdsourcing application to collect information
 ###1.1. Sign-Up/Login Requirements
     1.1.1. A user shall be able to sign up to the system with a valid email and a password they choose.
     1.1.2. Members shall be able to log in to the system by providing their emails and their passwords.
-    1.1.3. In the case of forgetting their passwords, members shall be able to recover their accounts by changing their passwords via their emails.
-    1.1.4. A member shall be able to log off to protect account.
+    1.1.3. A member shall be able to login with his/her social media account.
+    1.1.4. In the case of forgetting their passwords, members shall be able to recover their accounts by changing their passwords via their emails.
+    1.1.5. A member shall be able to log off to protect account.
 
 ###1.2. User Requirements
     1.2.1. Guest User Requirements 
-        1.2.1.1. A guest user shall be able to read questions and answers.
-        1.2.1.2. A guest user shall be able to see links and multimedia.
-        1.2.2.3. A guest user shall be able to see trending topics based on language.
+        1.2.1.1. A guest user shall be able to read topics and comments.
+        1.2.1.2. A guest user shall be able to view content based on language.
     1.2.2. Member Requirements
-        1.2.2.1.  A member shall be able to report inappropriate posts.
-        1.2.2.2.  A member shall be able to add the information about him/herself into the his/her user account.
-        1.2.2.3.  A member shall be able to have profile photo.
-        1.2.2.4.  A member shall be able to edit the information which has added into him/her user profile page before.
-        1.2.2.5.  A member shall be able to delete his/her account.
-        1.2.2.6.  System shall recommend the member questions whose subject / topic is semantically related to his contributions/questions. 
-        1.2.2.7.  A member shall be able to open a survey so that s/he knows what other people think about his/her question.
-        1.2.2.8.  A member shall be able to login with his/her social media account.
-        1.2.2.9.  A user shall be able to sort posts by their time (newer posts will be graphically bigger).
-        1.2.2.10. A user shall be able to sort posts by their upvotes (posts with most upvotes will be graphically bigger).
-        1.2.2.11. A member shall be able to upload images and videos with most commonly used image and video file extensions with given memory limit.
-        1.2.2.12. A member shall be able to quickly get back to post he is reading if he signs in to system.
-        1.2.2.13. A member shall be able to follow other members.
-        1.2.2.14. A member shall be able to follow tags.
-        1.2.2.15. A member shall be able to follow questions.
-        1.2.2.16. A member shall be able to follow topics related to a question.
-        1.2.2.17. A member should be able to add relations between topics.
+        1.2.2.1.  A member shall have a profile.
+            1.2.2.1.1.  A member shall be able to add information about him/herself into the his/her user profile.
+            1.2.2.1.2.  A member shall be able to have profile photo with a size limit.
+            1.2.2.1.3.  A member shall be able to edit information on his/her user profile page.
+        1.2.2.2.  A member shall be able to delete his/her account.
+        1.2.2.3.  A member shall be able to report inappropriate posts.
+        00000001.2.2.4.  System shall recommend the member topics that are semantically related to his contributions. 
+        00000001.2.2.4.  A member shall be able to open a survey so that s/he knows what other people think about his/her topic mı acaba.
+        00000001.2.2.9.  A user shall be able to sort posts by their time (newer posts will be graphically bigger).
+        00000001.2.2.10. A user shall be able to sort posts by their upvotes (posts with most upvotes will be graphically bigger).
+        1.2.2.4. A member shall be able to follow other members.
+        ???????1.2.2.5. A member shall be able to follow tags.
+        1.2.2.6. A member shall be able to follow topics.
+        1.2.2.7. A member shall be able to add relations between topics.
 
 ###1.3. Search Requirements
+    1.3.1. The system shall provide a search box.
+    1.3.2. User shall be able to search among topics or tags.
+    1.3.3. Search results shall include semantically relevant results.
+    1.3.4. 
+
     1.3.1. Search with Tag Requirements 
         1.3.1.1. The member shall provide tags for content.
         1.3.1.2. The system shall recommend tags for member based on previously used tags by member.
-        1.3.1.3. The system shall provide tags with specific color coding.
     1.3.2. Search with Keyword Requirements 
         1.3.2.1. The system shall suggest content with searched tag.
         1.3.2.2. The system shall be able to search with given keyword and give result for all familiar results to keyword ordered with rating calculated from upvotes and time.
@@ -108,7 +111,8 @@ The system is a web and android crowdsourcing application to collect information
     1.9.15. System shall provide that developer page have analytics link.
     1.9.16. The system shall provide a customizable list page for topics.
     1.9.17. The system shall be able to provide the suggestions which are related with a user interests for the user.
-    1.9.18. The system shall enable the persons who have professional title to entitle themselves with their degrees so that when their profiles are visited, their titles appear below their names first. 
+    1.9.18. The system shall enable the persons who have professional title to entitle themselves with their degrees so that when their profiles are visited, their titles appear below their names first.
+
 ###1.10. Post Requirements
     1.10.1.  The system shall allow user to ask a question linking it to a tag.
     1.10.2.  The system shall allow user to post answer linking to a question with a topic that mediates question.
