@@ -53,16 +53,11 @@ She enters the search page to see if the relation "the worst president of" exist
 
 ![](http://i.hizliresim.com/OEzQq0.png)
 
-## Edit Profile
+She then creates the tag and links Trump with USA.
+
+![](http://i.hizliresim.com/nEN1g1.png)
+
 
 ![Edit Profile 1](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/MOBILE/mobile_mockup_profile1.png)
 
 ![Edit Profile 2](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/MOBILE/mobile_mockup_profile2.png)
-
-## Post Question
-
-![Edit Post Question](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/MOBILE/mobile_mockup_post.png)
-
-## Questions
-
-![](http://i.hizliresim.com/bDpGv8.png)
