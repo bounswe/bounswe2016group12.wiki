@@ -11,7 +11,7 @@ The system is a web and android crowdsourcing application to collect information
 * **Internet browsers:** A software application for retrieving, presenting and traversing information resources on the World Wide Web.
 * **Log in:** Entering the e-mail and the password previously provided in order to act as a member.
 * **Member:** A user that is registered to the system.
-* **MTBF:** *abbr.* Mean time between failure.
+* **MTBF:** Acronym for "mean time between failure".
 * **Owner:** The member that owns the post.
 * **Post:** The most basic form of a content.
 * **Post Schema:** Collection of one or more comments, answers and related posts in a special GUI about a specific post.
@@ -22,6 +22,7 @@ The system is a web and android crowdsourcing application to collect information
 * **Sign up:** Providing an e-mail and a password and in return being accepted by the system as a member. Members have privilege interfere with the content on the system.
 * **System:** The software that we are developing.
 * **Tag:** A title for the relationship between two distinct topics.
+* **TBD:** Acronym for "to be discussed" or "to be determined".
 * **Topic:** A title for a semantic entity.
 * **Unauthorized access:** Trying to log in via using false credentials.
 * **Upvote/Downvote:** Expressing a positive/negative feedback about a contribution.
@@ -44,10 +45,11 @@ The system is a web and android crowdsourcing application to collect information
         1.2.1.1. A guest user shall be able to read topics and comments.
         1.2.1.2. A guest user shall be able to view content based on language.
     1.2.2. Member Requirements
-        1.2.2.1.  A member shall have a profile.
-            1.2.2.1.1.  A member shall be able to add information about him/herself into the his/her user profile.
-            1.2.2.1.2.  A member shall be able to have profile photo with a size limit.
-            1.2.2.1.3.  A member shall be able to edit information on his/her user profile page.
+        1.2.2.1. A member shall have a profile.
+            1.2.2.1.1. A member shall be able to add information about him/herself into the his/her user profile.
+            1.2.2.1.2. A member shall be able to have profile photo with a size limit.
+            1.2.2.1.3. A member shall be able to edit information on his/her user profile page.
+            1.2.2.1.4. A member shall be able to entitle himself/herself with one of their professions/degrees they have.
         1.2.2.2.  A member shall be able to delete his/her account.
         1.2.2.3.  A member shall be able to report inappropriate posts.
         00000001.2.2.4.  System shall recommend the member topics that are semantically related to his contributions. 
@@ -75,38 +77,35 @@ The system is a web and android crowdsourcing application to collect information
     1.6.1. The system shall have a different subdomain for each language.
 
 ###1.7. Viewing Requirements
-    1.7.1. A member shall be able to view topics.
-    1.7.2. A member shall be able to identify which topics are trending.
-    1.7.2. A member shall be able to view the topics related to the topics.
-    1.7.3. A member shall see trending posts in feed.
-    1.7.4. A member shall be able to navigate to a specific topic on his/her feed.
-    1.7.5. A member shall see the recent contributions of the members he/she followed in his feed.
-    1.7.6. A member shall see the recent topics related to the tags he followed in his feed.
+    1.7.1.  A member shall be able to view topics.
+    1.7.2.  A member shall be able to identify which topics are trending.
+    1.7.3.  A member shall be able to view the topics related to the topics and the tags of relations.
+    1.7.4.  A member shall be able to change the sorting criteria of the topics in view.
+    1.7.5.  A member shall be able to view comments under topics.
+    1.7.6.  A member shall be able to view the previous versions of any comment which has been edited.
+    1.7.7.  A member shall be able to view the amount of upvotes/downvotes for a comment.
+    1.7.8.  A member shall be able to change the sorting criteria of the comments.
+    1.7.9.  A member shall see trending posts in feed.
+    1.7.10. A member shall be able to navigate to a specific topic on his/her feed.
+    1.7.11. A member shall see the recent contributions of the members he/she followed in his feed.
+    1.7.12. A member shall see the recent relations that bear the tags he/she followed in his feed.
 
 ###1.8. Notification Requirements
-    1.8.1. A member shall get notifications on phone when needed.
-    1.8.2. A member shall receive periodical digest on mail about the topic of interest.
-    1.8.3. A member shall be able to follow a topic and get push notifications whenever a new answer/follow-up discussion is posted. 
+    1.8.1. A member shall be able to get notifications on phone for updates on his/her feed.
+    1.8.2. A member shall be able to receive periodical digest on mail about the topic of interest.
+    1.8.3. A member shall be able to follow a topic and get push notifications for it.
+    1.8.4. A member shall be able to automatically follow the topic he/she introduced.
+    1.8.5. A member shall be able to automatically follow the topic he/she commented in.
+    1.8.6. A member shall be able to turn on and off any particular notification mentioned above.
 
 ###1.9. System Requirements
-    1.9.1.  The system shall provide members an Edit button so that they will able edit their questions.
-    1.9.2.  The system shall provide that members can see the all of the edits of an answer.
-    1.9.3.  The system shall provide that members can see how many upvotes each edit has.
-    1.9.4.  The system shall provide that contents/topics/questions that a member has already encountered will be specified as duplicate.
-    1.9.5.  The system will provide that posts have a share button for Facebook, Twitter and other social media platforms.
-    1.9.6.  The system shall provide that a member will be able to ask a question anonymously if s/he wants to so that his/her username won't be seen.
-    1.9.7.  System shall verify that a topic has a duplicate and will tag the duplicate as closed.
-    1.9.8.  System shall provide reported posts have report tag.
-    1.9.9.  System shall provide that members with high contribution to report tag can be viewable from a page.
-    1.9.10. System shall provide a comment section for each topic.
-    1.9.11. System shall provide a search field on top of the site page.
-    1.9.12. System shall provide a button to change the sorting of a page.
-    1.9.13. System shall provide that answers are sorted according to their most recent edit.
-    1.9.14. System shall provide that member profiles have analytics button linked to analytics page.
-    1.9.15. System shall provide that developer page have analytics link.
-    1.9.16. The system shall provide a customizable list page for topics.
-    1.9.17. The system shall be able to provide the suggestions which are related with a user interests for the user.
-    1.9.18. The system shall enable the persons who have professional title to entitle themselves with their degrees so that when their profiles are visited, their titles appear below their names first.
+    1.9.1. The system shall provide members the ability to edit their comments.
+    1.9.2. The system shall provide members the ability to offer changes on topics' titles.
+    1.9.3. The system shall provide members the ability to vote for the offered changes on topics' titles.
+    1.9.4. The system shall replace the title of a topic with an offered one, under circumstances TBD.
+    1.9.5. The system shall provide a URL for every topic and comment.
+    1.9.6. The system shall provide a facility to share a topic or a comment via Facebook, Twitter and other social media platforms using its URL.
+    1.9.7. The system shall provide suggestions to a user according to the user's activity.
 
 ###1.10. Post Requirements
     1.10.1.  The system shall allow user to ask a question linking it to a tag.
@@ -118,8 +117,8 @@ The system is a web and android crowdsourcing application to collect information
     1.10.7.  A member shall be able to answer a post with another question.
     1.10.8.  A member shall be able to answer a post with a writing.
     1.10.9.  A member shall be able to answer a post with a video.
-    1.10.10.  A member shall be able to answer a post with a photo.
-    1.10.11.  A member shall be able to answer a post with a survey.
+    1.10.10. A member shall be able to answer a post with a photo.
+    1.10.11. A member shall be able to answer a post with a survey.
     1.10.12. A member shall be able to answer a post with a secure link.
     1.10.13. The answers shall behave as posts and they can be linked with other answers.
     1.10.14. When viewing a post, system will show only linked answers and linked super posts to it.
