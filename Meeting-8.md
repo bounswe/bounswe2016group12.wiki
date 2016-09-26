@@ -40,7 +40,7 @@ Absent: Enes Yılmaz, İrem Zöğ
 **Assignments:**
 * Everyone: Make research about different technologies and languages that will be used in development
 * Ezgi: Write down minutes of meeting, update mobile mockups
-* Utkan: Finish updating requirements
+* Utkan: Finish updating requirements, arrange a meeting with Alp via e-mail
 * Ahmet: Update web mockups
 * Esma: Finish updating requirements
 * Furkan: Update mobile mockups
