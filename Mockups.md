@@ -45,9 +45,9 @@ She enters the homepage to see popular topics.
 
 ![](http://i.hizliresim.com/oENDMb.png)
 
-##Popular/Followed Tags
+She hates Trump so much that she decides to leave a comment on that topic. 
 
-![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/MOBILE/tags-mockup.PNG)
+![](http://i.hizliresim.com/B8bpqL.png)
 
 ##Search
 
