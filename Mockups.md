@@ -57,6 +57,9 @@ She then creates the tag and links Trump with USA.
 
 ![](http://i.hizliresim.com/nEN1g1.png)
 
+Now, homepage looks like this:
+
+![](http://i.hizliresim.com/VEz4XV.png)
 
 ![Edit Profile 1](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/MOBILE/mobile_mockup_profile1.png)
 
