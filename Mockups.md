@@ -47,7 +47,7 @@ She enters the homepage to see popular topics.
 
 She hates Trump so much that she decides to leave a comment on that topic. 
 
-![](http://i.hizliresim.com/B8bpqL.png)
+![](http://i.hizliresim.com/A3XRoq.png)
 
 ##Search
 
