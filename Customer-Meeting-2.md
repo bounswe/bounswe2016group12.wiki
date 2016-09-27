@@ -12,7 +12,7 @@ Alp Kındıroğlu's office (BM 27?)
 * Alp Kındıroğlu (the customer)
 
 # Objectives
-* Examine the revised [Requirements](project requirements) to verify their accuracy.
+* Examine the revised [project requirements](Requirements) to verify their accuracy.
 * Compare our visions on the final product to make sure that we are in accord.
 * To keep the communication fresh and strong.
 
