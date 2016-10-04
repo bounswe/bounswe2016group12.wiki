@@ -70,15 +70,15 @@ The system is a web and android crowdsourcing application to collect information
 
 ### 1.6. Viewing Requirements
 * `1.6.1.` A user shall be able to view topics.
-  * `1.6.1.1.` The topics shall be depicted with possibly connected geometric objects.
+  * `1.6.1.1.` The topics shall be represented as the nodes of a graph, possibly related to each other with edges.
   * `1.6.1.2.` A user shall be able to identify which topics are trending.
   * `1.6.1.3.` A user shall be able to view the topics related to the topics and the tags of relations in between.
     * `1.6.1.3.1.` There shall be a limit to the amount of related topics shown, rest being hidden.
-    * `1.6.1.3.2.` Hidden related topics shall reside on a dummy topic.
-      * `1.6.1.3.2.1.` Dummy topic shall have the name "..." and have no tag for its connection.
+    * `1.6.1.3.2.` Hidden related topics shall reside on a dummy node on the graph.
+      * `1.6.1.3.2.1.` Dummy topic shall have the name "..." and have no tag for the edge connecting it.
       * `1.6.1.3.2.2.` Dummy topic shall reveal the topics it contains in a list, when activated.
     * `1.6.1.4.` A user shall be able to change the sorting criteria of the topics in view.
-    * `1.6.1.5.` The priority of a topic according to the sorting criteria should be depicted with an increase in size.
+    * `1.6.1.5.` The priority of a topic according to the sorting criteria should be made clear to the user.
 * `1.6.2.` A user shall be able to view comments under topics.
   * `1.6.2.1.` A user shall be able to view the previous versions of any comment which has been edited.
   * `1.6.2.3.` A user shall be able to view the amount of upvotes/downvotes for a comment.
@@ -103,8 +103,7 @@ The system is a web and android crowdsourcing application to collect information
 * `1.8.3.` The system shall provide members the ability to vote for the offered changes on topics' titles.
 * `1.8.4.` The system shall replace the title of a topic with an offered one, under circumstances TBD.
 * `1.8.5.` The system shall provide a URL for every topic and comment.
-* `1.8.6.` The system shall provide a facility to share a topic or a comment via Facebook, Twitter and other social media platforms using its URL.
-* `1.8.7.` The system shall recommend a member topics that are relevant to the member's activity (i.e. contributions and content viewed).
+* `1.8.6.` The system shall recommend a member topics that are relevant to the member's activity (i.e. contributions and content viewed).
 
 ### 1.9. Post Requirements
 
