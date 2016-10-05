@@ -36,7 +36,7 @@ The system is a web and android crowdsourcing application to collect information
 * `1.1.1.` A user shall be able to sign up to the system with a valid email and a password they choose.
 * `1.1.2.` Members shall be able to log in to the system by providing their emails and their passwords.
 * `1.1.3.` A member shall be able to login with his/her social media account.
-* `1.1.4.` In the case of forgetting their passwords, members shall be able to recover their accounts by changing their passwords via their emails.
+* `1.1.4.` In the case of forgetting their passwords, members should be able to recover their accounts by changing their passwords via their emails.
 * `1.1.5.` A member shall be able to log off to protect account.
 
 ### 1.2. User Requirements
@@ -46,9 +46,9 @@ The system is a web and android crowdsourcing application to collect information
 * `1.2.2.` Member Requirements
   * `1.2.2.1.` A member shall have a profile.
     * `1.2.2.1.1.` A member shall be able to add information about him/herself into the his/her user profile.
-    * `1.2.2.1.2.` A member shall be able to have profile photo with a size limit.
+    * `1.2.2.1.2.` A member should be able to have profile photo with a size limit.
     * `1.2.2.1.3.` A member shall be able to edit information on his/her user profile page.
-    * `1.2.2.1.4.` A member shall be able to entitle himself/herself with one of their professions/degrees they have.
+    * `1.2.2.1.4.` A member should be able to entitle himself/herself with one of their professions/degrees they have.
   * `1.2.2.2.` A member shall be able to delete his/her account.
   * `1.2.2.3.` A member shall be able to report inappropriate posts.
   * `1.2.2.4.` A member shall be able to follow other members.
@@ -57,9 +57,9 @@ The system is a web and android crowdsourcing application to collect information
   * `1.2.2.7.` A member shall be able to add relations between topics.
 
 ### 1.3. Search Requirements
-* `1.3.1.` The system shall provide a search box.
+* `1.3.1.` The system shall allow the user to search content.
 * `1.3.2.` User shall be able to search among topics or tags.
-* `1.3.3.` Search results shall include semantically relevant results.
+* `1.3.3.` Search results shall prioritize semantically relevant results.
 * `1.3.4.` Search results shall be sorted according to relevancy.
 
 ### 1.4. Rating System Requirements
