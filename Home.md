@@ -41,7 +41,8 @@ This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://
  * [Meeting 8 (27.09.2016)](https://github.com/bounswe/bounswe2016group12/wiki/Meeting-8)
  * [Customer Meeting 2 (27.09.2016)](Customer-Meeting-2)
  * [Meeting 9 (03.10.2016)](Meeting-9)
- * [Meeting 10 (TBD)](Meeting-10)
+ * [Customer Meeting 3 (06.10.2016)](Customer-Meeting-3)
+ * [Meeting 10 (10.10.2016)](Meeting-10)
 
 
 ## Peer Review
