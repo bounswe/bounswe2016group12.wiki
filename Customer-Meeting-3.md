@@ -2,7 +2,7 @@
 06 October 2016
 
 # Time
-14:00 - 15:00
+14:20 - 15:00
 
 # Location
 BM A2
@@ -17,7 +17,9 @@ BM A2
 * İsmail Enes Yılmaz
 
 # Objectives
-TBD
+* Reconsider the requirements with the customer, Alp Kındıroğlu:
+  * Reconsider [`1.9.3.2.`](Requirements#19-post-requirements), on whether a user should really label tags in both direction. Shouldn't the user be able to make a relation in just one direction without it's counterpart?
+  * Discuss about what a "tag" is within the context of our project.
 
 # Conclusions
 TBD
