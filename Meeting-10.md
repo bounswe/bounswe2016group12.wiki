@@ -1,11 +1,11 @@
 # Date
-TBD
+10 October 2016
 
 # Time
-TBD
+17:00 - TBD
 
 # Location
-TBD
+BM Lobby, Boğaziçi University
 
 # In Attendance
 TBD
