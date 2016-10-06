@@ -4,9 +4,9 @@ The system is a web and android crowdsourcing application to collect information
 # Glossary
 * **Android device:** Device that runs Android OS.
 * **Android OS:** [Android  (Operating System)](https://en.wikipedia.org/wiki/Android_(operating_system))
-* **Comment:** An opinion or information written under a topic.
-* **Content:** Text and links to audio or video related to a topic.
-* **Contribution:** A topic, a comment or a relationship between topics that is introduced by a member.
+* **Comment:** Ideally, an opinion or information written under a topic, possibly enriched with links to audio or video related to the topic. Practically, any text written under a topic, possibly along with links to audio or video.
+* **Content:** Used as a synonym to *comment*.
+* **Contribution:** A topic, a comment, a relationship between topics or a tag for a topic that is introduced by a member.
 * **Downvote/Upvote:** Expressing a negative/positive feedback about a contribution.
 * **Graphical User Interface:** An interface provided to users which enables interaction with the system.
 * **GUI:** Acronym for "Graphical User Interface".
@@ -15,7 +15,7 @@ The system is a web and android crowdsourcing application to collect information
 * **Member:** A user that is registered to the system.
 * **MTBF:** Acronym for "Mean Time Between Failure".
 * **Owner:** The member that introduced the contribution.
-* **Post:** The content which has been submitted.
+* **Post:** The comment which has been submitted.
 * **Post schema:** Collection of one or more comments, answers and related posts in a special GUI about a specific post.
 * **Relevant:** Closely related in semantics.
 * **Relevancy:** An abstract measure for being relevant.
