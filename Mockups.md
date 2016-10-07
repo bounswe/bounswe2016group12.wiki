@@ -62,5 +62,5 @@ Now, homepage looks like this:
 ![](http://i.hizliresim.com/VEz4XV.png)
 
 Profile Page
-![]
-(https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/MOBILE/profile-mockup.png)
+
+![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/MOBILE/profile-mockup.png)
