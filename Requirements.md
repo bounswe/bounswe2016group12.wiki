@@ -7,7 +7,6 @@ The system is a web and android crowdsourcing application to collect information
 * **Comment:** Ideally, an opinion or information written under a topic, possibly enriched with links to audio or video related to the topic. Practically, any text written under a topic, possibly along with links to audio or video.
 * **Content:** Used as a synonym to *comment*.
 * **Contribution:** A topic, a comment, a relationship between topics or a tag for a topic that is introduced by a member.
-* **Downvote/Upvote:** Expressing a negative/positive feedback about a contribution.
 * **Graphical User Interface:** An interface provided to users which enables interaction with the system.
 * **GUI:** Acronym for "Graphical User Interface".
 * **Internet browser:** A software that retrieves and presents a website, allowing its user to navigate through hyperlinks across the World Wide Web.
@@ -22,11 +21,15 @@ The system is a web and android crowdsourcing application to collect information
 * **Requirements:** Testable and verifiable assets of a software, which are necessary for the software to be minimally complete.
 * **Sign up:** Act of providing and submitting the requested information for getting registered as a member.
 * **System:** A complex with multiple interacting parts, e.g. a software product with multiple components.
-* **Tag:** A title for the relationship between two distinct topics.
+* **Tag:** Refers to the *semantic tag*.
+  * **Plain tag:** A generic label for a topic.
+  * **Semantic tag** is a tag with its semantic context attached to it, allowing it to be disambiguated from the other semantic tags that share the same label.
 * **TBD:** Acronym for "To Be Discussed" or "To Be Determined".
 * **Topic:** A title for a semantic entity.
-* **Upvote/Downvote:** Expressing a positive/negative feedback about a contribution.
 * **User:** A person or a piece of code (i.e. web crawlers) that interacts this system.
+* **Vote:** Expressing a positive/negative feedback about a contribution.
+  * **Upvote:** A positive vote.
+  * **Downvote:** A negative vote.
 * **Web server:** A computer which accepts HTTP/HTTPS requests and replies to them with HTML documents, etc.
 
 # Requirements
