@@ -5,9 +5,11 @@ From now on we must apply some rules on source control to keep things tidied up.
 We have 4 main topics: Backend, Mobile, Web , Wiki
 
 * All commit messages must have a prefix with the topics listed above. Available prefixes are;
-For example: Backend - Database updated with new field 'Responses'
-             Wiki - Mobile profile mockup added.
-             Web - Profile page created and basic functionality implemented.
+
+For example:
+  * Backend - Database updated with new field
+  * Wiki - Mobile profile mockup added.
+  * Web - Profile page created and basic functionality implemented.
 
 * There will be 4 folders with the topics above and a 352 folder for old things.
 
