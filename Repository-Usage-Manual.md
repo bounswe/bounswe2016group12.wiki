@@ -13,7 +13,7 @@ For example: Backend - Database updated with new field 'Responses'
 
 * Each folder has its own project and related files inside it.
 
-* We will use Android Studio for Mobile, PyCharm for Backend and PhpStorm for Web Page. ( I will create the initial projects after Meeting #11, then we start to rock :)
+* We will use Android Studio for Mobile, PyCharm for Backend and PhpStorm for Web Page. ( I will create the initial projects after Meeting #10, then we start to rock :)
 
 * Each issue must have a branch with its code. Branch names are like: I-45, I-57, I-101 (I for Issue)
 
