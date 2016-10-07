@@ -43,7 +43,7 @@ The system is a web and android crowdsourcing application to collect information
 * `1.1.5.` A member shall be able to log off to protect account.
 
 ### 1.2. User Requirements
-* `1.2.1.` Guest User Requirements 
+* `1.2.1.` Guest User Requirements
   * `1.2.1.1.` A guest user shall be able to read topics and comments.
   * `1.2.1.2.` A guest user shall be able to view content based on language.
 * `1.2.2.` Member Requirements
@@ -57,7 +57,6 @@ The system is a web and android crowdsourcing application to collect information
   * `1.2.2.4.` A member shall be able to follow other members.
   * `1.2.2.5.` A member shall be able to follow tags.
   * `1.2.2.6.` A member shall be able to follow topics.
-  * `1.2.2.7.` A member shall be able to add relations between topics.
 
 ### 1.3. Search Requirements
 * `1.3.1.` The system shall allow the user to search content.
@@ -66,7 +65,8 @@ The system is a web and android crowdsourcing application to collect information
 * `1.3.4.` Search results shall be sorted according to relevancy.
 
 ### 1.4. Rating System Requirements
-* `1.4.1.` The system shall allow members to upvote/downvote a post.
+* `1.4.1.` The system shall allow members to upvote/downvote a comment.
+* `1.4.2.` The system should allow members to upvote/downvote a relation.
 
 ### 1.5. Language Requirements
 * `1.5.1.` The system shall have a different subdomain for each language.
@@ -75,10 +75,10 @@ The system is a web and android crowdsourcing application to collect information
 * `1.6.1.` A user shall be able to view topics.
   * `1.6.1.1.` The topics shall be represented as the nodes of a graph, possibly related to each other with edges.
   * `1.6.1.2.` A user shall be able to identify which topics are trending.
-  * `1.6.1.3.` A user shall be able to view the topics related to the topics and the tags of relations in between.
+  * `1.6.1.3.` A user shall be able to view the topics related to the topics and the relations in between.
     * `1.6.1.3.1.` There shall be a limit to the amount of related topics shown, rest being hidden.
     * `1.6.1.3.2.` Hidden related topics shall reside on a dummy node on the graph.
-      * `1.6.1.3.2.1.` Dummy topic shall have the name "..." and have no tag for the edge connecting it.
+      * `1.6.1.3.2.1.` Dummy topic shall have an appropriate name making its purpose clear.
       * `1.6.1.3.2.2.` Dummy topic shall reveal the topics it contains in a list, when activated.
     * `1.6.1.4.` A user shall be able to change the sorting criteria of the topics in view.
     * `1.6.1.5.` The priority of a topic according to the sorting criteria should be made clear to the user.
@@ -90,7 +90,7 @@ The system is a web and android crowdsourcing application to collect information
   * `1.6.3.1.` A member shall see trending posts in feed.
   * `1.6.3.2.` A member shall be able to navigate to a specific topic on his/her feed.
   * `1.6.3.3.` A member shall see the recent contributions of the members he/she followed in his feed.
-  * `1.6.3.4.` A member shall see the recent relations that bear the tags he/she followed in his feed.
+  * `1.6.3.4.` A member shall see the recent topics that bear the tags he/she followed in his feed.
 
 ### 1.7. Notification Requirements
 * `1.7.1.` A member should be able to get notifications on phone for updates on his/her feed.
@@ -103,19 +103,23 @@ The system is a web and android crowdsourcing application to collect information
 ### 1.8. System Requirements
 * `1.8.1.` The system shall provide members the ability to edit their comments.
 * `1.8.2.` The system shall provide members the ability to offer changes on topics' titles.
-* `1.8.3.` The system shall provide members the ability to vote for the offered changes on topics' titles.
-* `1.8.4.` The system shall replace the title of a topic with an offered one, under circumstances TBD.
-* `1.8.5.` The system shall provide a URL for every topic and comment.
-* `1.8.6.` The system shall recommend a member topics that are relevant to the member's activity (i.e. contributions and content viewed).
+  * `1.8.2.1.` The system shall provide members the ability to vote for the offered changes on topics' titles.
+  * `1.8.2.2.` The system shall replace the title of a topic with an offered one, under circumstances TBD.
+* `1.8.3.` The system shall provide a URL for every topic and comment.
+* `1.8.4.` The system shall recommend a member topics that are relevant to the member's activity (i.e. contributions and content viewed).
 
 ### 1.9. Post Requirements
 
 * `1.9.1.` The system shall allow a member to create a topic.
 * `1.9.2.` The system shall allow a member to make a comment under a topic with a content.
-* `1.9.3.` The system shall allow a member to relate a topic with another topic.
-  * `1.9.3.1.` The system shall require the member to specify whether the relation is symmetric or not.
-  * `1.9.3.2.` The system shall require the member to specify a tag for the relation if it's symmetric, specify a tag for each direction if it's not.
-  * `1.9.3.3.` The system shall allow the member to introduce multiple relationships between the same pair of topics.
+* `1.9.3.` The system shall allow a member to add a tag for a topic.
+  * `1.9.3.1.` The system shall offer the member the available semantic context for the plain tag the user types down.
+  * `1.9.3.2.` The system shall require the member to select one from the semantic context offers.
+  * `1.9.3.3.` The specified semantic tag shall be added to the topic.
+* `1.9.4.` The system shall allow a member to relate a topic with another topic.
+  * `1.9.4.1.` The system shall require the member to specify whether the relation is symmetric or not.
+  * `1.9.4.2.` The system shall require the member to specify a name for the relation.
+  * `1.9.4.3.` The system shall allow the member to introduce multiple relationships between the same pair of topics.
 
 ## 2. Non-Functional Requirements
 
