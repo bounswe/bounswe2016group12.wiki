@@ -21,9 +21,9 @@ The system is a web and android crowdsourcing application to collect information
 * **Requirements:** Testable and verifiable assets of a software, which are necessary for the software to be minimally complete.
 * **Sign up:** Act of providing and submitting the requested information for getting registered as a member.
 * **System:** A complex with multiple interacting parts, e.g. a software product with multiple components.
-* **Tag:** Refers to the *semantic tag*.
+* **Tag:** Refer to the *semantic tag*.
   * **Plain tag:** A generic label for a topic.
-  * **Semantic tag** is a tag with its semantic context attached to it, allowing it to be disambiguated from the other semantic tags that share the same label.
+  * **Semantic tag** is a *tag* with its semantic context attached to it, allowing it to be disambiguated from the other semantic tags that share the same label.
 * **TBD:** Acronym for "To Be Discussed" or "To Be Determined".
 * **Topic:** A title for a semantic entity.
 * **User:** A person or a piece of code (i.e. web crawlers) that interacts this system.
