@@ -16,6 +16,7 @@ TBD
   * Discuss good places we can use and empty-times of ourselves. (Bringing schedules might be useful.)
 * Discuss what a "Post schema" is, found in the glossary.
 * Discuss terms in [Respositroy Usage Manual](https://github.com/bounswe/bounswe2016group12/wiki/Repository-Usage-Manual) . It is very crucial to discuss these things before beginning.
+* Prepare an initial version of the database schema, which we shall discuss upon and improve in the following weeks.
 
 # Conclusions
 TBD
