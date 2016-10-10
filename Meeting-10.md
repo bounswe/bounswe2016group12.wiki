@@ -26,12 +26,11 @@ BM Lobby, Boğaziçi University
 * Discuss Project Plan and Milestones in detail.
 
 # Conclusions
-
-*Project keywords like topic, tag , semantic tag , post are understood by all group members.
+* Project keywords like topic, tag, semantic tag, post are understood by all group members.
 * Teams are decided
-    * Backend : Ahmet, Kayahan
-    * Frontend : İrem, Enes, Utkan, Esma
-    * Mobile : Furkan , Ezgi
+    * Backend: Ahmet, Kayahan
+    * Frontend: İrem, Enes, Utkan, Esma
+    * Mobile: Furkan, Ezgi
 * An initial plan of database schema was discussed and Ahmet and Furkan will meet on Tuesday at 17:00 to plan database schemas more detailed.
 * Utkan is assigned for generating the project plan.
 * There will be meeting titled as "Github usage on our project" on Friday at 17:00.
