@@ -2,13 +2,19 @@
 10 October 2016
 
 # Time
-17:00 - TBD
+17:00 - 18:00
 
 # Location
 BM Lobby, Boğaziçi University
 
 # In Attendance
-TBD
+- Ahmet Ercan Tekden
+- Furkan Erdem Perşembe
+- Esma Özelbaş
+- Mehmet Utkan Gezer
+- Kayahan Taşyaran
+- İsmail Enes Yılmaz
+- İrem Zöğ
 
 # Objectives
 * Decide the development groups. Every one should assigned in one of the groups: Mobile, Web , Backend. (A poll will be useful for understanding ambitions)
