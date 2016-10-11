@@ -1,7 +1,7 @@
 #Database Schema
 
-Yellow : Integer
-Red : Varchar
+Yellow : Integer,
+Red : Varchar,
 Green : Datetime
 
 
