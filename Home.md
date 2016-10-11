@@ -18,6 +18,7 @@ This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://
  * [Project Tutorial](https://github.com/bounswe/bounswe2016group12/wiki/Project-Tutorial)
  * [Test Plan] (https://github.com/bounswe/bounswe2016group12/wiki/Test-Plans)
  * [Assignment 6 Group Home Page](https://github.com/bounswe/bounswe2016group12/wiki/Assignment-6-Group-Home-Page)
+ * [Database Schema](Database-Schema)
 
 ## Group Members
  * [Ahmet Ercan Tekden](https://github.com/bounswe/bounswe2016group12/wiki/Ahmet-Ercan-Tekden)
@@ -43,7 +44,6 @@ This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://
  * [Meeting 9 (03.10.2016)](Meeting-9)
  * [Customer Meeting 3 (06.10.2016)](Customer-Meeting-3)
  * [Meeting 10 (10.10.2016)](Meeting-10)
- * [Database Schema](Database-Schema)
 
 
 ## Peer Review
