@@ -7,7 +7,7 @@
 # Location
 TBD
 
-# Invited vs. In Attendance
+# Expected vs. In Attendance
 * [ ] [Ahmet Ercan Tekden](Ahmet-Ercan-Tekden)
 * [ ] [Furkan Erdem Perşembe](Furkan-Erdem-Perşembe)
 * [ ] [Esma Özelbaş](Esma-Özelbaş)
