@@ -9,13 +9,13 @@ TBD
 
 # Invited vs. In Attendance
 * [ ] [Ahmet Ercan Tekden](Ahmet-Ercan-Tekden)
-* [ ] [Furkan Erdem Perşembe](Furkan-Erdem-Per%C5%9Fembe)
+* [ ] [Furkan Erdem Perşembe](Furkan-Erdem-Perşembe)
 * [ ] [Esma Özelbaş](Esma-Özelbaş)
 * [ ] [Mehmet Utkan Gezer](Mehmet-Utkan-Gezer)
-* [ ] [Kayahan Taşyaran](Kayahan-Ta%C5%9Fyaran)
+* [ ] [Kayahan Taşyaran](Kayahan-Taşyaran)
 * [ ] [Ezgi Tekdemir](Ezgi-Tekdemir)
-* [ ] [İsmail Enes Yılmaz](%C4%B0smail-Enes-Y%C4%B1lmaz)
-* [ ] [İrem Zöğ](%C4%B0rem-Z%C3%B6%C4%9F)
+* [ ] [İsmail Enes Yılmaz](İsmail-Enes-Yılmaz)
+* [ ] [İrem Zöğ](İrem-Zöğ)
 
 # Objectives
 * To share all we know about on how to use Git, to ensure that we all are confident in using it:
