@@ -7,8 +7,15 @@ TBD
 # Location
 TBD
 
-# In Attendance
-TBD
+# Invited vs. In Attendance
+* [ ] [Ahmet Ercan Tekden](Ahmet-Ercan-Tekden)
+* [ ] [Furkan Erdem Perşembe](Furkan-Erdem-Perşembe)
+* [ ] [Esma Özelbaş](Esma-Özelbaş)
+* [ ] [Mehmet Utkan Gezer](Mehmet-Utkan-Gezer)
+* [ ] [Kayahan Taşyaran](Kayahan-Taşyaran)
+* [ ] [Ezgi Tekdemir](Ezgi-Tekdemir)
+* [ ] [İsmail Enes Yılmaz](İsmail-Enes-Yılmaz)
+* [ ] [İrem Zöğ](İrem-Zöğ)
 
 # Objectives
 * Discuss admins in the system. Is it neccesary? How to implement?
