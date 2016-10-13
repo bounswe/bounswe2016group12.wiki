@@ -1,5 +1,5 @@
 # Date
-8 October 2016
+11 October 2016
 
 # Time
 17:00 - 18:00
