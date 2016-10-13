@@ -15,7 +15,6 @@ TBD
 
 # Objectives
 * To meet and share ideas.
-* 
 
 # Conclusions
 TBD
