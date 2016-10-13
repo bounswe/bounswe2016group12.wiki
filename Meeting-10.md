@@ -8,14 +8,14 @@
 BM Lobby, Boğaziçi University
 
 # Expected vs. In Attendance
-* [+] [Ahmet Ercan Tekden](Ahmet-Ercan-Tekden)
-* [+] [Furkan Erdem Perşembe](Furkan-Erdem-Perşembe)
-* [+] [Esma Özelbaş](Esma-Özelbaş)
-* [+] [Mehmet Utkan Gezer](Mehmet-Utkan-Gezer)
-* [+] [Kayahan Taşyaran](Kayahan-Taşyaran)
+* [x] [Ahmet Ercan Tekden](Ahmet-Ercan-Tekden)
+* [x] [Furkan Erdem Perşembe](Furkan-Erdem-Perşembe)
+* [x] [Esma Özelbaş](Esma-Özelbaş)
+* [x] [Mehmet Utkan Gezer](Mehmet-Utkan-Gezer)
+* [x] [Kayahan Taşyaran](Kayahan-Taşyaran)
 * [ ] [Ezgi Tekdemir](Ezgi-Tekdemir)
-* [+] [İsmail Enes Yılmaz](İsmail-Enes-Yılmaz)
-* [+] [İrem Zöğ](İrem-Zöğ)
+* [x] [İsmail Enes Yılmaz](İsmail-Enes-Yılmaz)
+* [x] [İrem Zöğ](İrem-Zöğ)
 
 # Objectives
 * Decide the development groups. Every one should assigned in one of the groups: Mobile, Web , Backend. (A poll will be useful for understanding ambitions)
