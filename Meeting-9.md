@@ -10,7 +10,7 @@ BM Lobby, Boğaziçi University
 # Expected vs. In Attendance
 * [x] [Ahmet Ercan Tekden](Ahmet-Ercan-Tekden)
 * [x] [Furkan Erdem Perşembe](Furkan-Erdem-Perşembe)
-* [ ] *[Esma Özelbaş](Esma-Özelbaş)*
+* [ ] [Esma Özelbaş](Esma-Özelbaş)*
 * [x] [Mehmet Utkan Gezer](Mehmet-Utkan-Gezer)
 * [x] [Kayahan Taşyaran](Kayahan-Taşyaran)
 * [ ] [Ezgi Tekdemir](Ezgi-Tekdemir)
