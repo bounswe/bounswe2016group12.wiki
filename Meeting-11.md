@@ -1,11 +1,11 @@
 # Date
-TBD
+17 October 2016
 
 # Time
-TBD
+17:00 - TBD
 
 # Location
-TBD
+BM Lobby, Bogazici University
 
 # Expected vs. In Attendance
 * [ ] [Ahmet Ercan Tekden](Ahmet-Ercan-Tekden)
