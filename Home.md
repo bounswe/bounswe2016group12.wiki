@@ -51,7 +51,7 @@ This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://
  * [Meeting 9 (03.10.2016)](Meeting-9)
  * [Customer Meeting 3 (06.10.2016)](Customer-Meeting-3)
  * [Meeting 10 (10.10.2016)](Meeting-10)
- * [Database Meeting (11.10.2016](Database-Meeting)
+ * [Database Meeting (11.10.2016)](Database-Meeting)
  * [Android Meeting 1 (14.10.2016)](Android-Meeting-1)
  * [Git Meeting (14.10.2016)](Git-Meeting)
  * [Frontend Meeting 1 (14.10.2016)](Frontend Meeting 1)
