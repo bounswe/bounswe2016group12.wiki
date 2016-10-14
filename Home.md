@@ -34,7 +34,6 @@ This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://
 ## Group Meetings
 
 ### Preliminary Meetings
-
  * [Meeting 1  (16.02.2016)](https://github.com/bounswe/bounswe2016group12/wiki/Meeting-%231)
  * [Meeting 2  (23.02.2016)](https://github.com/bounswe/bounswe2016group12/wiki/Meeting-%232---23.02.2016)
  * [Meeting 3  (03.03.2016)](https://github.com/bounswe/bounswe2016group12/wiki/Meeting-3-(03.03.2016))
@@ -45,17 +44,20 @@ This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://
  * [Meeting 7 (05.04.2016)](https://github.com/bounswe/bounswe2016group12/wiki/Meeting-7)
 
 ### Meetings In-production
-
  * [Meeting 8 (27.09.2016)](Meeting-8)
- * [Customer Meeting 2 (27.09.2016)](Customer-Meeting-2)
  * [Meeting 9 (03.10.2016)](Meeting-9)
- * [Customer Meeting 3 (06.10.2016)](Customer-Meeting-3)
  * [Meeting 10 (10.10.2016)](Meeting-10)
+ * [Git Meeting (14.10.2016)](Git-Meeting)
+ * [Meeting 11 (17.10.2016)](Meeting-11)
+
+#### within Sub-groups
  * [Database Meeting (11.10.2016)](Database-Meeting)
  * [Android Meeting 1 (14.10.2016)](Android-Meeting-1)
- * [Git Meeting (14.10.2016)](Git-Meeting)
  * [Frontend Meeting 1 (14.10.2016)](Frontend Meeting 1)
- * [Meeting 11 (17.10.2016)](Meeting-11)
+
+#### with Customer
+ * [Customer Meeting 2 (27.09.2016)](Customer-Meeting-2)
+ * [Customer Meeting 3 (06.10.2016)](Customer-Meeting-3)
 
 ## Peer Review
  * [Peer Review for Group 8](https://github.com/bounswe/bounswe2016group12/wiki/Peer-Review-Group-8)
