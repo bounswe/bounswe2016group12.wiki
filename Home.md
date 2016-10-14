@@ -46,9 +46,9 @@ This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://
  * [Meeting 10 (10.10.2016)](Meeting-10)
  * [Database Meeting (11.10.2016](Database-Meeting)
  * [Meeting 11 (TBD)](Meeting-11)
+ * [Android Meeting 1 (14.10.2016)](Android-Meeting-1)
  * [Git Meeting (14.10.2016)](Git-Meeting)
  * [Frontend Meeting 1 (14.10.2016)](Frontend Meeting 1)
- * [Android Meeting 1 (14.10.2016)](Android-Meeting-1)
 
 ## Peer Review
  * [Peer Review for Group 8](https://github.com/bounswe/bounswe2016group12/wiki/Peer-Review-Group-8)
