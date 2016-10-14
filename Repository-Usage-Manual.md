@@ -38,6 +38,7 @@ We have 4 main topics: Backend, Mobile, Web , Wiki
 * Write a brief description of what you did and open pull request, and inform group members to check it.
 * If the pull request has comments after review and they have to be handled. Go to "I-104" branch again and make the changes and commit and push.
 * Then enter the pull request page, you will see a button "Update pull request" , click on it.
+* After succesfull Merge you can delete branch "I-104" and close and move the issue into Done tab.
 
 ### Checking the Pull Request
 * Review the code and if you want a change ,put a comment by using the plus sign appears when your mouse is on the line.
