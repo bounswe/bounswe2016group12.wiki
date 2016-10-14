@@ -7,6 +7,9 @@ The system is a web and android crowdsourcing application to collect information
 * **Comment:** Ideally, an opinion or information written under a topic, possibly enriched with links to audio or video related to the topic. Practically, any text written under a topic, possibly along with links to audio or video.
 * **Content:** Used as a synonym to *comment*.
 * **Contribution:** A topic, a comment, a relationship between topics or a tag for a topic that is introduced by a member.
+* **Crowd:** A large number of items gathered too close, leaving no space for the content to breathe. An issue to be handled.
+  * **Topic-crowd:** Happens when a large number of topics are related to the topic-in-focus.
+  * **Relation-crowd:** Happens when there are too many different relations in between two topics.
 * **Graphical User Interface:** An interface provided to users which enables interaction with the system.
 * **GUI:** Acronym for "Graphical User Interface".
 * **Internet browser:** A software that retrieves and presents a website, allowing its user to navigate through hyperlinks across the World Wide Web.
