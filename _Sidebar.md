@@ -1,19 +1,4 @@
-# About
-
-This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://piazza.com/boun.edu.tr/spring2016/cmpe352/home).
-
-> #### New Stuff!
-> * Project:
->   * [Database Schema](Database-Schema)
->   * [Repository Usage Manual](Repository-Usage-Manual)
-> 
-> * Group Meetings:
->   * [Android Meeting 1 (October 14)](Android-Meeting-1)
->   * [Git Meeting (October 14)](Git-Meeting)
->   * [Frontend Meeting 1 (October 14)](Frontend Meeting 1)
->   * [Meeting 11 (October 17, expected)](Meeting-11)
- 
-## Project
+### Project
 * [Assignment 6 Group Home Page](Assignment-6-Group-Home-Page)
 * [Communication Plan] (Communication-Plan)
 * [Database Schema](Database-Schema)
@@ -32,7 +17,7 @@ This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://
 * [Repository Usage Manual](Repository-Usage-Manual)
 * [Test Plan] (Test-Plans)
 
-## Group Members
+### Group Members
 * [Ahmet Ercan Tekden](Ahmet-Ercan-Tekden)
 * [Esma Özelbaş](Esma-Özelbaş)
 * [Ezgi Tekdemir](Ezgi-Tekdemir)
@@ -42,8 +27,8 @@ This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://
 * [Kayahan Taşyaran](Kayahan-Taşyaran)
 * [Mehmet Utkan Gezer](Mehmet-Utkan-Gezer)
 
-## Group Meetings (all in 2016)
-### Preliminary Meetings
+### Group Meetings (all in 2016)
+#### Preliminary Meetings
 * [Meeting 1 (February 16)](Meeting-%231)
 * [Meeting 2 (February 23)](Meeting-%232---23.02.2016)
 * [Meeting 3 (March 03)](Meeting-3-(03.03.2016))
@@ -53,41 +38,32 @@ This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://
 * [Customer Meeting 1 (March 31)](Customer-Meeting-1)
 * [Meeting 7 (April 05)](Meeting-7)
 
-### Meetings In-production
+#### Meetings In-production
 * [Meeting 8 (September 27)](Meeting-8)
 * [Meeting 9 (October 03)](Meeting-9)
 * [Meeting 10 (October 10)](Meeting-10)
 * [Git Meeting (October 14)](Git-Meeting)
 * [Meeting 11 (October 17, expected)](Meeting-11)
 
-#### within Sub-groups
+##### within Sub-groups
 * [Database Meeting (October 11)](Database-Meeting)
 * [Android Meeting 1 (October 14)](Android-Meeting-1)
 * [Frontend Meeting 1 (October 14)](Frontend Meeting 1)
 
-#### with Customer
+##### with Customer
 * [Customer Meeting 2 (September 27)](Customer-Meeting-2)
 * [Customer Meeting 3 (October 06)](Customer-Meeting-3)
 
-## Peer Review
+### Peer Review
 * [Peer Review for Group 8](Peer-Review-Group-8)
 
-## About Github
+### About Github
 * [Issue System](Issue-System)
 * [Version Control System](Version-Control-System)
 
-## Team working, communication, lifecycles
+### Team working, communication, lifecycles
 * [Example of good teamwork :)](https://www.youtube.com/watch?v=GbbQjwLpRXw)
 * [Good and bad teamwork practices](https://www.youtube.com/watch?v=fUXdrl9ch_Q)
 * [The power of teamwork](https://www.youtube.com/watch?v=Pxf6EtskpRs&index=1&list=PLJtw61qZ4J7vWkGjhJOER4Iyr00tddrmU)
 * [Five Dysfunctions of a team](Five-Dysfunctions-of-a-team)
 * [Scrum and Scrum Techniques](Scrum-and-Scrum-Techniques)
-
-## User Story Guides
-* https://www.mountaingoatsoftware.com/agile/user-stories
-* http://www.agilemodeling.com/artifacts/userStory.htm
-* https://en.wikipedia.org/wiki/User_story
-* https://help.rallydev.com/writing-great-user-story
-* http://guide.agilealliance.org/guide/user-stories.html
-* https://www.youtube.com/watch?v=LGeDZmrWwsw
-* https://www.youtube.com/watch?v=yux26dR2s_c
