@@ -34,6 +34,7 @@ Group Meetings
 * [Meeting 9 (03.10.2016)](Meeting-9)
 * [Meeting 10 (10.10.2016)](Meeting-10)
 * [Meeting 11 (TBD)](Meeting-11)
+* [Android Meeting 1 (14.10.2016)](Android-Meeting-1)
 * [Git Meeting (14.10.2016)](Git-Meeting)
 * [Frontend Meeting 1 (14.10.2016)](Frontend Meeting 1)
 
