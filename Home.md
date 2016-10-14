@@ -2,16 +2,16 @@
 
 This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://piazza.com/boun.edu.tr/spring2016/cmpe352/home).
 
-### New Stuff
-#### Project
-* [Database Schema](Database-Schema)
-* [Repository Usage Manual](Repository-Usage-Manual)
-
-#### Group Meetings
-* [Android Meeting 1 (October 14)](Android-Meeting-1)
-* [Git Meeting (October 14)](Git-Meeting)
-* [Frontend Meeting 1 (October 14)](Frontend Meeting 1)
-* [Meeting 11 (October 17, expected)](Meeting-11)
+> ### New Stuff!
+> #### Project
+> * [Database Schema](Database-Schema)
+> * [Repository Usage Manual](Repository-Usage-Manual)
+> 
+> #### Group Meetings
+> * [Android Meeting 1 (October 14)](Android-Meeting-1)
+> * [Git Meeting (October 14)](Git-Meeting)
+> * [Frontend Meeting 1 (October 14)](Frontend Meeting 1)
+> * [Meeting 11 (October 17, expected)](Meeting-11)
  
 ## Project
 * [Assignment 6 Group Home Page](Assignment-6-Group-Home-Page)
