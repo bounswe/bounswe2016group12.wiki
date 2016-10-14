@@ -1,4 +1,4 @@
-Project
+# Project
 * [Project Description] (https://github.com/bounswe/bounswe2016group12/wiki/Project-Description)
 * [Features, Themes] (https://github.com/bounswe/bounswe2016group12/wiki/Features,-Themes)
 * [User Stories] (https://github.com/bounswe/bounswe2016group12/wiki/User-Stories)
