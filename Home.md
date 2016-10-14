@@ -32,6 +32,7 @@ This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://
  * [İrem Zöğ](https://github.com/bounswe/bounswe2016group12/wiki/%C4%B0rem-Z%C3%B6%C4%9F)
 
 ## Group Meetings
+
  * [Meeting 1  (16.02.2016)](https://github.com/bounswe/bounswe2016group12/wiki/Meeting-%231)
  * [Meeting 2  (23.02.2016)](https://github.com/bounswe/bounswe2016group12/wiki/Meeting-%232---23.02.2016)
  * [Meeting 3  (03.03.2016)](https://github.com/bounswe/bounswe2016group12/wiki/Meeting-3-(03.03.2016))
@@ -40,6 +41,9 @@ This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://
  * [Meeting 6 (28.03.2016)](https://github.com/bounswe/bounswe2016group12/wiki/Meeting-6)
  * [Customer Meeting 1 (31.03.2016)](https://github.com/bounswe/bounswe2016group12/wiki/Customer-Meeting-1)
  * [Meeting 7 (05.04.2016)](https://github.com/bounswe/bounswe2016group12/wiki/Meeting-7)
+
+---
+
  * [Meeting 8 (27.09.2016)](https://github.com/bounswe/bounswe2016group12/wiki/Meeting-8)
  * [Customer Meeting 2 (27.09.2016)](Customer-Meeting-2)
  * [Meeting 9 (03.10.2016)](Meeting-9)
