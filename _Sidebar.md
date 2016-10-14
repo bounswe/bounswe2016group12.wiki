@@ -33,11 +33,13 @@ Group Meetings
 * [Meeting 8 (26.09.2016)](https://github.com/bounswe/bounswe2016group12/wiki/Meeting-8)
 * [Meeting 9 (03.10.2016)](Meeting-9)
 * [Meeting 10 (10.10.2016)](Meeting-10)
-* [Meeting 11 (TBD)](Meeting-11)
-* [Android Meeting 1 (14.10.2016)](Android-Meeting-1)
 * [Git Meeting (14.10.2016)](Git-Meeting)
-* [Frontend Meeting 1 (14.10.2016)](Frontend Meeting 1)
+* [Meeting 11 (17.10.2016)](Meeting-11)
 
+Sub-group Meetings
+* [Database Meeting (11.10.2016)](Database-Meeting)
+* [Android Meeting 1 (14.10.2016)](Android-Meeting-1)
+* [Frontend Meeting 1 (14.10.2016)](Frontend Meeting 1)
 
 Customer Meetings
 * [Customer Meeting 1 (31.03.2016)](https://github.com/bounswe/bounswe2016group12/wiki/Customer-Meeting-1)
