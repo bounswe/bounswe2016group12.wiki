@@ -19,7 +19,7 @@ This is a 352/451 course project of group12 of year 2016 at [CMPE@BOUN](https://
  * [Test Plan] (https://github.com/bounswe/bounswe2016group12/wiki/Test-Plans)
  * [Assignment 6 Group Home Page](https://github.com/bounswe/bounswe2016group12/wiki/Assignment-6-Group-Home-Page)
  * [Database Schema](Database-Schema)
-
+ * [Repository Usage Manual](Repository-Usage-Manual)
 ## Group Members
  * [Ahmet Ercan Tekden](https://github.com/bounswe/bounswe2016group12/wiki/Ahmet-Ercan-Tekden)
  * [Furkan Erdem Perşembe](https://github.com/bounswe/bounswe2016group12/wiki/Furkan-Erdem-Per%C5%9Fembe)
