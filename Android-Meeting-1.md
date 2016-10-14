@@ -5,11 +5,11 @@
 15:15 - 17:00
 
 # Location
-TBD
+BM Lounge
 
 # Expected vs. In Attendance
-* [ ] [Furkan Erdem Perşembe](Furkan-Erdem-Perşembe)
-* [ ] [Ezgi Tekdemir](Ezgi-Tekdemir)
+* [x] [Furkan Erdem Perşembe](Furkan-Erdem-Perşembe)
+* [x] [Ezgi Tekdemir](Ezgi-Tekdemir)
 
 
 # Objectives
@@ -17,4 +17,5 @@ TBD
 * Share the duties of next week.
 
 # Conclusions
-TBD
+* Mock-Ups are discussed and an update is required.
+* Android Activities structured and connections are shown on paper.
