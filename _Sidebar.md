@@ -51,8 +51,8 @@ within Sub-groups:
 * [Frontend Meeting 1 (Oct 14)](Frontend Meeting 1)
 
 with Customer:
-* [Customer Meeting 2 (September 27)](Customer-Meeting-2)
-* [Customer Meeting 3 (October 06)](Customer-Meeting-3)
+* [Customer Meeting 2 (Sep 27)](Customer-Meeting-2)
+* [Customer Meeting 3 (Oct 06)](Customer-Meeting-3)
 
 ### Peer Review
 * [Peer Review for Group 8](Peer-Review-Group-8)
