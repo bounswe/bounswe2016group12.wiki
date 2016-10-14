@@ -28,31 +28,31 @@
 * [Mehmet Utkan Gezer](Mehmet-Utkan-Gezer)
 
 ### Group Meetings (all in 2016)
-* Preliminary Meetings:
-  * [Meeting 1 (February 16)](Meeting-%231)
-  * [Meeting 2 (February 23)](Meeting-%232---23.02.2016)
-  * [Meeting 3 (March 03)](Meeting-3-(03.03.2016))
-  * [Meeting 4 (March 08)](Meeting-4)
-  * [Meeting 5 (March 14)](Meeting-5)
-  * [Meeting 6 (March 28)](Meeting-6)
-  * [Customer Meeting 1 (March 31)](Customer-Meeting-1)
-  * [Meeting 7 (April 05)](Meeting-7)
+Preliminary Meetings:
+* [Meeting 1 (February 16)](Meeting-%231)
+* [Meeting 2 (February 23)](Meeting-%232---23.02.2016)
+* [Meeting 3 (March 03)](Meeting-3-(03.03.2016))
+* [Meeting 4 (March 08)](Meeting-4)
+* [Meeting 5 (March 14)](Meeting-5)
+* [Meeting 6 (March 28)](Meeting-6)
+* [Customer Meeting 1 (March 31)](Customer-Meeting-1)
+* [Meeting 7 (April 05)](Meeting-7)
 
-* Meetings In-production:
-  * [Meeting 8 (September 27)](Meeting-8)
-  * [Meeting 9 (October 03)](Meeting-9)
-  * [Meeting 10 (October 10)](Meeting-10)
-  * [Git Meeting (October 14)](Git-Meeting)
-  * [Meeting 11 (October 17, expected)](Meeting-11)
+Meetings In-production:
+* [Meeting 8 (September 27)](Meeting-8)
+* [Meeting 9 (October 03)](Meeting-9)
+* [Meeting 10 (October 10)](Meeting-10)
+* [Git Meeting (October 14)](Git-Meeting)
+* [Meeting 11 (October 17, expected)](Meeting-11)
 
-  * within Sub-groups:
-    * [Database Meeting (October 11)](Database-Meeting)
-    * [Android Meeting 1 (October 14)](Android-Meeting-1)
-    * [Frontend Meeting 1 (October 14)](Frontend Meeting 1)
+within Sub-groups:
+* [Database Meeting (October 11)](Database-Meeting)
+* [Android Meeting 1 (October 14)](Android-Meeting-1)
+* [Frontend Meeting 1 (October 14)](Frontend Meeting 1)
 
-  * with Customer:
-    * [Customer Meeting 2 (September 27)](Customer-Meeting-2)
-    * [Customer Meeting 3 (October 06)](Customer-Meeting-3)
+with Customer:
+* [Customer Meeting 2 (September 27)](Customer-Meeting-2)
+* [Customer Meeting 3 (October 06)](Customer-Meeting-3)
 
 ### Peer Review
 * [Peer Review for Group 8](Peer-Review-Group-8)
