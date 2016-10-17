@@ -80,7 +80,6 @@ This is the 352/451 course project of Group 12 of year 2016 at [CMPE@BOUN](https
 ## Team working, communication, lifecycles
 * [Example of good teamwork :)](https://www.youtube.com/watch?v=GbbQjwLpRXw)
 * [Good and bad teamwork practices](https://www.youtube.com/watch?v=fUXdrl9ch_Q)
-* [The power of teamwork](https://www.youtube.com/watch?v=Pxf6EtskpRs&index=1&list=PLJtw61qZ4J7vWkGjhJOER4Iyr00tddrmU)
 * [Five Dysfunctions of a team](Five-Dysfunctions-of-a-team)
 * [Scrum and Scrum Techniques](Scrum-and-Scrum-Techniques)
 
