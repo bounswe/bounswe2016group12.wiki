@@ -60,12 +60,12 @@ This is the 352/451 course project of Group 12 of year 2016 at [CMPE@BOUN](https
 * [Git Meeting (October 14)](Git-Meeting)
 * [Meeting 11 (October 17, expected)](Meeting-11)
 
-### within Sub-groups
+### Meetings within Sub-groups
 * [Database Meeting (October 11)](Database-Meeting)
 * [Android Meeting 1 (October 14)](Android-Meeting-1)
 * [Frontend Meeting 1 (October 14)](Frontend Meeting 1)
 
-### with Customer
+### Meetings with the Customer
 * [Customer Meeting 2 (September 27)](Customer-Meeting-2)
 * [Customer Meeting 3 (October 06)](Customer-Meeting-3)
 
