@@ -8,6 +8,7 @@
 * [Features, Themes] (Features,-Themes)
 * [Mock-Ups](Mockups)
 * [Personas] (Personas)
+* [Plan](Project-Plan)
 * [Responsibility Assignment Matrix](RAM)
 * [Requirements](Requirements)
 * [Use Cases] (Use-Cases)
