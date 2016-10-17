@@ -2,12 +2,12 @@
 * [Assignment 6 Group Home Page](Assignment-6-Group-Home-Page)
 * [Communication Plan] (Communication-Plan)
 * [Database Schema](Database-Schema)
+* [Description] (Project-Description)
 * [Diagrams] (Diagrams)
 * [Domain Analysis] (Domain-Analysis)
 * [Features, Themes] (Features,-Themes)
 * [Mock-Ups](Mockups)
 * [Personas] (Personas)
-* [Project Description] (Project-Description)
 * [Responsibility Assignment Matrix](RAM)
 * [Requirements](Requirements)
 * [Use Cases] (Use-Cases)
@@ -54,14 +54,15 @@ with Customer:
 * [Customer Meeting 2 (Sep 27)](Customer-Meeting-2)
 * [Customer Meeting 3 (Oct 06)](Customer-Meeting-3)
 
-### Peer Review
-* [Peer Review for Group 8](Peer-Review-Group-8)
-
-### About Github
+### Miscellaneous
+About Github:
 * [Issue System](Issue-System)
 * [Version Control System](Version-Control-System)
 
-### Team working, communication, lifecycles
+Peer Review:
+* [Peer Review for Group 8](Peer-Review-Group-8)
+
+Team working, communication, lifecycles:
 * [Example of good teamwork :)](https://www.youtube.com/watch?v=GbbQjwLpRXw)
 * [Good and bad teamwork practices](https://www.youtube.com/watch?v=fUXdrl9ch_Q)
 * [The power of teamwork](https://www.youtube.com/watch?v=Pxf6EtskpRs&index=1&list=PLJtw61qZ4J7vWkGjhJOER4Iyr00tddrmU)
