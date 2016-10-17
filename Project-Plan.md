@@ -5,17 +5,17 @@ Here's the link to the most up-to-date version of our plan: [https://app.ganttpr
 
 # Exported PDFs and Images (Updated on October 17, TBD)
 ## The whole plan
-TODO
+> TODO
 
 ## The plan in parts
 ### Database and User & Member (Oct 15 - Oct 23)
-TODO
+> TODO
 
 ### Contribution (Oct 23 - Oct 31)
-TODO
+> TODO
 
 ### Reporting and Rating (Nov 1 - Nov 4)
-TODO
+> TODO
 
 ### Sorting (Nov 3 - Nov 9)
-TODO
+> TODO
