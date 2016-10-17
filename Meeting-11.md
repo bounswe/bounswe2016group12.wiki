@@ -2,7 +2,7 @@
 17 October 2016
 
 # Time
-17:00 - TBD
+17:00 - 19:00
 
 # Location
 BM Lobby, Bogazici University
@@ -24,4 +24,17 @@ BM Lobby, Bogazici University
 * [Project plan](Project-Plan) is to be reviewed.
 
 # Conclusions
+- Skipped the discussion of the admins.
+- Discussed over the Database Schema, decided that the following revisions are necessary:
+  - Terminology in the [Requirements Glossary](https://github.com/bounswe/bounswe2016group12/wiki/Requirements#glossary) must be followed.
+  - Versions for a comment shall be kept via introduction of two new types; `commentversion` and `comment_commentversion`. `commentversion` will essentially be what `comment` currently is. Other one will relate comments with their versions, and will keep a boolean to indicate whether the commentversion-in-question is the latest revision.
+  - `relation` type needs an `is_symmetric` boolean, to ease the frontend job.
+  - `user` type needs a field for its provided e-mail.
+  - Comments (not their versions, comments themselves) have to get related with the owning users.
+- Enes agreed on becoming a member of the Android team, provided that he'll receive help from the more experienced.
+- Review of the project is delayed, in favor of the preparation of the presentation.
 
+### on the Presentation (about Mockups and Scenarios)
+- Ezgi and Utkan will be the ones on the stage for the presentation.
+- The rest of the team members will stand by the walls on the side, ready to take a step forward to provide answers for the questions from the customer.
+- To be continued...
