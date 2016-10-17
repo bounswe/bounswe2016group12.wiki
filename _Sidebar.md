@@ -17,7 +17,7 @@
 * [Repository Usage Manual](Repository-Usage-Manual)
 * [Test Plan] (Test-Plans)
 
-### Group Members
+### Members
 * [Ahmet Ercan Tekden](Ahmet-Ercan-Tekden)
 * [Esma Özelbaş](Esma-Özelbaş)
 * [Ezgi Tekdemir](Ezgi-Tekdemir)
@@ -27,7 +27,7 @@
 * [Kayahan Taşyaran](Kayahan-Taşyaran)
 * [Mehmet Utkan Gezer](Mehmet-Utkan-Gezer)
 
-### Group Meetings (all in 2016)
+### Meetings (all in 2016)
 Preliminary Meetings:
 * [Meeting 1 (Feb 16)](Meeting-%231)
 * [Meeting 2 (Feb 23)](Meeting-%232---23.02.2016)
