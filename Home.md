@@ -5,6 +5,7 @@ This is the 352/451 course project of Group 12 of year 2016 at [CMPE@BOUN](https
 > #### New Stuff!
 > * Project:
 >   * [Database Schema](Database-Schema)
+>   * [Plan](Project-Plan)
 >   * [Repository Usage Manual](Repository-Usage-Manual)
 > 
 > * Group Meetings:
@@ -23,6 +24,7 @@ This is the 352/451 course project of Group 12 of year 2016 at [CMPE@BOUN](https
 * [Features, Themes] (Features,-Themes)
 * [Mock-Ups](Mockups)
 * [Personas] (Personas)
+* [Plan](Project-Plan)
 * [Responsibility Assignment Matrix](RAM)
 * [Requirements](Requirements)
 * [Use Cases] (Use-Cases)
