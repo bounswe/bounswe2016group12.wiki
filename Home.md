@@ -32,7 +32,7 @@ This is the 352/451 course project of Group 12 of year 2016 at [CMPE@BOUN](https
 * [Repository Usage Manual](Repository-Usage-Manual)
 * [Test Plan] (Test-Plans)
 
-# Group Members
+# Members
 * [Ahmet Ercan Tekden](Ahmet-Ercan-Tekden)
 * [Esma Özelbaş](Esma-Özelbaş)
 * [Ezgi Tekdemir](Ezgi-Tekdemir)
@@ -42,7 +42,7 @@ This is the 352/451 course project of Group 12 of year 2016 at [CMPE@BOUN](https
 * [Kayahan Taşyaran](Kayahan-Taşyaran)
 * [Mehmet Utkan Gezer](Mehmet-Utkan-Gezer)
 
-# Group Meetings (all in 2016)
+# Meetings (all in 2016)
 ## Preliminary Meetings
 * [Meeting 1 (February 16)](Meeting-%231)
 * [Meeting 2 (February 23)](Meeting-%232---23.02.2016)
