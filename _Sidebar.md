@@ -1,4 +1,4 @@
-## Project
+### Project
 * [Assignment 6 Group Home Page](Assignment-6-Group-Home-Page)
 * [Communication Plan] (Communication-Plan)
 * [Database Schema](Database-Schema)
@@ -17,7 +17,7 @@
 * [Repository Usage Manual](Repository-Usage-Manual)
 * [Test Plan] (Test-Plans)
 
-## Members
+### Members
 * [Ahmet Ercan Tekden](Ahmet-Ercan-Tekden)
 * [Esma Özelbaş](Esma-Özelbaş)
 * [Ezgi Tekdemir](Ezgi-Tekdemir)
@@ -27,7 +27,7 @@
 * [Kayahan Taşyaran](Kayahan-Taşyaran)
 * [Mehmet Utkan Gezer](Mehmet-Utkan-Gezer)
 
-## Meetings (all in 2016)
+### Meetings (all in 2016)
 Preliminary Meetings:
 * [Meeting 1 (Feb 16)](Meeting-%231)
 * [Meeting 2 (Feb 23)](Meeting-%232---23.02.2016)
@@ -54,7 +54,7 @@ with Customer:
 * [Customer Meeting 2 (Sep 27)](Customer-Meeting-2)
 * [Customer Meeting 3 (Oct 06)](Customer-Meeting-3)
 
-## Miscellaneous
+### Miscellaneous
 About Github:
 * [Issue System](Issue-System)
 * [Version Control System](Version-Control-System)
