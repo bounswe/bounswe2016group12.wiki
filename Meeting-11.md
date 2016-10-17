@@ -8,14 +8,14 @@
 BM Lobby, Bogazici University
 
 # Expected vs. In Attendance
-* [ ] [Ahmet Ercan Tekden](Ahmet-Ercan-Tekden)
+* [x] [Ahmet Ercan Tekden](Ahmet-Ercan-Tekden)
 * [ ] [Furkan Erdem Perşembe](Furkan-Erdem-Perşembe)
-* [ ] [Esma Özelbaş](Esma-Özelbaş)
-* [ ] [Mehmet Utkan Gezer](Mehmet-Utkan-Gezer)
-* [ ] [Kayahan Taşyaran](Kayahan-Taşyaran)
-* [ ] [Ezgi Tekdemir](Ezgi-Tekdemir)
-* [ ] [İsmail Enes Yılmaz](İsmail-Enes-Yılmaz)
-* [ ] [İrem Zöğ](İrem-Zöğ)
+* [x] [Esma Özelbaş](Esma-Özelbaş)
+* [x] [Mehmet Utkan Gezer](Mehmet-Utkan-Gezer)
+* [x] [Kayahan Taşyaran](Kayahan-Taşyaran)
+* [x] [Ezgi Tekdemir](Ezgi-Tekdemir)
+* [x] [İsmail Enes Yılmaz](İsmail-Enes-Yılmaz)
+* [x] [İrem Zöğ](İrem-Zöğ)
 
 # Objectives
 * Discuss admins in the system. Is it neccesary? How to implement?
@@ -24,4 +24,4 @@ BM Lobby, Bogazici University
 * [Project plan](Project-Plan) is to be reviewed.
 
 # Conclusions
-TBD
+
