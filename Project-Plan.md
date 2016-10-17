@@ -7,6 +7,9 @@ Here's the link to the most up-to-date version of our plan: [https://app.ganttpr
 ## The whole plan
 > TODO
 
+## The workload distribution
+> TODO
+
 ## The plan in parts
 ### Database and User & Member (Oct 15 - Oct 23)
 > TODO
