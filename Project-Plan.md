@@ -3,8 +3,7 @@ We have used the nifty tool at [GanttPro](www.ganttpro.com) to prepare our proje
 ## View-only link to the original plan (recommended)
 Here's the link to the most up-to-date version of our plan: [https://app.ganttpro.com/shared/token/sometoken](https://app.ganttpro.com/shared/token/60502db37a2eda07662d1217b8d12dbf8f9c3f6053b848ccb592be5974625739)
 
-## Exported PDFs and Images
-*Updated on October 17, 4pm*
+## Exported PDFs and Images (Updated on October 17, TBD)
 ### The whole plan
 TODO
 
