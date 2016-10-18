@@ -37,5 +37,3 @@ BM Lobby, Bogazici University
 ### on the Presentation (about Mockups and Scenarios)
 - Ezgi and Utkan will be the ones on the stage for the presentation.
 - Enes and İrem will be the ones keeping their eyes on the customers. They shall try to figure how the customer feels throughout the presentation, and keep the track of their mood with respect to what is being explained at that moment.
-- 
-- 
