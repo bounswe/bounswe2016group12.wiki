@@ -13,6 +13,8 @@ This is the 352/451 course project of Group 12 of year 2016 at [CMPE@BOUN](https
 >   * [Git Meeting (October 14)](Git-Meeting)
 >   * [Frontend Meeting 1 (October 14)](Frontend Meeting 1)
 >   * [Meeting 11 (October 17, expected)](Meeting-11)
+> * Milestones:
+>   * [Milestone Report 1 (October 20)] (Milestone-Report-1)
  
 ## Project
 * [Assignment 6 Group Home Page](Assignment-6-Group-Home-Page)
@@ -70,6 +72,9 @@ This is the 352/451 course project of Group 12 of year 2016 at [CMPE@BOUN](https
 #### with the Customer
 * [Customer Meeting 2 (September 27)](Customer-Meeting-2)
 * [Customer Meeting 3 (October 06)](Customer-Meeting-3)
+
+## Milestone Reports
+* [Milestone 1 (October 20)](Milestone-Report-1)
 
 # Miscellaneous
 ## About Github
