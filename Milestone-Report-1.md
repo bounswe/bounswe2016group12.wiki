@@ -43,7 +43,8 @@
 
 ### Tools and Technologies
 
-*
+* Android Studio will be used for android development.
+* PyCharm will be used for web and back-end development.
 
 ### Customer Alignment
 
