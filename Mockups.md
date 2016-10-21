@@ -62,11 +62,51 @@ Now that he voted for it, the suckless comment has a +10 bonus, too. 91 + 10 bei
 
 In the end, having learned about that, he probably will just stay away from Linux, because it apparently won't save him from the spies.
 
-## Brief look at the Profile
+## Brief look at the Profile, checking comment history
 
-By clicking on his name on the top left corner, he reaches to his profile.
+Something that we all do frequently, is to check our inbox, and look for the updates in our profile. By clicking on his name on the top left corner, he reaches to his profile.
 
-![In profile](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/WEB/Profile%20View(Linux%20Distributions)/15%20In%20systemd%20voted%20suckless.png)
+![In profile](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/WEB/Profile%20View/01%20In%20profile.png)
+
+It looks like a topic, and it actually really just is. He notes the following slight differences:
+
+- No red dot to the left of the topic's name, which was there to mark and follow a topic. (He cannot follow himself.)
+- The title of the topic is his username, and his name is written next to it.
+- He can delete and move tags, while he could only add.
+- There are 3 tabs on top of the comments: Comments, Marks (missing there) and Likes.
+- His plus one is actually a plus five here.
+- The points a comment has is blue instead of red, if he votes for it.
+
+He remembers that first comment, but he doesn't remember that "Great!" at the end. Strange, he thought that he has an exceptional attention to details. Could he really be wrong?
+
+Then he notices the clock sign right below the marked +5 of that comment. He then finds out that this post has a history and is now in relief. He clicks on that to check the history to make extra sure.
+
+![Edit history](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/WEB/Profile%20View/02%20Edit%20history.png)
+
+A nice dimmed background brings the focus to the edit history. There he sees the 2 past versions of the comment. He also can see how many points that particular version had, right before getting edited to its next version. One thing he notices is that he voted for the second from below by checking out the colors of the points. *(What if the comment was not inside the profile, how would the user know about this then?)*
+
+He gets out from the history by clicking over the dimmed background, and then navigates to the Marks he made.
+
+![In profile marks](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/WEB/Profile%20View/03%20In%20profile%20marks.png)
+
+There he is immediately at the "comment" subsection of the Marks, since the latest activity he made was voting for a comment in systemd.
+
+## Check the name change offers for a topic, or even maybe offer one!
+
+Utkan is not so knowledgeable about systemd. In fact, he just learned about it! Still, he wonders what other names could have been offered for it by its contributors, so he brings his mouse over the systemd's title...
+
+![In systemd hover title](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/WEB/Rename%20Offer/02%20In%20systemd%20hover%20title.png)
+
+... to see that gorgeous feather and the underline, and then clicks on it to see the offers.
+
+![In systemd editing title](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/WEB/Rename%20Offer/03%20In%20systemd%20editing%20title.png)
+
+- systemd, 37 points
+- Systemd, 5 points
+- system d, 2 points
+- system-d, 1 point
+
+Nothing of interest. He notices the warning on the editing requirement, which he already knows about. One thing he can obtain from that screen, is that there had been 37 + 5 + 2 + 1 = 45 contributors to the topic which is called "systemd" now, because every contributor also implicitly votes for the title of its time.
 
 # Mobile Mockups
 
