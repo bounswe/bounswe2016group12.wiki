@@ -56,7 +56,7 @@ with Customer:
 * [Customer Meeting 2 (Sep 27)](Customer-Meeting-2)
 * [Customer Meeting 3 (Oct 06)](Customer-Meeting-3)
 
-## Milestones
+### Milestones
 * [Milestone Report 1 (Oct 20)](Milestone-Report-1)
 
 ### Miscellaneous
