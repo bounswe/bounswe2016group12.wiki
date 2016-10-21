@@ -59,10 +59,8 @@
 
 ## Brief Description of Next Milestone
 
-* Name: Milestone #2
-* Date: 28th Oct 2016
-* Objective:
-   -
-   -
+* Name: Unit Tests Milestone
+* Date: 27th Oct 2016
+* Objective: We are to prepare the unit tests for the individual units of our product by 27th of October, as per the customer request. We should come up with the documentation for the codes we write. And as always, update, keep up with the development we began.
 
 
