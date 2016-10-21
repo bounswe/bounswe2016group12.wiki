@@ -26,7 +26,7 @@ This is the 352/451 course project of Group 12 of year 2016 at [CMPE@BOUN](https
 * [Diagrams] (Diagrams)
 * [Domain Analysis] (Domain-Analysis)
 * [Features, Themes] (Features,-Themes)
-* [Mock-Ups](Mockups)
+* [Mockups](Mockups)
 * [Personas] (Personas)
 * [Plan](Project-Plan)
 * [Responsibility Assignment Matrix](RAM)
