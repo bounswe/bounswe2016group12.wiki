@@ -28,7 +28,7 @@
 
 ## Work and Deliverables
 
-* [Presentation](https://onedrive.live.com/view.aspx?resid=F523A79A138A493F!95144&ithint=file%2cpptx&app=PowerPoint&authkey=!AAA_49kU8GU0iS0)
+* [PowerPoint Presentation](https://onedrive.live.com/view.aspx?resid=F523A79A138A493F!95144&ithint=file%2cpptx&app=PowerPoint&authkey=!AAA_49kU8GU0iS0)
 * [Project Plan](https://app.ganttpro.com/shared/token/60502db37a2eda07662d1217b8d12dbf8f9c3f6053b848ccb592be5974625739#!/app/home)
 * [Requirements](https://github.com/bounswe/bounswe2016group12/wiki/Requirements)
 
