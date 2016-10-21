@@ -44,7 +44,8 @@ Meetings In-production:
 * [Meeting 9 (Oct 03)](Meeting-9)
 * [Meeting 10 (Oct 10)](Meeting-10)
 * [Git Meeting (Oct 14)](Git-Meeting)
-* [Meeting 11 (Oct 17, expected)](Meeting-11)
+* [Meeting 11 (Oct 17)](Meeting-11)
+* [Meeting 12 (Oct 24, expected)](Meeting-12)
 
 within Sub-groups:
 * [Database Meeting (Oct 11)](Database-Meeting)
