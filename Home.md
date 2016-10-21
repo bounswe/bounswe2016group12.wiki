@@ -12,7 +12,8 @@ This is the 352/451 course project of Group 12 of year 2016 at [CMPE@BOUN](https
 >   * [Android Meeting 1 (October 14)](Android-Meeting-1)
 >   * [Git Meeting (October 14)](Git-Meeting)
 >   * [Frontend Meeting 1 (October 14)](Frontend Meeting 1)
->   * [Meeting 11 (October 17, expected)](Meeting-11)
+>   * [Meeting 11 (October 17)](Meeting-11)
+>   * [Meeting 12 (October 24)](Meeting-12)
 >
 > * Milestones:
 >   * [Milestone Report 1 (October 20)] (Milestone-Report-1)
