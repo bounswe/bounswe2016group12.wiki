@@ -57,6 +57,12 @@
 * New requirement should be added for newly voted post shall be shown on the top of the page. 
 * All team members should know the details of the milestones. There should be milestones different than customer’s.
 
-## Next Milestone
+## Brief Description of Next Milestone
+
+* Name: Milestone #2
+* Date: 28th Oct 2016
+* Objective:
+   -
+   -
 
 
