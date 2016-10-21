@@ -6,7 +6,7 @@
 * [Diagrams] (Diagrams)
 * [Domain Analysis] (Domain-Analysis)
 * [Features, Themes] (Features,-Themes)
-* [Mock-Ups](Mockups)
+* [Mockups](Mockups)
 * [Personas] (Personas)
 * [Plan](Project-Plan)
 * [Responsibility Assignment Matrix](RAM)
