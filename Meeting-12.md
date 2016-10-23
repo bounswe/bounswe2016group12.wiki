@@ -19,5 +19,6 @@ BM Lobby, Bogazici University
 
 # Objectives
 * Milestones must be discussed in detail.
+* Android browse-only mod will be discussed.
 
 # Conclusions
