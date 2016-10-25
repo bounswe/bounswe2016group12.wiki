@@ -4,6 +4,9 @@
 
 Utkan, one of our group members, is the persona of our scenario. He's a University student, studying Computer Engineering, so he spends a remarkable amount of time with computers. He also happens to enjoy riding bicycle, and secretly (!) hates the cars and their proud drivers.
 
+##Furkan
+Furkan is a teenager, studying in a High School. He is the persona of Mobile Scenario. He played a lot of computer games until now, but he is bored of them. He wants something different in his life to enjoy.
+
 # Web Scenarios
 
 Utkan will be the hero of the following three scenarios.
@@ -108,32 +111,60 @@ Utkan is not so knowledgeable about systemd. In fact, he just learned about it! 
 
 Nothing of interest. He notices the warning on the editing requirement, which he already knows about. One thing he can obtain from that screen, is that there had been 37 + 5 + 2 + 1 = 45 contributors to the topic which is called "systemd" now, because every contributor also implicitly votes for the title of its time.
 
-# Mobile Mockups
+# Mobile Scenarios
 
-ezgineer, who is an active user of this app, enters her credentials to sign in. 
+## Looking Board Games
 
-![](http://i.hizliresim.com/yVp7q9.png)
+One day , Furkan  remembers his mum and dad are playing backgammon, and sometimes with their friends they playede rummikub. HE thought that are another games like that to play with his family. Then he started to search, he found numerous results, but everything is decoupled. He wants to only see the games together with some nice view. So he looks into Play Store and finds MEANCO.
 
-She enters the homepage to see popular topics. 
+![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/MOBILE/home.PNG)
 
-![](http://i.hizliresim.com/oENDMb.png)
+Since He is not a member he clicks on Sign Up and enter his credentials on the Sign-Up popup.
 
-She hates Trump so much that she decides to leave a comment on that topic. 
+![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/MOBILE/sign_up.PNG)
 
-![](http://i.hizliresim.com/A3XRoq.png)
 
-She enters the search page to see if the relation "the worst president of" exists so that she can link Trump and US with it. Unfortunately,it does not exist.
+After succesfull sign up his login information was created and system logs him in automatically and redirects him into Main Page.
 
-![](http://i.hizliresim.com/OEzQq0.png)
+![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/MOBILE/main_screen.PNG)
 
-She then creates the tag and links Trump with USA.
 
-![](http://i.hizliresim.com/nEN1g1.png)
+There are recent topics in the main page but he doesn't interested in them, so he click on search button.
 
-Now, homepage looks like this:
+![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/MOBILE/search_1.PNG)
 
-![](http://i.hizliresim.com/VEz4XV.png)
+Then he writes Board Games and make a search among topics.
 
-Profile Page
+![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/MOBILE/search_2.PNG)
 
-![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/MOBILE/profile-mockup.png)
+He clicks on Board Games and see the Zoomed-in view of the topic.
+
+![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/MOBILE/zoom_in.PNG)
+
+After clicking on the 3 dots below the screen , the view zooms out and he can see a more wide perspective of the topic.
+
+![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/MOBILE/zoom_out.PNG)
+
+Then he clicks on 3 dots below the screen to see a list of family related board games. It shows the list of the topics on same relation with a topic.
+
+![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/MOBILE/list.PNG)
+
+Then he goes back beacuse he wonders mind games.
+
+![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/MOBILE/zoom_out.PNG)
+
+He cliks on the relation Mind to see what are the other relations between Board Games and Mind Games.
+
+![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/MOBILE/relation.PNG)
+
+Then he clisk right arrow to see Mind Games in detail.
+
+![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/MOBILE/detail.PNG)
+
+After seeing the comments he decided to +1 the second comment. After voting it goes up with the doping point.
+
+![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/MOBILE/upvote.PNG)
+
+Then he finished his job and he click on the Profile button located in the top right corner of Main Screen.
+
+![](https://github.com/bounswe/bounswe2016group12/blob/master/WIKI/Mockups/MOBILE/profile.PNG)
