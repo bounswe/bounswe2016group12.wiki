@@ -6,14 +6,9 @@ This is the 352/451 course project of Group 12 of year 2016 at [CMPE@BOUN](https
 > * Project:
 >   * [Database Schema](Database-Schema)
 >   * [Plan](Project-Plan)
->   * [Repository Usage Manual](Repository-Usage-Manual)
 > 
 > * Meetings:
->   * [Android Meeting 1 (October 14)](Android-Meeting-1)
->   * [Git Meeting (October 14)](Git-Meeting)
->   * [Frontend Meeting 1 (October 14)](Frontend Meeting 1)
->   * [Meeting 11 (October 17)](Meeting-11)
->   * [Meeting 12 (October 24, expected)](Meeting-12)
+>   * [Meeting 12 (October 24, delayed)](Meeting-12)
 >
 > * Milestones:
 >   * [Milestone Report 1 (October 20)] (Milestone-Report-1)
@@ -65,7 +60,7 @@ This is the 352/451 course project of Group 12 of year 2016 at [CMPE@BOUN](https
 * [Meeting 10 (October 10)](Meeting-10)
 * [Git Meeting (October 14)](Git-Meeting)
 * [Meeting 11 (October 17)](Meeting-11)
-* [Meeting 12 (October 24, expected)](Meeting-12)
+* [Meeting 12 (October 24, delayed)](Meeting-12)
 
 #### within Sub-groups
 * [Database Meeting (October 11)](Database-Meeting)
