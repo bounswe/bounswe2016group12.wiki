@@ -1,5 +1,5 @@
 # Date
-24 October 2016
+24 October 2016 (delayed)
 
 # Time
 17:00 - 19:00
