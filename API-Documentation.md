@@ -1,18 +1,32 @@
-## Home
+## Home /
 
 ### GET /home
 Returns the homepage.
 
-### GET /home/login
+### GET /login
 Returns the login page.
 
-### GET /home/logout
+### GET /logout
 Logs out.
 
-### GET /home/signup
+### GET /signup
 Returns the signup page.
 
-## Profile
+## Profile /profile
 
 ### GET /profile/[userId]
 Retrieves the profile of the user with "userId".
+
+## Contributions /content
+
+### GET /content/t/[topicId]
+Return the topic with "topicId".
+
+### GET /content/u/[userId]
+Return the topics of the user with "userId".
+
+### GET /content/tag/[tagId]
+Return the topics that has the tag with "tagId".
+
+### GET /content/r/[relationshipId]
+Return the relationship with "relationshipId".
