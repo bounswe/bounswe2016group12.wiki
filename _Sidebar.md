@@ -2,6 +2,7 @@
 * [Assignment 6 Group Home Page](Assignment-6-Group-Home-Page)
 * [Communication Plan] (Communication-Plan)
 * [Database Schema](Database-Schema)
+* [API Documentation](API-Documentation)
 * [Description] (Project-Description)
 * [Diagrams] (Diagrams)
 * [Domain Analysis] (Domain-Analysis)
