@@ -30,3 +30,7 @@ Return the topics that has the tag with "tagId".
 
 ### GET /content/r/[relationshipId]
 Return the relationship with "relationshipId".
+
+## Account /account
+
+### POST /account/changePassword
