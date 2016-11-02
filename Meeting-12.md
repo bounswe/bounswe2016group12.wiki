@@ -1,5 +1,5 @@
 # Date
-24 October 2016 (delayed)
+31 October 2016 
 
 # Time
 17:00 - 19:00
@@ -8,17 +8,20 @@
 BM Lobby, Bogazici University
 
 # Expected vs. In Attendance
-* [ ] [Ahmet Ercan Tekden](Ahmet-Ercan-Tekden)
-* [ ] [Furkan Erdem Perşembe](Furkan-Erdem-Perşembe)
-* [ ] [Esma Özelbaş](Esma-Özelbaş)
-* [ ] [Mehmet Utkan Gezer](Mehmet-Utkan-Gezer)
-* [ ] [Kayahan Taşyaran](Kayahan-Taşyaran)
+* [x] [Ahmet Ercan Tekden](Ahmet-Ercan-Tekden)
+* [x] [Furkan Erdem Perşembe](Furkan-Erdem-Perşembe)
+* [x] [Esma Özelbaş](Esma-Özelbaş)
+* [x] [Mehmet Utkan Gezer](Mehmet-Utkan-Gezer)
+* [x] [Kayahan Taşyaran](Kayahan-Taşyaran)
 * [ ] [Ezgi Tekdemir](Ezgi-Tekdemir)
 * [ ] [İsmail Enes Yılmaz](İsmail-Enes-Yılmaz)
-* [ ] [İrem Zöğ](İrem-Zöğ)
+* [x] [İrem Zöğ](İrem-Zöğ)
 
 # Objectives
 * Milestones must be discussed in detail.
-* Android browse-only mod will be discussed.
 
 # Conclusions
+* Database schema will be updated
+   - Vote(int) and direction(boolean) will be added into Relation table in the database.
+   - User-Comment and User-Relation tables will be added to database.
+* Mysql usage with Django will be searched.
