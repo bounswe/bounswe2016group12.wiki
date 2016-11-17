@@ -8,9 +8,9 @@ This is the 352/451 course project of Group 12 of year 2016 at [CMPE@BOUN](https
 > * [Mockups](Mockups)
 > * [Plan](Project-Plan)
 
- 
+
 ## Project (A-Z)
-* [API Document](API-Document)
+* [API Document](API-Documentation)
 * [Communication Plan] (Communication-Plan)
 * [Database Schema](Database-Schema)
 * [Description] (Project-Description)
