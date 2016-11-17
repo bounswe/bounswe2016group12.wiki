@@ -2,22 +2,14 @@
 
 This is the 352/451 course project of Group 12 of year 2016 at [CMPE@BOUN](https://piazza.com/boun.edu.tr/spring2016/cmpe352/home).
 
-* [Old Assignments](https://github.com/bounswe/bounswe2016group12/wiki/Old-Assignments)
+> #### Quick links
+> * [Description] (Project-Description)
+> * [Requirements](Requirements)
+> * [Mockups](Mockups)
+> * [Plan](Project-Plan)
 
-> #### New Stuff!
-> * Project:
->   * [Database Schema](Database-Schema)
->   * [Plan](Project-Plan)
->   * [API Documentation](API-Documentation)
-> 
-> * Meetings:
->   * [Meeting 12 (October 24, delayed)](Meeting-12)
->
-> * Milestones:
->   * [Milestone Report 1 (October 20)] (Milestone-Report-1)
  
 ## Project
-* [Assignment 6 Group Home Page](Assignment-6-Group-Home-Page)
 * [Communication Plan] (Communication-Plan)
 * [Database Schema](Database-Schema)
 * [API Document](API-Document)
@@ -82,9 +74,6 @@ This is the 352/451 course project of Group 12 of year 2016 at [CMPE@BOUN](https
 ## About Github
 * [Issue System](Issue-System)
 * [Version Control System](Version-Control-System)
-
-## Peer Review
-* [Peer Review for Group 8](Peer-Review-Group-8)
 
 ## Team working, communication, lifecycles
 * [Example of good teamwork :)](https://www.youtube.com/watch?v=GbbQjwLpRXw)
