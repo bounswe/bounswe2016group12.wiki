@@ -2,11 +2,11 @@
 
 ### About Me
 
-I am a second year (currently in fourth semester) Computer Engineering student at Boğaziçi University.
+I am a junior Computer Engineering student at Boğaziçi University.
 
 ### Languages
 
-C++, Java 
+Android, C/C++, Java, Python  
 
 ### Contact Info
 
