@@ -34,3 +34,6 @@ Return the relationship with "relationshipId".
 ## Account /account
 
 ### POST /account/changePassword
+### POST /account/login
+### POST /account/signup
+
