@@ -69,3 +69,4 @@ This is the 352/451 course project of Group 12 of year 2016 at [CMPE@BOUN](https
 
 ## Milestone Reports
 * [Milestone 1 (October 20)](Milestone-Report-1)
+* [Milestone 2 (November 17)](Milestone-Report-2)
