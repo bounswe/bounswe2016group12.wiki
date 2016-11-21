@@ -58,6 +58,7 @@ with Customer:
 
 ### Milestones
 * [Milestone Report 1 (Oct 20)](Milestone-Report-1)
+* [Milestone Report 2 (Nov 17)](Milestone-Report-2)
 
 
 ### [General references](general_references)
