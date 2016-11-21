@@ -36,8 +36,8 @@
 
 ### How well the objectives were met
 
-* Features for initial demo are prepared.
-* A requirement update is necessary.
+* Features and tasks for initial demo are prepared.
+
 
 ### Customer Alignment
 
