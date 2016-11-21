@@ -47,6 +47,6 @@
 
 * Name: One Week After Initial Demo
 * Date: 24th Nov 2016
-* Objective: Fixing and improving incomplete parts of project which we cannot represent such as frontend - backend connection.
+* Objective: Fixing and improving incomplete parts of project which we could not demonstrate in demo such as frontend - backend connection.
 
 
