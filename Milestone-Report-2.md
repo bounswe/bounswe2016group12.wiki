@@ -43,11 +43,6 @@
 
 * Since we have not taken any feedback from customer yet, this part will be empty for now.
 
-## Actions
-
-* New requirement should be added for newly voted post shall be shown on the top of the page. 
-* All team members should know the details of the milestones. There should be milestones different than customer’s.
-
 ## Brief Description of Next Milestone
 
 * Name: One Week After Initial Demo
