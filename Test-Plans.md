@@ -4,30 +4,6 @@
 
 | Property             | Value |
 | -------------------- | ----- |
-| Test Priority        | High/Medium/Low |
-| Module Name          | Authorization |
-| Test Title           | Signing up with a valid email and password |
-| Purpose              | To test if a user will be able to sign up with a valid email and password. |
-| Designer             | Utkan Gezer |
-| Design Date          | 23.03.2016 |
-| Related Requirements | 1.1.1. |
-
-#### Preconditions
-None
-
-#### Steps to take
-
-| Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
-| :------: | ----------- | ---- | --------------- | ------------- | :---: |
-| 1 | <ol><li>Navigate to the sign-up page.</ol> | | <ol><li>Registration form with an email and a password field should appear.<li>Form should be submittable.</ol> | | |
-| 2 | <ol><li>Enter a random valid email address. May use the following: [Comparing E-mail Address Validating Regular Expressions](https://fightingforalostcause.net/content/misc/2006/compare-email-regex.php)<li>Enter a random valid password. Specifications are TBD.<li>Submit the form.</ol> | <ol><li>Email address<li>Password</ol>| <ol><li>Form should get accepted.<li>Account should get created and should be ready to get activated.</ol> | | |
-
-## TC #02
-
-#### Metadata
-
-| Property             | Value |
-| -------------------- | ----- |
 | Test Priority        | ... |
 | Module Name          | Authorization |
 | Test Title           | Logging in with credentials |
