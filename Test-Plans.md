@@ -8,9 +8,6 @@
 | Module Name          | Privileges |
 | Test Title           | Viewing questions and answers as a guest |
 | Purpose              | To test if a guest user can view the questions and answers |
-| Designer             | Utkan Gezer |
-| Design Date          | 24.03.2016 |
-| Related Requirements | 1.2.1.1. |
 
 #### Preconditions
 * User should __not__ be logged in.
@@ -27,13 +24,9 @@
 
 | Property             | Value |
 | -------------------- | ----- |
-| Test Priority        | ... |
 | Module Name          | Privileges |
 | Test Title           | Viewing URLs as a guest |
 | Purpose              | To test if a guest user can view the URL |
-| Designer             | Utkan Gezer |
-| Design Date          | 24.03.2016 |
-| Related Requirements | 1.2.1.2. |
 
 #### Preconditions
 * User should __not__ be logged in.
@@ -54,13 +47,10 @@
 
 | Property             | Value |
 | -------------------- | ----- |
-| Test Priority        | ... |
 | Module Name          | Privileges |
 | Test Title           | Viewing multimedia as a guest |
 | Purpose              | To test if a guest user can view the multimedia content |
-| Designer             | Utkan Gezer |
-| Design Date          | 24.03.2016 |
-| Related Requirements | 1.2.1.2. |
+
 
 #### Preconditions
 * User should __not__ be logged in.
@@ -75,13 +65,10 @@
 
 | Property             | Value |
 | -------------------- | ----- |
-| Test Priority        | ... |
 | Module Name          | Privileges |
 | Test Title           | Viewing the trending topics as a guest |
 | Purpose              | To test if a guest user can view the trending topics |
-| Designer             | Utkan Gezer |
-| Design Date          | 24.03.2016 |
-| Related Requirements | 1.2.1.3. |
+
 
 #### Preconditions
 * User should __not__ be logged in.
@@ -95,13 +82,9 @@
 
 | Property             | Value |
 | -------------------- | ----- |
-| Test Priority        | ... |
 | Module Name          | Privileges |
 | Test Title           | Reporting a post to be inappropriate as a member |
 | Purpose              | To test if a member user can report a post to be inappropriate |
-| Designer             | Utkan Gezer |
-| Design Date          | 24.03.2016 |
-| Related Requirements | 1.2.2.1. |
 
 #### Preconditions
 * User should be logged in.
@@ -118,13 +101,10 @@
 
 | Property             | Value |
 | -------------------- | ----- |
-| Test Priority        | ... |
 | Module Name          | Privileges |
 | Test Title           | Providing personal information as a member |
 | Purpose              | To test if a member user can provide their personal information on their profile page |
-| Designer             | Utkan Gezer |
-| Design Date          | 24.03.2016 |
-| Related Requirements | 1.2.2.2. and 1.2.2.4. |
+
 
 #### Preconditions
 * User should be logged in.
@@ -140,13 +120,9 @@
 
 | Property             | Value |
 | -------------------- | ----- |
-| Test Priority        | ... |
 | Module Name          | Privileges |
 | Test Title           | Providing a profile picture as a member |
 | Purpose              | To test if a member user can provide a picture for their profile |
-| Designer             | Utkan Gezer |
-| Design Date          | 24.03.2016 |
-| Related Requirements | 1.2.2.3. |
 
 #### Preconditions
 * User should be logged in.
@@ -159,27 +135,6 @@
 | 3 | <ol><li>Provide a new profile picture.</ol> | | <ol><li>The dialog form should now be submittable.</ol> | | |
 | 4 | <ol><li>Submit the dialog form.</ol> | | <ol><li>The profile page of the user should appear with the new profile picture.</ol> | | |
 
-## TC #12
-
-| Property             | Value |
-| -------------------- | ----- |
-| Test Priority        | ... |
-| Module Name          | Privileges |
-| Test Title           | Member deleting their account |
-| Purpose              | To test if a member user can delete their account |
-| Designer             | Utkan Gezer |
-| Design Date          | 24.03.2016 |
-| Related Requirements | 1.2.2.5. |
-
-#### Preconditions
-* User should be logged in.
-
-#### Steps to take
-| Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
-| :------: | ----------- | ---- | --------------- | ------------- | :---: |
-| 1 | <ol><li>Navigate to the account's control panel.</ol> | | <ol><li>The control panel of the user's account should appear.<li>There should be a facility to delete the account.</ol> | | |
-| 2 | <ol><li>Use the facility to delete the account.</ol> | | <ol><li>A dialog of confirmation should appear.</ol> | | |
-| 3 | <ol><li>Confirm the deletion request.</ol> | | <ol><li>The user should now be logged out and redirected to the homepage.</ol> | | |
 
 ## TC #13
 
@@ -337,15 +292,10 @@ None
 
 | Property             | Value |
 | -------------------- | ----- |
-| Test Priority        | Medium |
 | Module Name          | Answers |
 | Test Title           | Answering with materials other than sentences |
 | Purpose              | To guarantee that user can answer with materials posted questions. |
-| Designer             | Kayahan Tasyaran |
-| Design Date          | 26.04.2016 |
-| Reviewer             | Ezgi Tekdemir |
-| Review Date          | 19.05.2016 |
-| Related Requirements | 1.10.7, 1.10.8, 1.10.9 and 1.10.10 |
+
 
 #### Preconditions
 * User must be logged in
@@ -367,15 +317,9 @@ None
 
 | Property             | Value |
 | -------------------- | ----- |
-| Test Priority        | Medium |
 | Module Name          | Server |
 | Test Title           | Server Reliability Check |
 | Purpose              | To guarantee that server is up and MTBF is low. |
-| Designer             | Ahmet Ercan Tekden |
-| Design Date          | 27.04.2016 |
-| Reviewer             | Ezgi Tekdemir |
-| Review Date          | 19.05.2016 |
-| Related Requirements | 2.4.1 and 2.4.2 |
 
 #### Preconditions
 * Server must be up.
