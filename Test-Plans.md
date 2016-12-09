@@ -4,7 +4,6 @@
 
 | Property             | Value |
 | -------------------- | ----- |
-| Test Priority        | ... |
 | Module Name          | Privileges |
 | Test Title           | Viewing questions and answers as a guest |
 | Purpose              | To test if a guest user can view the questions and answers |
@@ -24,7 +23,6 @@
 
 | Property             | Value |
 | -------------------- | ----- |
-| Module Name          | Privileges |
 | Test Title           | Viewing URLs as a guest |
 | Purpose              | To test if a guest user can view the URL |
 
@@ -47,7 +45,6 @@
 
 | Property             | Value |
 | -------------------- | ----- |
-| Module Name          | Privileges |
 | Test Title           | Viewing multimedia as a guest |
 | Purpose              | To test if a guest user can view the multimedia content |
 
@@ -65,7 +62,6 @@
 
 | Property             | Value |
 | -------------------- | ----- |
-| Module Name          | Privileges |
 | Test Title           | Viewing the trending topics as a guest |
 | Purpose              | To test if a guest user can view the trending topics |
 
@@ -102,7 +98,6 @@
 
 | Property             | Value |
 | -------------------- | ----- |
-| Module Name          | Privileges |
 | Test Title           | Providing a profile picture as a member |
 | Purpose              | To test if a member user can provide a picture for their profile |
 
@@ -125,7 +120,6 @@
 
 | Property             | Value |
 | -------------------- | ----- |
-| Module Name          | Searching |
 | Test Title           | Searching with tags. |
 | Purpose              | To test that the website gives the appropriate results via searching. |
 
@@ -145,7 +139,6 @@ None
 
 | Property             | Value |
 | -------------------- | ----- |
-| Module Name          | Relations. |
 | Test Title           | Adding relations between topics. |
 | Purpose              | To check that relations between topics are successfully added. |
 
@@ -161,23 +154,7 @@ None
 | 2 | <ol><li>Create relation.</ol> | <ol><li>Trigger input (make relation button etc)</ol> | <ol><li>A form to fill about the relation comes up.</ol> | | |
 | 3 | <ol><li>Fill the form with fields "topic", "link" and "relation" and submit.</ol> | <ol><li>A topic<li>A link to topic<li>A relation<li>Trigger input (submit button etc)</ol> | <ol><li>New relation is seen on graph.</ol> | | |
 
-## TC #16
 
-#### Metadata
-
-| Property             | Value |
-| -------------------- | ----- |
-| Module Name          | Voting |
-| Test Title           | Up/down voting topics. |
-| Purpose              | To confirm that voting mechanism works. |
-
-#### Preconditions
-* User should be registered to the system.
-
-| Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
-| :------: | ----------- | ---- | --------------- | ------------- | :---: |
-| 1 | <ol><li>Upvote a question</ol> | <ol><li>A topic<li>Upvote count of topic<li>Downvote count of topic<li>Vote count of topic<li>Trigger input (button etc)</ol> | <ol><li>Upvote count and vote count are both incremented by one.<li>Downvote count stays the same.</ol> | | |
-| 2 | <ol><li>Downvote a question</ol> | <ol><li>A topic<li>Upvote count of topic<li>Downvote count of topic<li>Vote count of topic<li>Trigger input (button etc)</ol> | <ol><li>Downvote count and vote count are both incremented by one.<li>Upvote count stays the same.</ol> | | |
 
 ## TC #17
 
@@ -206,7 +183,6 @@ None
 
 | Property             | Value |
 | -------------------- | ----- |
-| Module Name          | Social media |
 | Test Title           | Linking social media account when user is logged in |
 | Purpose              | Successfully redirecting to the social media account |
 
@@ -228,7 +204,6 @@ None
 
 | Property             | Value |
 | -------------------- | ----- |
-| Module Name          | Answers |
 | Test Title           | Answering with materials other than sentences |
 | Purpose              | To guarantee that user can answer with materials posted questions. |
 
@@ -253,7 +228,6 @@ None
 
 | Property             | Value |
 | -------------------- | ----- |
-| Module Name          | Server |
 | Test Title           | Server Reliability Check |
 | Purpose              | To guarantee that server is up and MTBF is low. |
 
