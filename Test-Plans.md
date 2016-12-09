@@ -78,24 +78,6 @@
 | :------: | ----------- | ---- | --------------- | ------------- | :---: |
 | 1 | <ol><li>Navigate to the homepage.</ol> | | <ol><li>Trending topics should be viewable.</ol> | | |
 
-## TC #09
-
-| Property             | Value |
-| -------------------- | ----- |
-| Module Name          | Privileges |
-| Test Title           | Reporting a post to be inappropriate as a member |
-| Purpose              | To test if a member user can report a post to be inappropriate |
-
-#### Preconditions
-* User should be logged in.
-* There should be a post.
-
-#### Steps to take
-| Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
-| :------: | ----------- | ---- | --------------- | ------------- | :---: |
-| 1 | <ol><li>Navigate to any post.</ol> | | <ol><li>Post should be on the view with a report facility in the vicinity.</ol> | | |
-| 2 | <ol><li>Activate the report facility.</ol> | | <ol><li>A form to provide inquiry details should appear.</ol> | | |
-| 3 | <ol><li>Fill the form with some not-necessarily-correct information and submit the report.</ol> | | <ol><li>Success message should appear, possibly after a confirmation for the submission.</ol> | | |
 
 ## TC #10
 
@@ -136,28 +118,6 @@
 | 4 | <ol><li>Submit the dialog form.</ol> | | <ol><li>The profile page of the user should appear with the new profile picture.</ol> | | |
 
 
-## TC #13
-
-#### Metadata
-
-| Property             | Value |
-| -------------------- | ----- |
-| Test Priority        | ... |
-| Module Name          | Privileges |
-| Test Title           | Recommendations related to a member user's contributions |
-| Purpose              | To see if the recommendations provided to a user are related with their contributions |
-| Designer             | Utkan Gezer |
-| Design Date          | 24.03.2016 |
-| Related Requirements | 1.2.2.6. |
-
-#### Preconditions
-* User should be logged in.
-* The previous contributions of the user should be known.
-
-#### Steps to take
-| Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
-| :------: | ----------- | ---- | --------------- | ------------- | :---: |
-| 1 | <ol><li>Navigate to the recommended titles for the user.</ol> | | <ol><li>The recommended tags and questions for the user should be in view.<li>The recommended tags and questions should be related to the previous contributions of the user.</ol> | | |
 
 ## TC #14
 
@@ -165,15 +125,10 @@
 
 | Property             | Value |
 | -------------------- | ----- |
-| Test Priority        | High |
 | Module Name          | Searching |
 | Test Title           | Searching with tags. |
 | Purpose              | To test that the website gives the appropriate results via searching. |
-| Designer             | Kayahan Tasyaran |
-| Design Date          | 26.04.2016 |
-| Reviewer             | Ezgi Tekdemir |
-| Review Date          | 19.05.2016 |
-| Related Requirements | 1.3.1.1. |
+
 
 #### Preconditions
 None
@@ -190,15 +145,10 @@ None
 
 | Property             | Value |
 | -------------------- | ----- |
-| Test Priority        | Low(For this course). |
 | Module Name          | Relations. |
 | Test Title           | Adding relations between topics. |
 | Purpose              | To check that relations between topics are successfully added. |
-| Designer             | Kayahan Tasyaran |
-| Design Date          | 26.04.2016 |
-| Reviewer             | Ezgi Tekdemir |
-| Review Date          | 19.05.2016 |
-| Related Requirements | 1.2.2.17 |
+
 
 #### Preconditions
 * User should be registered to the system.
@@ -217,15 +167,9 @@ None
 
 | Property             | Value |
 | -------------------- | ----- |
-| Test Priority        | Low(For this course). |
 | Module Name          | Voting |
 | Test Title           | Up/down voting topics. |
 | Purpose              | To confirm that voting mechanism works. |
-| Designer             | Kayahan Tasyaran |
-| Design Date          | 26.04.2016 |
-| Reviewer             | Ezgi Tekdemir |
-| Review Date          | 19.05.2016 |
-| Related Requirements | 1.4.1 |
 
 #### Preconditions
 * User should be registered to the system.
@@ -242,15 +186,10 @@ None
 
 | Property             | Value |
 | -------------------- | ----- |
-| Test Priority        | Medium |
 | Module Name          | Social media |
 | Test Title           | Linking social media account when user is logged in |
 | Purpose              | Successfully redirecting to the social media account |
-| Designer             | Kayahan Tasyaran |
-| Design Date          | 26.04.2016 |
-| Reviewer             | Ezgi Tekdemir |
-| Review Date          | 19.05.2016 |
-| Related Requirements | 1.9.5 |
+
 
 #### Preconditions
  * User should have a social media account.
@@ -267,13 +206,10 @@ None
 
 | Property             | Value |
 | -------------------- | ----- |
-| Test Priority        | Medium |
 | Module Name          | Social media |
 | Test Title           | Linking social media account when user is logged in |
 | Purpose              | Successfully redirecting to the social media account |
-| Designer             | Ezgi Tekdemir |
-| Design Date          | 19.05.2016 |
-| Related Requirements | 1.9.5 |
+
 
 #### Preconditions
   * User should have a social media account.
