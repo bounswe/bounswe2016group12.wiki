@@ -33,8 +33,8 @@
 * Name: Deliver
 * Date: 21 December 2016
 * Objectives: 
-** Preparing the project fully prepared for customer.
-** Preparing final presentation and video for delivery.
+* Preparing the project fully prepared for customer.
+* Preparing final presentation and video for delivery.
 
 
 
