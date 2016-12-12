@@ -41,14 +41,12 @@ The system is a web and android crowdsourcing application to collect information
 ### 1.1. Sign-Up/Login Requirements
 * `1.1.1.` A user shall be able to sign up to the system with a valid email and a password they choose.
 * `1.1.2.` Members shall be able to log in to the system by providing their emails and their passwords.
-* `1.1.3.` A member shall be able to login with his/her social media account.
-* `1.1.4.` In the case of forgetting their passwords, members should be able to recover their accounts by changing their passwords via their emails.
-* `1.1.5.` A member shall be able to log off to protect account.
+* `1.1.3.` In the case of forgetting their passwords, members should be able to recover their accounts by changing their passwords via their emails.
+* `1.1.4.` A member shall be able to log off to protect account.
 
 ### 1.2. User Requirements
 * `1.2.1.` Guest User Requirements
   * `1.2.1.1.` A guest user shall be able to read topics and comments.
-  * `1.2.1.2.` A guest user shall be able to view content based on language.
 * `1.2.2.` Member Requirements
   * `1.2.2.1.` A member shall have a profile.
     * `1.2.2.1.1.` A member shall be able to add information about him/herself into the his/her user profile.
@@ -56,10 +54,9 @@ The system is a web and android crowdsourcing application to collect information
     * `1.2.2.1.3.` A member shall be able to edit information on his/her user profile page.
     * `1.2.2.1.4.` A member should be able to entitle himself/herself with one of their professions/degrees they have.
   * `1.2.2.2.` A member shall be able to delete his/her account.
-  * `1.2.2.3.` A member shall be able to report inappropriate posts.
-  * `1.2.2.4.` A member shall be able to follow other members.
-  * `1.2.2.5.` A member shall be able to follow tags.
-  * `1.2.2.6.` A member shall be able to follow topics.
+  * `1.2.2.3.` A member shall be able to follow other members.
+  * `1.2.2.4.` A member shall be able to follow tags.
+  * `1.2.2.5.` A member shall be able to follow topics.
 
 ### 1.3. Search Requirements
 * `1.3.1.` The system shall allow the user to search content.
@@ -71,23 +68,20 @@ The system is a web and android crowdsourcing application to collect information
 * `1.4.1.` The system shall allow members to upvote/downvote a comment.
 * `1.4.2.` The system should allow members to upvote/downvote a relation.
 
-### 1.5. Language Requirements
-* `1.5.1.` The system shall have a different subdomain for each language.
-
-### 1.6. Viewing Requirements
-* `1.6.1.` A user shall be able to view topics.
-  * `1.6.1.1.` The topics shall be represented as the nodes of a graph, possibly related to each other with edges.
-  * `1.6.1.2.` A user shall be able to identify which topics are trending.
-  * `1.6.1.3.` A user shall be able to view the topics related to the topics and the relations in between.
-    * `1.6.1.3.1.` There shall be a limit to the amount of related topics shown, rest being hidden.
-    * `1.6.1.3.2.` Hidden related topics shall reside on a dummy node on the graph.
-      * `1.6.1.3.2.1.` Dummy topic shall have an appropriate name making its purpose clear.
-      * `1.6.1.3.2.2.` Dummy topic shall reveal the topics it contains in a list, when activated.
-    * `1.6.1.4.` A user shall be able to change the sorting criteria of the topics in view.
-    * `1.6.1.5.` The priority of a topic according to the sorting criteria should be made clear to the user.
-* `1.6.2.` A user shall be able to view comments under topics.
-  * `1.6.2.1.` A user shall be able to view the previous versions of any comment which has been edited.
-  * `1.6.2.3.` A user shall be able to view the amount of upvotes/downvotes for a comment.
+### 1.5. Viewing Requirements
+* `1.5.1.` A user shall be able to view topics.
+  * `1.5.1.1.` The topics shall be represented as the nodes of a graph, possibly related to each other with edges.
+  * `1.5.1.2.` A user shall be able to identify which topics are trending.
+  * `1.5.1.3.` A user shall be able to view the topics related to the topics and the relations in between.
+    * `1.5.1.3.1.` There shall be a limit to the amount of related topics shown, rest being hidden.
+    * `1.5.1.3.2.` Hidden related topics shall reside on a dummy node on the graph.
+      * `1.5.1.3.2.1.` Dummy topic shall have an appropriate name making its purpose clear.
+      * `1.5.1.3.2.2.` Dummy topic shall reveal the topics it contains in a list, when activated.
+    * `1.5.1.4.` A user shall be able to change the sorting criteria of the topics in view.
+    * `1.5.1.5.` The priority of a topic according to the sorting criteria should be made clear to the user.
+* `1.5.2.` A user shall be able to view comments under topics.
+  * `1.5.2.1.` A user shall be able to view the previous versions of any comment which has been edited.
+  * `1.5.2.3.` A user shall be able to view the amount of upvotes/downvotes for a comment.
   * `1.6.2.4.` A user shall be able to change the sorting criteria of the comments.
 * `1.6.3.` A member shall have a feed to view.
   * `1.6.3.1.` A member shall see trending posts in feed.
@@ -126,27 +120,12 @@ The system is a web and android crowdsourcing application to collect information
 
 ## 2. Non-Functional Requirements
 
-### 2.1. Language
-* `2.1.1.` The system shall provide a language dropdown menu to select language.
-* `2.1.2.` The system shall provide a language suggestion based on user's location.
-* `2.1.3.` The system shall provide checkboxes for multiple languages.
-
-### 2.2. Supportability and Maintainability
+### 2.1. Supportability and Maintainability
 * `2.2.1.` Developers shall fix quickly whenever a bug/issue emerges.
 * `2.2.2.` The system shall be available for web and android.
   * `2.2.2.1.` The system shall be fully compatible with Google Chrome browser at launch.
 
-### 2.3. Usability
+### 2.2. Usability
 * `2.3.1.` The system shall have a friendly user interface.
 * `2.3.2.` The interface shall be simple so that user can search a topic or post a comment easily.
 
-### 2.4. Reliability
-* `2.4.1.` The system shall be available 100% of time.
-* `2.4.2.` The MTBF shall be more than one week.
-
-###2.5. Scalability
-* `2.5.1.` The system shall be able to serve 100k users on launch.
-
-###2.6. Security
-* `2.6.1.` The system shall be able to defend itself common attacks/injections and similar security violations.
-* `2.6.2.` The system shall use the HTTPS protocol for its web interface.
