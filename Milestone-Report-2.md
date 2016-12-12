@@ -1,12 +1,11 @@
-# Milestone 2 - Preparation for Initial Demo
-### 17.11.2016 
+# Milestone 2 - User Tests
+### 19.12.2016 
 
 ## Team members who were present
 
 * [x] [Ahmet Ercan Tekden](Ahmet-Ercan-Tekden)
 * [x] [Furkan Erdem Perşembe](Furkan-Erdem-Perşembe)
 * [x] [Esma Özelbaş](Esma-Özelbaş)
-* [x] [Mehmet Utkan Gezer](Mehmet-Utkan-Gezer)
 * [x] [Kayahan Taşyaran](Kayahan-Taşyaran)
 * [x] [Ezgi Tekdemir](Ezgi-Tekdemir)
 * [x] [İsmail Enes Yılmaz](İsmail-Enes-Yılmaz)
@@ -14,39 +13,22 @@
 
 ## Objectives
 
-* Preparing basic features of project for initial demo by using necessary tools which are determined in previous milestone.
-* Representing basics of project (excluding search) to the customer in demo.
-* Resolving some minor communication issues.
-* Checking some secondary requirements.
+* Prepare web and android parts of project to make tests about some functionalities of project with users.
+* Making some minor changes in requirements.
 
 ## Major Work
 
-* Preparing separated front end and back end for web part, and android part of project.
-* Preparing for initial demo in terms of material and people who will present parts of project.
-* Some of secondary requirements will change.
-
+* Front and back end connections established.
+* Most of the functionalities are ready but they are not fully prepared.
+* Some of secondary requirements are changed.
 ## Work and Deliverables
 
-* [PowerPoint Presentation](https://onedrive.live.com/view.aspx?resid=F523A79A138A493F!95144&ithint=file%2cpptx&app=PowerPoint&authkey=!AAA_49kU8GU0iS0)
 * [Project Plan](https://app.ganttpro.com/shared/token/60502db37a2eda07662d1217b8d12dbf8f9c3f6053b848ccb592be5974625739#!/app/home)
 * [Requirements](https://github.com/bounswe/bounswe2016group12/wiki/Requirements)
 
 
-## Assessment
-
-### How well the objectives were met
-
-* Features and tasks for initial demo are prepared.
-
-
-### Customer Alignment
-
-* Since we have not taken any feedback from customer yet, this part will be empty for now.
-
-## Brief Description of Next Milestone
-
-* Name: One Week After Initial Demo
-* Date: 24 November 2016
-* Objective: Fixing and improving incomplete parts of project which we could not demonstrate in demo such as frontend - backend connection.
+* Name: Deliver
+* Date: 21 December 2016
+* Objective: Preparing the project fully prepared for customer.
 
 
