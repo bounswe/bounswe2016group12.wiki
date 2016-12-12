@@ -4,7 +4,6 @@
 
 | Property             | Value |
 | -------------------- | ----- |
-| Module Name          | Privileges |
 | Test Title           | Viewing questions and answers as a guest |
 | Purpose              | To test if a guest user can view the questions and answers |
 
@@ -17,7 +16,7 @@
 | :------: | ----------- | ---- | --------------- | ------------- | :---: |
 | 1 | <ol><li>Navigate to the question known to have an answer.</ol> | | <ol><li>Content related to the specific question should appear.<li>Question and its answer should be viewable.</ol> | | |
 
-## TC #06
+## TC #02
 
 #### Metadata
 
@@ -39,7 +38,7 @@
    * 1: Navigate to the post known to have a URL.
      * The URL within the post should at least be viewable.
 
-## TC #07
+## TC #03
 
 #### Metadata
 
@@ -58,7 +57,7 @@
 | :------: | ----------- | ---- | --------------- | ------------- | :---: |
 | 1 (loop) | <ol><li>For k from 1 to n, navigate to the post A<sub>k</sub> known to have some multimedia content.</ol> | | <ol><li>The multimedia content within all of the posts should be viewable.</ol> | | |
 
-## TC #08
+## TC #04
 
 | Property             | Value |
 | -------------------- | ----- |
@@ -75,11 +74,10 @@
 | 1 | <ol><li>Navigate to the homepage.</ol> | | <ol><li>Trending topics should be viewable.</ol> | | |
 
 
-## TC #10
+## TC #05
 
 | Property             | Value |
 | -------------------- | ----- |
-| Module Name          | Privileges |
 | Test Title           | Providing personal information as a member |
 | Purpose              | To test if a member user can provide their personal information on their profile page |
 
@@ -94,7 +92,7 @@
 | 2 | <ol><li>Activate the editing facility.</ol> | | <ol><li>The profile page should now be editable.<li>There should be a facility to submit changes.</ol> | | |
 | 3 | <ol><li>Make some not-necessarily-meaningful changes, and submit.</ol> | | <ol><li>The profile page of the user should appear with the new information.</ol> | | |
 
-## TC #11
+## TC #06
 
 | Property             | Value |
 | -------------------- | ----- |
@@ -114,7 +112,7 @@
 
 
 
-## TC #14
+## TC #07
 
 #### Metadata
 
@@ -133,7 +131,7 @@ None
 | 1 | <ol><li>Search a tag that has results within database.</ol> | <ol><li>A tag with results</ol> | <ol><li>Expected results show up according to the search algorithm.</ol> | | |
 | 2 | <ol><li>Search a tag that does have results in database.</ol> | <ol><li>A tag without results</ol> | <ol><li>"No results found" shows up.</ol> | | |
 
-## TC #15
+## TC #08
 
 #### Metadata
 
@@ -156,14 +154,13 @@ None
 
 
 
-## TC #17
+## TC #09
 
-### TC #17.1
+### TC #09.1
 #### Metadata
 
 | Property             | Value |
 | -------------------- | ----- |
-| Module Name          | Social media |
 | Test Title           | Linking social media account when user is logged in |
 | Purpose              | Successfully redirecting to the social media account |
 
@@ -178,7 +175,7 @@ None
 | :------: | ----------- | ---- | --------------- | ------------- | :---: |
 | 1 | <ol><li>Choose the social media account to post and "connect".</ol> | <ol><li>Trigger input (button press etc)</ol> | <ol><li>The page redirects to social media account and main page opens.</ol> | | |
 
-### TC #17.2
+### TC #09.2
 #### Metadata
 
 | Property             | Value |
@@ -198,7 +195,7 @@ None
 | 2 | <ol><li>Login to social media account and check if if it's linked.</ol> | <ol><li>Social media account</ol> | <ol><li>The page links to social media account.</ol> | | |
 
 
-## TC #18
+## TC #10
 
 #### Metadata
 
@@ -222,21 +219,3 @@ None
 | 5 | <ol><li>Give a photo link within memory boundaries.</ol> | <ol><li>Photo link</ol> | <ol><li>Photo link appears on question page.</ol> | | |
 | 6 | <ol><li>Give an article link.</ol> | <ol><li>Article link</ol> | <ol><li>Article link appears on question page.</ol> | | |
 
-## TC #19
-
-#### Metadata
-
-| Property             | Value |
-| -------------------- | ----- |
-| Test Title           | Server Reliability Check |
-| Purpose              | To guarantee that server is up and MTBF is low. |
-
-#### Preconditions
-* Server must be up.
-* Server must have recorded downtimes, failure count and sum failure time.
-
-#### Steps to take
-
-| Step Nr. | Description | Data | Expected Result | Actual Result | Pass? |
-| :------: | ----------- | ---- | --------------- | ------------- | :---: |
-| 1 | <ol><li>Server calculates MTBF by dividing failure time with failure count.<li>Server gets downtime from last server restart.<li>Server compares downtime if downtime is bigger than 0+ε.<li>Server compares MTBF with one week.</ol> | <ol><li>Failure time <li>Failure count <li>Downtime</ol> | <ol><li>If downtime>ε or MTBF>1week, server logs it, and sends error message to developers.</ol> | | |
