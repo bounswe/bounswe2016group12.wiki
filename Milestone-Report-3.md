@@ -1,4 +1,4 @@
-# Milestone 3 - Final Deliver
+# Milestone 3 - Deliver
 ### 21.12.2016 
 
 ## Team members who were present
@@ -17,6 +17,7 @@
 * Fixing some minor parts of project.
 * Preparing necessary documentation for project other than code.
 * Preparing scenarios and test cases for final presentation.
+* Preparing final video for delivery.
 
 ## Major Work
 
@@ -24,6 +25,7 @@
 * Most of the functionalities are ready and fully prepared.
 * Necessary documents are prepared for customer.
 * Final presentation and scenarios are prepared.
+* Final video is prepared.
 
 ## Work and Deliverables
 
