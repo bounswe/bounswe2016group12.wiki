@@ -65,8 +65,8 @@ The system is a web and android crowdsourcing application to collect information
 * `1.3.4.` Search results shall be sorted according to relevancy.
 
 ### 1.4. Rating System Requirements
-* `1.4.1.` The system shall allow members to upvote/downvote a comment.
-* `1.4.2.` The system should allow members to upvote/downvote a relation.
+* `1.4.1.` The system shall allow members to up/down vote a comment.
+* `1.4.2.` The system should allow members to up/down vote a relation.
 
 ### 1.5. Viewing Requirements
 * `1.5.1.` A user shall be able to view topics.
@@ -81,7 +81,7 @@ The system is a web and android crowdsourcing application to collect information
     * `1.5.1.5.` The priority of a topic according to the sorting criteria should be made clear to the user.
 * `1.5.2.` A user shall be able to view comments under topics.
   * `1.5.2.1.` A user shall be able to view the previous versions of any comment which has been edited.
-  * `1.5.2.3.` A user shall be able to view the amount of upvotes/downvotes for a comment.
+  * `1.5.2.3.` A user shall be able to view the amount of up/down votes for a comment.
   * `1.6.2.4.` A user shall be able to change the sorting criteria of the comments.
 * `1.6.3.` A member shall have a feed to view.
   * `1.6.3.1.` A member shall see trending posts in feed.
