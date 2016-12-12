@@ -16,12 +16,14 @@
 * Prepare web and android parts of project for customer with expected requirements.
 * Fixing some minor parts of project.
 * Preparing necessary documentation for project other than code.
+* Preparing scenarios and test cases for final presentation.
 
 ## Major Work
 
 * User tests are made from previous milestone.
 * Most of the functionalities are ready and fully prepared.
 * Necessary documents are prepared for customer.
+* Final presentation and scenarios are prepared.
 
 ## Work and Deliverables
 
