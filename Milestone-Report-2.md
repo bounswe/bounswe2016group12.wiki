@@ -26,7 +26,7 @@
 * [Project Plan](https://app.ganttpro.com/shared/token/60502db37a2eda07662d1217b8d12dbf8f9c3f6053b848ccb592be5974625739#!/app/home)
 * [Requirements](https://github.com/bounswe/bounswe2016group12/wiki/Requirements)
 
-
+## Next Milestone
 * Name: Deliver
 * Date: 21 December 2016
 * Objective: Preparing the project fully prepared for customer.
