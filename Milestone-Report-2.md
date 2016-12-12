@@ -32,6 +32,9 @@
 ## Next Milestone
 * Name: Deliver
 * Date: 21 December 2016
-* Objective: Preparing the project fully prepared for customer.
+* Objectives: 
+** Preparing the project fully prepared for customer.
+** Preparing final presentation and video for delivery.
+
 
 
