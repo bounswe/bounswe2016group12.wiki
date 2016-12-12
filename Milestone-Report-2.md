@@ -15,12 +15,15 @@
 
 * Prepare web and android parts of project to make tests about some functionalities of project with users.
 * Making some minor changes in requirements.
+* Creating test scenarios for user testing.
 
 ## Major Work
 
 * Front and back end connections established.
 * Most of the functionalities are ready but they are not fully prepared.
 * Some of secondary requirements are changed.
+* Test scenarios are prepared for user tests. 
+
 ## Work and Deliverables
 
 * [Project Plan](https://app.ganttpro.com/shared/token/60502db37a2eda07662d1217b8d12dbf8f9c3f6053b848ccb592be5974625739#!/app/home)
