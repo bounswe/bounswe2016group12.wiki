@@ -28,7 +28,7 @@ This is the 352/451 course project of Group 12 of year 2016 at [CMPE@BOUN](https
 * [Peer Reviews](Peer-Reviews)
 * [Project Tutorial](Project-Tutorial)
 * [Repository Usage Manual](Repository-Usage-Manual)
-* [Test Plan] (Test-Plans)
+* [User test documents](User-Test-Documents)
 
 ## Members
 * [Ahmet Ercan Tekden](Ahmet-Ercan-Tekden)
