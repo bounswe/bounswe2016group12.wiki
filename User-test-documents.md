@@ -16,7 +16,7 @@
 #### Steps to take
 | Description | Data | Expected Result | Actual Result | Pass? |
 | ----------- | ---- | --------------- | ------------- | :---: |
-| <ol><li>Open application.<li>Select "continue without signin".<li>Perform long press on a topic.</ol> | | <ol><li>User sees at least two topics on main page and is able to tell their names and what tags they have.<li>On long press on an item, user is able to state relations of topic, its direction and its name.<li>There are no floating action buttons for creating a topic and a relation on home page.</ol> | | |
+| <ol><li>Open application.<li>Select "continue without signin".<li>Perform long press on a topic.<Press on floating action button and select "add topic".</ol> | | <ol><li>User sees at least two topics on main page and is able to tell their names and what tags they have.<li>On long press on an item, user is able to state relations of topic, its direction and its name.<li>User should see an alert dialog telling the user to login to perform create action.</ol> | | |
 
 ## A-TC #02
 
