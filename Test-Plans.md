@@ -34,8 +34,7 @@
 #### Steps to take
 | Description | Data | Expected Result | Actual Result | Pass? |
 | ----------- | ---- | --------------- | ------------- | :---: |
-| <ol><li>Open application.<li>Enter username and password and press register.
-<li>In the alert dialog, enter email. <li>Close app. <li>Reopen app.<li>Logout. </ol> | User e-mail | <ol><li>After closing app and reopening it, user must stay signed in. <li>After login, user must be able to see topics and relations and floating action buttons with values "add topic" and "add relation". <li>After logout, user must be directed to login page. </ol> | | |
+| <ol><li>Open application.<li>Enter username and password and press register.<li>In the alert dialog, enter email. <li>Close app. <li>Reopen app.<li>Logout. </ol> | User e-mail | <ol><li>After closing app and reopening it, user must stay signed in. <li>After login, user must be able to see topics and relations and floating action buttons with values "add topic" and "add relation". <li>After logout, user must be directed to login page. </ol> | | |
 
  *  Postconditions:
    * User should be able to login to system with newly created account. 
@@ -56,7 +55,9 @@
 #### Steps to take
  | Description | Data | Expected Result | Actual Result | Pass? |
  | ----------- | ---- | --------------- | ------------- | :---: |
- | <ol><li>On the floating action button, select add topic. <li>On the popup displayed, enter topic name and press "next". <li>Search tag(s) and select the ones to be added. <li>Press "add". </ol> | | <ol><li>User should see newly added topic with its tags on the homepage. | | |
+
+| <ol><li>On the floating action button, select add topic. <li>On the popup displayed, enter topic name and press "next".<li>Search tag(s) and select the ones to be added and press "add". </ol> |  | <ol><li>User should see newly added topic with its tags on the homepage. </ol> | | |
+
 
 ## A-TC #04
 
