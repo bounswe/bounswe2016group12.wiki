@@ -55,7 +55,7 @@
 #### Steps to take
  | Description | Data | Expected Result | Actual Result | Pass? |
  | ----------- | ---- | --------------- | ------------- | :---: |
- | <ol><li>On the floating action button, select add topic. <li>On the popup displayed, enter topic name and press "next".<li>Search tag(s) and select the ones to be added and press "add". </ol> |  | <ol><li>User should see newly added topic with its tags on the homepage. </ol> | | |
+ | <ol><li>On the floating action button, select add topic. <li>On the popup displayed, enter topic name and press "next".<li>Search tag(s) and select the ones to be added and press "add". </ol> | | <ol><li>User should see newly added topic with its tags on the homepage. </ol> | | |
 
 
 ## A-TC #04
