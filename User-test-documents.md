@@ -195,11 +195,12 @@ None
 #### Preconditions
 * User should be logged in.
 * There must be at least one comment in the system.
+* User must not have voted before on this comment.
 
 #### Steps to take
 | Description | Data | Expected Result | Actual Result | Pass? |
 | ----------- | ---- | --------------- | ------------- | :---: |
-| <ol><li>Navigate to comment.<li>Perform swipe right action.</ol> | A comment | <ol><li>User should see incremented vote count next to comment. </ol> | | |
+| <ol><li>Navigate to comment.<li>Press thumbs up button.</ol> | A comment | <ol><li>User should see incremented vote count next to comment. </ol> | | |
 
 
 ## A-TC #11
