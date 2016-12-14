@@ -7,7 +7,7 @@ This is the 352/451 course project of Group 12 of year 2016 at [CMPE@BOUN](https
 > * [Requirements](Requirements)
 > * [Mockups](Mockups)
 > * [Plan](Project-Plan)
-> * [Test Plan](Test-Plans)
+> * [User test documents](User-Test-Documents)
 
 
 ## Project (A-Z)
