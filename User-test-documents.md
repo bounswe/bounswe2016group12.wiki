@@ -163,7 +163,7 @@ None
 | ----------- | ---- | --------------- | ------------- | :---: |
 | <ol><li>Search a non existing topic/tag.</ol> | | <ol><li>An empty page shows up.</ol> | | |
 
-## W-TC #09
+## A-TC #09
 
 #### Metadata
 
