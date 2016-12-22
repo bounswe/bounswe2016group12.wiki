@@ -17,7 +17,6 @@
 * [Project Tutorial](Project-Tutorial)
 * [Repository Usage Manual](Repository-Usage-Manual)
 * [Test Plan] (Test-Plans)
-* [Final Presentation Reviews] (Final-Representation-Reviews)
 
 ### Members
 * [Ahmet Ercan Tekden](Ahmet-Ercan-Tekden)
