@@ -59,6 +59,7 @@ This is the 352/451 course project of Group 12 of year 2016 at [CMPE@BOUN](https
 * [Meeting 11 (October 17)](Meeting-11)
 * [Meeting 12 (October 24, delayed)](Meeting-12)
 * [Meeting 18 (December 19)] (Meeting-18)
+
 #### within Sub-groups
 * [Database Meeting (October 11)](Database-Meeting)
 * [Android Meeting 1 (October 14)](Android-Meeting-1)
