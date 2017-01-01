@@ -1,5 +1,5 @@
 # Date
-31 October 2016 
+19 December 2016 
 
 # Time
 17:00 - 19:00
