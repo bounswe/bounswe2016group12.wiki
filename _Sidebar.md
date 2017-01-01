@@ -51,9 +51,9 @@ Meetings In-production:
 * [Meeting 15(Nov 14)](Meeting-15)
 * [Meeting 16(Nov 21)] (Meeting-16)
 * [Meeting 17(Nov 28)] (Meeting-17)
-* [Meeting 16 (Dec 5)](Meeting-18)
-* [Meeting 17 (Dec 12)](Meeting-19)
-* [Meeting 18 (Dec 19)] (Meeting-20)
+* [Meeting 18 (Dec 5)](Meeting-18)
+* [Meeting 19 (Dec 12)](Meeting-19)
+* [Meeting 20 (Dec 19)] (Meeting-20)
 
 within Sub-groups:
 * [Database Meeting (Oct 11)](Database-Meeting)
