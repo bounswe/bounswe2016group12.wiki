@@ -58,7 +58,14 @@ This is the 352/451 course project of Group 12 of year 2016 at [CMPE@BOUN](https
 * [Git Meeting (October 14)](Git-Meeting)
 * [Meeting 11 (October 17)](Meeting-11)
 * [Meeting 12 (October 24, delayed)](Meeting-12)
-* [Meeting 18 (December 19)] (Meeting-18)
+* [Meeting 13 (Oct 31)](Meeting-13)
+* [Meeting 14 (Nov 7)] (Meeting-14)
+* [Meeting 15(Nov 14)](Meeting-15)
+* [Meeting 16(Nov 21)] (Meeting-16)
+* [Meeting 17(Nov 28)] (Meeting-17)
+* [Meeting 18 (Dec 5)](Meeting-18)
+* [Meeting 19 (Dec 12)](Meeting-19)
+* [Meeting 20 (Dec 19)] (Meeting-20)
 
 #### within Sub-groups
 * [Database Meeting (October 11)](Database-Meeting)
