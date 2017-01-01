@@ -64,7 +64,7 @@ This is the 352/451 course project of Group 12 of year 2016 at [CMPE@BOUN](https
 * [Meeting 16 (Nov 21)] (Meeting-16)
 * [Meeting 17 (Dec 5)](Meeting-17)
 * [Meeting 18 (Dec 12)](Meeting-18)
-* [Meeting 29 (Dec 19)] (Meeting-19)
+* [Meeting 19 (Dec 19)] (Meeting-19)
 
 #### within Sub-groups
 * [Database Meeting (October 11)](Database-Meeting)
